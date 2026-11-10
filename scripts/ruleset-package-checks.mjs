@@ -24,7 +24,7 @@ export const RULESET_ASSET_PATH = "ruleset.json";
 // the cap on ruleset.json, the mark a picked row carries naming the entry it came from, how many
 // actions and traits one creature may carry, and the dice a table really has (at least one die, of
 // at least two sides, with no leading zeros).
-export const RULESET_MAX_BYTES = 512 * 1024;
+export const RULESET_MAX_BYTES = 2 * 1024 * 1024;
 export const RULESET_CATALOG_ROW_KEY = "_catalog";
 export const RULESET_CREATURE_MAX_ACTIONS = 16;
 export const RULESET_CREATURE_MAX_TRAITS = 8;
