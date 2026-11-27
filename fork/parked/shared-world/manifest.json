@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 2,
+  "capabilityApi": {
+    "major": 1,
+    "minor": 19
+  },
+  "builtAgainst": {
+    "engineVersion": "2.5.0",
+    "engineCommit": "9052b4d0a4d6bfe06dc2192ea81e74d45577ad68"
+  },
+  "id": "shared-world",
+  "name": "Shared World",
+  "version": "0.2.8",
+  "description": "One world for several Game mode adventures, each played at its own pace. Create a shared game, add its players, and link each player's Game mode chat to it right after setup: the first chat seeds the world and later ones join it. Characters, maps, discovered places, invented items and the world overview stay in sync between the linked chats; chat history, reputation, the story arc and the party's position stay each player's own. Each Game Master hears what the other parties changed as news. Works on a stock Marinara Engine. Install it, restart Marinara Engine when prompted, then open Home → Shared World.",
+  "engine": {
+    "min": "2.5.0",
+    "maxExclusive": "4.0.0"
+  },
+  "kind": [
+    "agent"
+  ],
+  "entrypoints": {
+    "agents": "agents.json",
+    "client": "client.js",
+    "server": "server.mjs"
+  },
+  "contributions": {
+    "slots": [
+      "home-browser-tab"
+    ],
+    "homeBrowserTab": {
+      "label": "Shared World",
+      "ariaLabel": "Open Shared World"
+    }
+  },
+  "permissions": [
+    "agent-runtime",
+    "chat-read",
+    "chat-write",
+    "prompt-context",
+    "routes",
+    "storage",
+    "ui"
+  ],
+  "restartRequired": true,
+  "files": [
+    {
+      "path": "agents.json",
+      "sha256": "5a69227fc08a380815809813fdf607f50cd9238da69bd244ca1a75aa7d16c3c2",
+      "bytes": 500
+    },
+    {
+      "path": "client.js",
+      "sha256": "cabed3964f028df09d934714dc0db6c327625b48b160a20e02aeb9e83f57937b",
+      "bytes": 17782
+    },
+    {
+      "path": "merge.mjs",
+      "sha256": "0eae43061b2815e2a93dc9c136cb7a6de4d71bdbe76e756225bd7de5ddc23303",
+      "bytes": 22569
+    },
+    {
+      "path": "scene.mjs",
+      "sha256": "855594ef357623afa9e05b57a10268d6dbfd3da80d97fb93a8240b2755967404",
+      "bytes": 5853
+    },
+    {
+      "path": "server.mjs",
+      "sha256": "0d0fbf30351e1e7fb0bb12088e0998bbd97952a4c5b3bec1393bf3b2790c098e",
+      "bytes": 24368
+    }
+  ]
+}
