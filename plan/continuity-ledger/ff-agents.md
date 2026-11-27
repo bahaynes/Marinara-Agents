@@ -72,7 +72,7 @@ Step 2 reports each module apart and does not hide gaps in an average.
 - **Three packages**, one per gap (agendas, notebook, bonds), so each can be enabled alone. The fork's other
   unfinished packages get cleaned up for the same reason: built, never adopted.
 - **Agendas have a cap, like the quest tracker's WIP limit.** Every named NPC is tracked; only the active ones
-  (cap is a setting) are surfaced to the narrator. Off-screen ticking runs for all of them in code.
+  (cap is a setting, default **5**: the median NPC agendas in Opus's blocks) are surfaced to the narrator. Off-screen ticking runs for all of them in code.
 - **Who broke it: narrator or agent.** When the narrator moves an NPC the agent did not surface, or acts against a
   surfaced agenda, the agent's output records which case it was:
   - *Unsurfaced NPC acts*: the narrator pulled them in for the scene. Not a narrator error; the agent should
