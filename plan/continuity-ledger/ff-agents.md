@@ -24,22 +24,45 @@ and stopped 11-27, broke this rule: its input held Opus's previous blocks. Its o
 
 ## Step 1: map modules to agents
 
-For each Internal module, name the agent and output field that would carry it, from the agents' real output
-(`agent_runs`) and their prompts. Draft, to verify:
+Verified 2026-11-27 against the preset's module text, Opus's 397 blocks since 11-20 (section sizes), and the
+3,496 agent runs on Dartalia Two (output fields and fill rates). Share = that section's part of the block.
 
-| FF module / section | Marinara agent | Expected gap |
-|---|---|---|
-| Quests | quest | probably covered |
-| Inventory, feats, titles | persona stats; Quartermaster package | titles/feats? |
-| Thoughts | character tracker | probably covered |
-| NPC agendas: body, circle | character tracker, NPC registry | |
-| NPC agendas: agenda steps, aware, fibs | none (knowledge ledger, spec 4, is the planned home) | gap |
-| Bonds | none (relationship tracker redesign, parked) | gap |
-| GM's Notebook (secrets, plants) | none; Lorebook Keeper / long-term memory only in part | gap |
-| Physics, engine & world | world state (env); positions: none | partial |
-| DnD simulator | stays in the preset (works in Agents mode) | none |
+| FF section (share) | What the preset asks for | Marinara today | Verdict |
+|---|---|---|---|
+| NPC agendas (26%) | per named NPC: agenda, step n/max, location; off-screen NPCs advance a step a turn; completion effects; plus aware (secrets), fibs, circle, body | character tracker: present cast only, mood/appearance/outfit/thoughts, `customFields.status`; NPC registry: roster and looks | **gap**: agendas and off-screen ticking; aware/fibs are the knowledge ledger (spec 4) |
+| GM's notebook (16%) | up to 20 entries: [R] rules and knowledge limits, [T] threads and foreshadowing, [D] checks; pruned oldest-first | Lorebook Keeper writes scene log and NPC entries to lorebooks, not a working list; quest covers some threads | **gap** |
+| Bonds (13%) | NPC↔user BOND (−5..+20), Sparks, Grudge; Sparks convert to BOND every 5 turns, Grudge halves gains; tiers and physical gates drive behaviour | `relationship-tracker` 0.7.3 (installed, not active here): text labels between character *cards* plus persona perception; no numbers, no gates, NPCs that are not cards not covered | **gap** (the tracker is a different model) |
+| Inventory & skills (12.5%) | user only: items, titles/skills, status conditions, roll modifiers | persona stats: four need bars plus a status line; `inventory-tracker`, Quartermaster: items/gear (not active here) | **partial**: items via a package; titles and modifiers gap |
+| Internal thoughts (10%) | up to 3 NPCs, off-screen allowed, 10–40 words | character tracker `thoughts`, filled on 851 of 857 entries; present cast only | **covered** (off-screen NPCs missing) |
+| Quests (10%) | main and side quest, progress, reward | quest agent: name, objectives, rewards, notes; updates on 172 of 262 turns | **covered** |
+| Physics & world (7%) | environment; positions, distances, line of sight | `world-state` (enabled, not active on this chat): date, time, weather, location | **partial**: positions gap |
+| DnD sim (6%) | DC, roll, outcome | stays in the preset; its section supports Agents mode | stays |
 
-The gaps are the build list. Step 2 reports them per module and does not hide them in an average.
+Not used by Erin: Chekhov's Gun, World Sim, Twitter feed.
+
+**The gaps are 55% of the block** (agendas, notebook, bonds), so Agents mode today would drop most of it.
+
+**Rules go with the state.** Several modules are rule engines, not just state: bond tiers gate touch and intimacy,
+agendas set how an NPC enters a scene. Those rules live in the Internal-only preset sections, so Agents mode drops
+them too. A replacement agent must inject its rules (static, cacheable text) along with its numbers.
+
+**Math in code.** BOND/Sparks/Grudge arithmetic, the every-5-turns conversion, agenda step ticking and notebook
+pruning are code; the model only classifies the turn (which NPC had a positive interaction or a slight, whose
+agenda step completed, which notebook entries to add or close). That is what Gemma can do reliably.
+
+### Build list, by share
+
+1. **NPC agendas agent**: agenda, step, location per named NPC; code ticks off-screen NPCs; Gemma proposes new
+   agendas and marks completions. Uses the NPC registry roster for names. Aware/fibs wait for the knowledge ledger.
+2. **GM's notebook agent**: a 20-entry working list with [R]/[T]/[D] types, add/close per turn, oldest pruned in
+   code. Overlaps the quest agent on threads; split by rule (quest = goals with objectives, notebook = the rest).
+3. **Bonds agent**: FF's numeric model per NPC↔user, arithmetic in code, Gemma classifies interactions; injects
+   the tier and gate rules. Separate from `relationship-tracker`, which tracks something else.
+4. **Inventory & skills**: enable an existing item tracker for items; titles, status and modifiers either as
+   custom-tracker fields or a small addition. Smallest gap.
+5. **Positions** for physics: a world-state custom field, if Erin's chats need it.
+
+Step 2 reports each module apart and does not hide gaps in an average.
 
 ## Step 2: offline replay with the real agents
 
