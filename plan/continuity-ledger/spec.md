@@ -15,6 +15,18 @@ one small, generic Engine change, kept in its own commit: on a user edit of a ge
 text and a timestamp in the message's `extra`. That is an edit record, not tracker code, so it fits P4. Fact-coverage
 scores from model-made fact lists are not the measure.
 
+**Success, as Ben defined it (2026-11-27):** a change succeeds if it lowers how often players have to fix a reply:
+fewer hand edits, fewer or resolved personal notes, fewer swipes. All three are recorded already, so no one has to
+supervise agent output by hand; `scripts/outcome_rates.py` reports them per chat and narrator model, plus their
+union (`fixed`: the reply was swiped, edited or noted). A thumbs up/down per reply, analysed the same Bayesian way,
+is an option if the Engine adds it. Baseline since edit records began (11-22 to 11-27): Dartalia Two 14.7% of 279
+replies fixed (Opus); Ben's "Arryn, Ellie" 15.2% of 79 (Sonnet) and 9.5% of 42 (Opus).
+
+The 11-22 fact-list corpus (`~/codex-eval/*/…facts*`) is **retired as gold** (Ben's review, 2026-11-27): its facts
+merge several messages and cite one (details first appear 1–10 messages earlier), keep surface trivia and miss the
+ask-and-answer that matters, take out-of-story notes as story state, and split at the wrong unit. Every coverage
+score built on it (1.1 below, the 11-22 spike numbers in `README.md`) is unvalidated.
+
 ### 1.1 What Erin's codex does that Marinara does not
 
 Erin rebuilds a codex in ChatGPT and imports two things by hand. The first is a lorebook of five entries: the current
@@ -23,7 +35,7 @@ chapter archive she pastes section by section into a vector lorebook. Set agains
 (character tracker, persona stats, quest, Lorebook Keeper, CYOA, illustrator, aside):
 
 The chapter archive is what Advanced Memory's scene records already are. After her 11-22 re-scan they are 33 scenes
-of about 15 messages, and they scored well above her codex on the same facts. Whether the live recall works for her
+of about 15 messages, and they scored well above her codex on the same facts (on the retired fact list, so unvalidated). Whether the live recall works for her
 is still unverified (the Loki check in the TODO). Once it is, she can stop pasting the archive.
 
 The current-scene entry is mostly tracker state: place, time and who is present (world state, which she does not
@@ -92,6 +104,18 @@ The model is a small Bayesian one, computed in code by grid or Gibbs sampling, w
 - The output is the posterior probability that the block lowers the leak rate, and by how much.
 - Chats are pooled by narrator model (Opus behaves differently from GLM), with partial pooling across chats on the
   same model.
+
+**The same design compares any supporting-context change (Ben, 2026-11-27).** The hard part is that narrator model
+strength and supporting context are confounded across chats and weeks. Randomising the context condition per turn
+inside one chat, and pooling by the narrator model recorded on each reply (`extra.generationInfo.model`), separates
+them. Outcomes are the player fixes in section 1 (any turn, not only at-risk ones), with the Gemma judge optional.
+An agent model (Gemma vs a candidate such as Inkling) cannot be swapped per turn on the shared GPUs, so its arm is
+assigned per request at the proxy: agent calls, never the narrator's, go to the local model or a NanoGPT stand-in at
+random, logged per reply. NanoGPT's weekly input limit is about 60M tokens (10.3M used = 17% on 11-27; 30-day peak
+85%); all local agent traffic is about 7M a week. Scoring agent outputs directly was considered and set aside: output
+errors snowball through later turns, so the player-fix outcome is the cleaner measure. Rough scale: at a 15% fix rate,
+a 25% relative drop needs about 1,300 replies per arm to stand out (6–7 weeks of Erin's play at 50/50); the posterior
+shows leaning evidence earlier.
 
 There is no fixed sample size. The posterior is read whenever the matrix row is checked. The decision thresholds
 (keep the block when P(better) is high enough, switch it off when P(worse) is) are settings Ben sets. Per Q4, any

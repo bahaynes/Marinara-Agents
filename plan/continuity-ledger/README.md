@@ -35,6 +35,10 @@ this area without first updating this folder (memory: `build_dont_rederive`).
 - [x] Ben: run with the placeholders (0.2/0.8, pOn 0.5) for now (11-22); keep/switch-off thresholds still open. Labels: classified by reading, no prefix (Ben 11-22).
 - [x] Impersonate traced (11-22): post-processing runs on impersonated turns unless "Block agents" is ticked, and Ben and Erin both tick it (Erin: 1127 of 1245 impersonated turns since 11-01; agents ran on 117 of the 118 unblocked). The extractor now reads those messages as `player_turn` on the next reply; blocked-mode replay still caught every milestone.
 - [ ] Each later phase gets its own spec, in the order G1 gives.
+- [x] Success measure set (Ben, 2026-11-27): fewer hand edits, personal notes and swipes per reply, from storage, no hand
+  supervision (spec 1); baseline by `scripts/outcome_rates.py`. The 11-22 fact-list corpus is retired as gold.
+- [ ] Per-turn randomised context comparisons for any supporting-context change, pooled by narrator model (spec 3);
+  agent models via per-request proxy routing to a NanoGPT stand-in. Thumbs up/down per reply: optional Engine work.
 
 ## Evidence and results
 
@@ -49,7 +53,7 @@ Outside git (they contain Erin's story text), in `~/codex-eval/`:
 | Chaos Royals data, verdicts, salience | `chaos-royals/` |
 | Erin's codex v7 (ChatGPT) | `~/Dartalia_Two_Codex_v7-*.zip` |
 
-Results from 11-22, short:
+Results from 11-22, short (coverage numbers below rest on the retired fact list: unvalidated):
 
 - GLM judges like Sonnet on totals but agrees on only 66–70% of facts. Use one judge per comparison.
 - A structured always-on block beat prose summaries on coverage, but it duplicates trackers. Dropped.
