@@ -1,0 +1,33 @@
+[
+  {
+    "id": "npc-agendas",
+    "name": "NPC Agendas",
+    "description": "Gives every named NPC an off-screen agenda that advances each turn, and shows the narrator the few that matter now, so people come back mid-errand instead of frozen where they were left.",
+    "author": "custom-mods",
+    "phase": "post_processing",
+    "enabledByDefault": false,
+    "defaultInjectAsSection": false,
+    "category": "tracker",
+    "modeAllowlist": ["roleplay", "game"],
+    "defaultTools": [],
+    "defaultSettings": {
+      "resultType": "context_injection",
+      "contextSize": 4,
+      "maxTokens": 700,
+      "temperature": 0,
+      "surfaceCap": 5,
+      "contextSources": {
+        "chatHistory": true,
+        "characters": false,
+        "persona": false,
+        "activatedLorebookEntries": false,
+        "chatSummary": false,
+        "authorNotes": false,
+        "trackerData": false,
+        "recalledMemories": false
+      }
+    },
+    "execution": "pipeline",
+    "defaultPromptTemplate": "You track what each named non-player character (NPC) in this story is doing, including off screen. Code keeps the step counters; you only report what this turn shows.\n\nRead the newly completed turn in <assistant_response>. Use recent chat history only to resolve who is meant.\n\n<agent_runtime_context> holds, from before this turn:\n- playerLocation: where the player was\n- tracked: known NPCs as [name, agenda, step, location]\n- inSceneLastTurn: NPCs who were in the scene\n- needAgenda: NPCs who need a new agenda (none yet, finished, or left the scene)\n- surfaced: the agenda lines the narrator was shown for this turn, each with a \"not yet\" item (what has not happened)\n- notNpcs: the player's own character; never list it\n\nReturn ONLY one JSON object:\n{\"here\":\"...\",\"onScreen\":[\"...\"],\"agendas\":[{\"npc\":\"...\",\"agenda\":\"...\",\"steps\":1,\"location\":\"...\",\"kind\":\"mundane\"}],\"completed\":[\"...\"],\"contradicted\":[\"...\"]}\n\n- here: the place the player is at the end of this turn, in a few words. Reuse the same wording as playerLocation when they have not moved.\n- onScreen: every NAMED NPC present in the scene at the end of this turn (speaking, acting or plainly there). Use the exact name from tracked when the NPC is known. Unnamed people are never listed.\n- agendas: a new agenda for each NPC who needs one: anyone in needAgenda, any NPC newly named this turn, and anyone in inSceneLastTurn who leaves the scene in this turn. An agenda is a short goal they would plausibly pursue next, given who they are and what just happened (rest, eat, work, study, travel somewhere, investigate something, repair something, make amends, confront someone). steps = how many turns it takes, 1 to 3 (up to 5 for something big). location = where they pursue it (for travel, the destination). kind = one of mundane, travel, research, repair, rest, reconcile, confront. Do not replace an agenda that is still running.\n- completed: NPCs whose agenda this turn shows finished on screen.\n- contradicted: NPCs from surfaced whom this turn shows doing their \"not yet\" item already, or somewhere or doing something their agenda rules out, with no reason given in the story.\n\nReturn empty lists when nothing applies. Never guess. Never output reasoning, markdown, or text outside the JSON."
+  }
+]

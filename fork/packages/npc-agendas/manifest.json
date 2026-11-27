@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "capabilityApi": {
+    "major": 1,
+    "minor": 19
+  },
+  "builtAgainst": {
+    "engineVersion": "2.5.0",
+    "engineCommit": "b19bfbd9f4455205eb715452beb28e342c196269"
+  },
+  "id": "npc-agendas",
+  "name": "NPC Agendas",
+  "version": "0.1.0",
+  "description": "Every named NPC gets an agenda (goal, step, location) that code advances while they are off screen. The narrator sees only the few that matter now (agent setting surfaceCap, default 5), with the entry rules, so NPCs come back mid-errand. Logs per reply whether the narrator pulled in an NPC it was not shown or contradicted one it was, for the narration matrix. Add the Agent in Chat Settings → Agents → Tracker Agents for Roleplay and Game modes.",
+  "engine": {
+    "min": "2.5.0",
+    "maxExclusive": "4.0.0"
+  },
+  "kind": [
+    "agent"
+  ],
+  "entrypoints": {
+    "agents": "agents.json",
+    "server": "server.mjs"
+  },
+  "files": [
+    {
+      "path": "agendas.mjs",
+      "sha256": "56f4cd4b102196ddd91b034524ca4a5323258fea21ada1e3b27ae6394d935b5b",
+      "bytes": 10669
+    },
+    {
+      "path": "agents.json",
+      "sha256": "ddf2731a4c47632045fd83e75a07eb8688cdca8e73260e2db66dfa38a567fad8",
+      "bytes": 3353
+    },
+    {
+      "path": "server.mjs",
+      "sha256": "13b7311c9ca0405c8865523e95a55adb0b100c32162de433b9e14896d02df437",
+      "bytes": 7502
+    }
+  ],
+  "permissions": [
+    "agent-runtime",
+    "chat-read",
+    "prompt-context",
+    "storage"
+  ],
+  "restartRequired": true
+}
