@@ -64,6 +64,24 @@ agenda step completed, which notebook entries to add or close). That is what Gem
 
 Step 2 reports each module apart and does not hide gaps in an average.
 
+### Decisions (Ben, 2026-11-27)
+
+- **Exit gate: Erin prefers it.** She has turned off most of what was built for her. Done means she chooses
+  these agents over her ChatGPT copy-paste codex and over Frankenstein's block. Matching Opus's block (step 2) is
+  only the entry ticket to offering it. It is a high bar.
+- **Three packages**, one per gap (agendas, notebook, bonds), so each can be enabled alone. The fork's other
+  unfinished packages get cleaned up for the same reason: built, never adopted.
+- **Agendas have a cap, like the quest tracker's WIP limit.** Every named NPC is tracked; only the active ones
+  (cap is a setting) are surfaced to the narrator. Off-screen ticking runs for all of them in code.
+- **Who broke it: narrator or agent.** When the narrator moves an NPC the agent did not surface, or acts against a
+  surfaced agenda, the agent's output records which case it was:
+  - *Unsurfaced NPC acts*: the narrator pulled them in for the scene. Not a narrator error; the agent should
+    promote that NPC to active. If this happens often, the surfacing rule is wrong (an agent problem).
+  - *Surfaced agenda contradicted*: the narrator ignored what it was given. That is a narrator problem, or the
+    injection wording; count it per narrator model.
+  These counts go to the narration matrix, so a bad result is assigned to the right side before anyone changes
+  the agent.
+
 ## Step 2: offline replay with the real agents
 
 - **Turns:** a run of consecutive Dartalia Two turns, so state builds and snowballs the way it would live.
