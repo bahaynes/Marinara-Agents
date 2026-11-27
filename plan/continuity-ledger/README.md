@@ -37,6 +37,8 @@ this area without first updating this folder (memory: `build_dont_rederive`).
 - [ ] Each later phase gets its own spec, in the order G1 gives.
 - [x] Success measure set (Ben, 2026-11-27): fewer hand edits, personal notes and swipes per reply, from storage, no hand
   supervision (spec 1); baseline by `scripts/outcome_rates.py`. The 11-22 fact-list corpus is retired as gold.
+- [ ] Replace Freaky Frankenstein's Internal States (53% of Erin's Opus output) with Marinara agents: `ff-agents.md`.
+  Step 1 module-to-agent map, step 2 offline replay of the real agents with the block stripped from every input.
 - [ ] Per-turn randomised context comparisons for any supporting-context change, pooled by narrator model (spec 3);
   agent models via per-request proxy routing to a NanoGPT stand-in. Thumbs up/down per reply: optional Engine work.
 
