@@ -30,3 +30,12 @@ chat narrates the lead-in and one aftermath reply.
 
 ## Not doing
 Narrated tactical combat in the chat; building actors in Foundry by hand; a sheet converter; fresh maps per fight.
+
+## Slice 0 findings (first fight, 2026-11-28, Kaldhof)
+- **Workload:** solo, the player runs the foes, both companions and their own character. That is a babysitting job, the
+  opposite of the side-screen goal. Foe and ally turns need automating before this is a good loop (options: Claude drives
+  foes/allies through the Foundry gateway for now; later code tactics for foes and a cheap local-model pick for allies).
+- **Bridge bug:** ending an older, unrelated combat posted its recap into the newly linked chat. The bridge needs to send
+  only combats that belong to the linked chat (e.g. combats started after linking, or a scene/combat flag set at staging).
+- The gateway (foundry-mcp-gateway) is reachable over plain HTTP JSON-RPC from a script; no MCP registration needed to
+  read combat state. It is bound to the world with the MCP-Bot user (currently testworlddonotupvote).
