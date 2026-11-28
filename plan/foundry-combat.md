@@ -1,0 +1,32 @@
+# Foundry combat handoff (Phase 2)
+
+Status: plan, 2026-11-28. Phase 1 (Foundry → Marinara recap) is built: Engine `POST /api/chats/:id/foundry/combat-result`
+(marinara-engine 7c42cbfa07) and the `marinara-bridge` Foundry module (`minecraftdocker/foundryvtt/local-modules`).
+
+## Why
+Narrated 5e combat costs one strong-model reply per action, move and bonus action. Foundry (dnd5e 6.1.1 + midi-qol + DAE)
+already runs the rules, and ddb-importer brings D&D Beyond characters in with their features. Combat goes there; the
+chat narrates the lead-in and one aftermath reply.
+
+## Decisions (Ben, 2026-11-28)
+- Player characters and companions are built on D&D Beyond and imported with ddb-importer. No sheet → actor converter.
+- Maps are reused: one forge blueprint per recurring site, rendered once. The forge's procedural layout with
+  Dungeondraft assets is the fallback for a site with no map.
+- Our ruleset sheet stays the out-of-combat layer (checks, saves, slots, the narrator's view). Feature gaps there
+  (invocations, Scribes) drop in priority.
+
+## Slices — each one is useful on its own; stop after any of them
+0. **Prove the loop by hand, no code.** At the first real fight in a chat, Claude uses the forge MCP and the Foundry
+   gateway: pick or render the site map, create the scene, place the party's imported actors and compendium foes,
+   set `marinara-bridge` chatId to the chat. Ben plays it in Foundry; the bridge posts the recap; the narrator writes the
+   aftermath. Record what broke. Exit: one fight completed end to end.
+1. **One command does slice 0.** A forge script/MCP tool `forge_stage_fight {chatId, site, foes[]}` that does the
+   scene + tokens + bridge setting. Party = actors whose names match the chat's party. Exit: slice 0 in one call.
+2. **Button in the chat.** Engine: a "Fight in Foundry" action on a roleplay ruleset chat that calls slice 1 with the
+   site and foes from one cheap local-model call (names only; budget via `forge_calc_encounter`, positions in code).
+   Exit: Ben starts a fight without Claude.
+3. **Later, only if wanted:** Mist as a scene region (hold-breath clock, lights out below the line), map library
+   growth, NPC foes from the chat's NPC registry.
+
+## Not doing
+Narrated tactical combat in the chat; building actors in Foundry by hand; a sheet converter; fresh maps per fight.
