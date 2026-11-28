@@ -16,6 +16,7 @@ import { readFile, writeFile } from "node:fs/promises";
 import { resolve, dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
+const KNOWN_LIST_CLASSES = new Set(["bard", "ranger", "sorcerer", "warlock"]);
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(__dirname, "..");
 
@@ -472,11 +473,17 @@ export async function importDndBeyondFields(rawFields, layout = [], options = {}
     const key = name.toLowerCase();
     const catalogEntry = spellCatalog.get(key);
     // D&D Beyond: "O" = not prepared, "P" = always prepared, any filled marker = prepared. Cantrips need no preparing.
+    // Known-list classes (bard, ranger, sorcerer, warlock) print only the spells they have, all as "O": those are prepared.
     const marker = String(rawFields[`spellPrepared${sIdx}`] || "").trim();
     const level = headerLevels.get(sIdx) ?? catalogEntry?.level ?? 0;
     const prepared =
       level === 0 ||
       /always prepared/i.test(rawFields[`spellSource${sIdx}`] || "") ||
+      KNOWN_LIST_CLASSES.has(
+        String(rawFields[`spellSource${sIdx}`] || "")
+          .trim()
+          .toLowerCase(),
+      ) ||
       !["", "O", "0", "false", "-", "--"].includes(marker);
 
     const existing = spellByName.get(key);
@@ -534,8 +541,14 @@ export async function importDndBeyondFields(rawFields, layout = [], options = {}
       const finesse = /finesse/i.test(notes) || /\b(?:dagger|dart|rapier|scimitar|shortsword|whip)\b/i.test(wpnName);
       const shoots = /ammunition/i.test(notes) || /bow|sling|blowgun/i.test(wpnName);
       const catalogRange = catalogWeapon ?? {};
+      // A feature attack the name doesn't explain (e.g. "Bardic Damage"): take the ability whose mod + proficiency is
+      // the printed to-hit, Strength first.
+      const printedHit = parseInteger(rawFields[`Wpn${i} AtkBonus`], NaN);
+      const fits = ["str", "dex", spellcastingAbility].find(
+        (ab) => ab && ab !== "none" && abilityMod(abilities[ab]) + proficiencyBonus === printedHit,
+      );
       row = {
-        ability: finesse ? "finesse" : shoots ? "dex" : "str",
+        ability: finesse ? "finesse" : shoots ? "dex" : (fits ?? "str"),
         finesse_or_ranged: finesse || shoots || ranged,
         loading: /loading/i.test(notes),
         reach: shoots ? 0 : /\breach\b/i.test(notes) ? 10 : 5,

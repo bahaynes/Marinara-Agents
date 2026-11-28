@@ -141,4 +141,36 @@ assert.equal(feature.get("Fire Pact").darkvision, undefined);
 assert.equal(feature.get("Fire Pact").resist, "fire"); // the choice is settled by the Defenses field
 assert.equal(feature.get("Fire Eater").resist, undefined); // ignoring resistance is not having it
 
+// A known-list caster prints only the spells it has, all "O": they are prepared. A feature attack the name doesn't
+// explain takes the ability whose mod + proficiency is the printed to-hit.
+{
+  const bard = {
+    CharacterName: "Test Bard",
+    "CLASS  LEVEL": "Bard 5",
+    STR: "10",
+    DEX: "16",
+    CON: "14",
+    INT: "8",
+    WIS: "8",
+    CHA: "18",
+    spellCastingAbility0: "CHA",
+    spellName0: "Song",
+    spellPrepared0: "O",
+    spellSource0: "Bard",
+    "Wpn Name": "Footwork Strike",
+    "Wpn1 AtkBonus": "+6",
+    "Wpn1 Damage": "1d8+3 Bludgeoning",
+  };
+  const { build: bardBuild } = await importDndBeyondFields(
+    bard,
+    [
+      { page: 1, y: 600, kind: "Header", idx: 0, value: "=== 1st LEVEL ===" },
+      { page: 1, y: 590, kind: "Name", idx: 0 },
+    ],
+    { ruleset: "5e-2024" },
+  );
+  assert.equal(bardBuild.lists.spells[0].prepared, true);
+  assert.equal(bardBuild.lists.attacks[0].ability, "dex");
+}
+
 console.log("dndbeyond import: ok");
