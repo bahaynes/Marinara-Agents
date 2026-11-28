@@ -11,6 +11,7 @@
  *   node scripts/import-dndbeyond-pdf.mjs <path-to-pdf> [--ruleset 5e-2024|5e-2014] [--out <output.json>]
  */
 
+import { existsSync } from "node:fs";
 import { readFile, writeFile } from "node:fs/promises";
 import { resolve, dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -18,11 +19,18 @@ import { fileURLToPath } from "node:url";
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(__dirname, "..");
 
-// Path to pdfjs-dist in the workspace or engine
-const PDFJS_PATH = resolve(
-  ROOT,
-  "../marinara-engine/.pnpm/pdfjs-dist@5.4.296/node_modules/pdfjs-dist/legacy/build/pdf.mjs",
-);
+// pdfjs-dist lives in the sibling marinara-engine checkout's .pnpm store. Look from every ancestor directory
+// (a worktree sits several levels below the checkout), or take PDFJS_PATH from the environment.
+const PDFJS_REL = "marinara-engine/.pnpm/pdfjs-dist@5.4.296/node_modules/pdfjs-dist/legacy/build/pdf.mjs";
+function findPdfjs() {
+  if (process.env.PDFJS_PATH) return resolve(process.env.PDFJS_PATH);
+  for (let dir = ROOT; dirname(dir) !== dir; dir = dirname(dir)) {
+    const candidate = join(dir, "..", PDFJS_REL);
+    if (existsSync(candidate)) return candidate;
+  }
+  return resolve(ROOT, "..", PDFJS_REL);
+}
+const PDFJS_PATH = findPdfjs();
 
 const SKILL_MAP = Object.freeze({
   AcrobaticsProf: "acrobatics",
@@ -140,8 +148,12 @@ function parseFeaturesText(featureBlocks) {
   const features = [];
   let currentClass = "";
 
-  for (const block of featureBlocks) {
-    if (!block) continue;
+  // The export splits one long text over FeaturesTraits1..6 mid-sentence; read them as one text.
+  const joined = featureBlocks.filter(Boolean).reduce((all, next) => {
+    const startsEntry = /^\s*(?:\*|\||===)/.test(next);
+    return all ? all.replace(/\s+$/, "") + (startsEntry ? "\n" : " ") + next.replace(/^[ \t]+/, "") : next;
+  }, "");
+  for (const block of joined ? [joined] : []) {
     const lines = block.split("\n");
     let currentTitle = "";
     let currentDescLines = [];
@@ -164,6 +176,11 @@ function parseFeaturesText(featureBlocks) {
       if (headerMatch) {
         flush();
         currentClass = headerMatch[1].trim().toLowerCase();
+        continue;
+      }
+      if (/^===\s*FEATS\s*===/i.test(line)) {
+        flush();
+        currentClass = "feat";
         continue;
       }
       const speciesHeaderMatch = line.match(/^===\s*(.+?)\s*(?:SPECIES|RACE)\s*TRAITS\s*===/i);
@@ -205,33 +222,131 @@ function splitChoiceFeature(feature) {
   return rows;
 }
 
-export async function importDndBeyondPdf(pdfPath, options = {}) {
-  const rulesetId = options.ruleset || "5e-2024";
-  const pdfjs = await import(PDFJS_PATH);
+const SPELL_ROW = /^spell(Header|Name)(\d+)$/;
 
+/** Read every form field (first value per name, names trimmed: D&D Beyond leaves trailing spaces on some) and
+ *  the page position of the spell header/name widgets, which is the only thing that says which level a row is. */
+async function readPdfFields(pdfPath) {
+  const pdfjs = await import(PDFJS_PATH);
   const fileBuf = await readFile(pdfPath);
   const pdfDoc = await pdfjs.getDocument({
     data: new Uint8Array(fileBuf),
     standardFontDataUrl: resolve(dirname(PDFJS_PATH), "../../standard_fonts/") + "/",
   }).promise;
 
-  const rawFields = {};
-  const pagesData = [];
-
+  const fields = {};
+  const layout = [];
   for (let pageNum = 1; pageNum <= pdfDoc.numPages; pageNum++) {
     const page = await pdfDoc.getPage(pageNum);
-    const annots = await page.getAnnotations();
-    const pageFields = {};
-    for (const a of annots) {
-      if (a.fieldName) {
-        pageFields[a.fieldName] = a.fieldValue;
-        if (rawFields[a.fieldName] === undefined) {
-          rawFields[a.fieldName] = a.fieldValue;
-        }
-      }
+    for (const a of await page.getAnnotations()) {
+      const name = a.fieldName?.trim();
+      if (!name) continue;
+      if (fields[name] === undefined) fields[name] = a.fieldValue;
+      const row = name.match(SPELL_ROW);
+      if (row) layout.push({ page: pageNum, y: a.rect[3], kind: row[1], idx: Number(row[2]), value: a.fieldValue });
     }
-    pagesData.push({ pageNum, annotations: annots, fields: pageFields });
   }
+  return { fields, layout };
+}
+
+/** Spell level per `spellName<idx>`: the last `=== 1st LEVEL ===` / `=== CANTRIPS ===` header above it, reading
+ *  pages in order and each page top to bottom (a page that continues a list carries no header of its own). */
+export function spellLevelsFromLayout(layout) {
+  const levels = new Map();
+  let current = null;
+  for (const item of [...layout].sort((a, b) => a.page - b.page || b.y - a.y)) {
+    if (item.kind === "Header") {
+      const text = String(item.value || "");
+      const ordinal = text.match(/(\d+)(?:st|nd|rd|th)\s+LEVEL/i);
+      current = ordinal ? Number(ordinal[1]) : /CANTRIP/i.test(text) ? 0 : current;
+    } else if (current !== null) {
+      levels.set(item.idx, current);
+    }
+  }
+  return levels;
+}
+
+const DAMAGE_TYPES = [
+  "acid",
+  "bludgeoning",
+  "cold",
+  "fire",
+  "force",
+  "lightning",
+  "necrotic",
+  "piercing",
+  "poison",
+  "psychic",
+  "radiant",
+  "slashing",
+  "thunder",
+];
+
+const abilityMod = (score) => Math.floor((score - 10) / 2);
+const clamp = (n, lo, hi) => Math.min(hi, Math.max(lo, n));
+const cut = (text, max) => (text.length <= max ? text : text.slice(0, max - 1).trimEnd() + "…");
+
+/** "1d6-1 Bludgeoning" -> dice without the ability modifier baked in, and the damage type. */
+function parseDamage(text) {
+  const m = String(text || "").match(/^\s*(\d+d\d+|\d+)\s*(?:[+-]\s*\d+)?\s*(.*)$/i);
+  return m
+    ? {
+        dice: m[1],
+        type: m[2]
+          .trim()
+          .toLowerCase()
+          .split(/[\s,(/]/)[0],
+      }
+    : { dice: "", type: "" };
+}
+
+/** Split a D&D Beyond `=== ARMOR ===` ... `=== LANGUAGES ===` block into one row per item. */
+function parseProficiencies(profLang) {
+  const prefixes = { ARMOR: "Armor", WEAPONS: "Weapons", TOOLS: "Tools", LANGUAGES: "Languages" };
+  const rows = [];
+  const re = /===\s*(ARMOR|WEAPONS|TOOLS|LANGUAGES)\s*===\s*\n([\s\S]*?)(?====|$)/gi;
+  for (const m of profLang.matchAll(re)) {
+    const prefix = prefixes[m[1].toUpperCase()];
+    for (const item of m[2].split(/[,\n]/)) {
+      const name = item.replace(/\([^)]*\)/g, "").trim();
+      if (name) rows.push({ name: cut(`${prefix}: ${name}`, 80) });
+    }
+  }
+  return rows;
+}
+
+const BOILERPLATE = /Activate [^.]*? by clicking on this feature[^.]*\.(?:\s*Deselect it[^.]*\.)?/gi;
+function cleanFeatureText(text) {
+  const clean = text.replace(BOILERPLATE, " ").replace(/\s+/g, " ").trim();
+  if (clean.length <= 800) return clean;
+  const head = clean.slice(0, 799);
+  const sentence = head.lastIndexOf(". ");
+  return sentence > 400 ? head.slice(0, sentence + 1) : cut(clean, 800);
+}
+
+/** Numeric/typed columns a feature row can fill from its own text. */
+function featureExtras(feature, defenseTypes) {
+  const extras = {};
+  const feet = /^(?:superior )?darkvision$/i.test(feature.name) && feature.text.match(/(\d+)\s*(?:feet|ft)/i);
+  if (feet) extras.darkvision = parseInt(feet[1], 10);
+  for (const m of feature.text.matchAll(/\b(?:have|has|gain|gains)\s+resistances?\s+to\s+([^.•]*)/gi)) {
+    const found = DAMAGE_TYPES.filter((t) => new RegExp(`\\b${t}\\b`, "i").test(m[1]));
+    // "Fire damage or Poison damage" is a choice only the sheet's Defenses field settles.
+    const chosen = /\bor\b/i.test(m[1]) ? found.filter((t) => defenseTypes.includes(t)) : found;
+    if (chosen.length) extras.resist = chosen.join(", ");
+  }
+  return extras;
+}
+
+export async function importDndBeyondPdf(pdfPath, options = {}) {
+  const { fields, layout } = await readPdfFields(pdfPath);
+  return importDndBeyondFields(fields, layout, options);
+}
+
+/** Build the envelope from already-read form fields (`fields`) and spell widget positions (`layout`). */
+export async function importDndBeyondFields(rawFields, layout = [], options = {}) {
+  const rulesetId = options.ruleset || "5e-2024";
+  const rulesetDoc = JSON.parse(await readFile(join(ROOT, "packages", `ruleset-${rulesetId}`, "ruleset.json"), "utf8"));
 
   // 1. Meta & Core
   const characterName = rawFields.CharacterName || "Unknown Character";
@@ -327,97 +442,150 @@ export async function importDndBeyondPdf(pdfPath, options = {}) {
     }
   }
 
-  // 10. Attacks list
-  const attacks = [];
-  for (let i = 1; i <= 8; i++) {
-    const nameField = i === 1 ? "Wpn Name" : `Wpn Name ${i}`;
-    const atkField = i === 1 ? "Wpn1 AtkBonus" : `Wpn${i} AtkBonus `;
-    const dmgField = i === 1 ? "Wpn1 Damage" : `Wpn${i} Damage `;
-    const noteField = `Wpn Notes ${i}`;
+  const totalLevel = Object.values(levels).reduce((sum, n) => sum + n, 0);
+  const proficiencyBonus = 2 + Math.floor((Math.max(totalLevel, 1) - 1) / 4);
 
-    const wpnName = rawFields[nameField.trim()];
-    if (!wpnName || !wpnName.trim()) continue;
-
-    const dmgStr = rawFields[dmgField.trim()] || "";
-    const notesStr = rawFields[noteField] || "";
-    const dmgParts = dmgStr.trim().split(/\s+/);
-    const dice = dmgParts[0] || "1d4";
-    const dmgType = dmgParts[1]?.toLowerCase() || "bludgeoning";
-
-    attacks.push({
-      name: wpnName.trim(),
-      ability: /crossbow|bow|dart|sling/i.test(wpnName) ? "dex" : "str",
-      proficient: true,
-      finesse_or_ranged: /crossbow|bow|dart|sling|finesse/i.test(wpnName + notesStr),
-      loading: /loading/i.test(notesStr),
-      bonus: 0,
-      damage: dice,
-      damage_type: dmgType,
-      reach: 0,
-      range: notesStr.match(/Range \((\d+)\//)?.[1] ? parseInt(notesStr.match(/Range \((\d+)\//)[1], 10) : 0,
-      long_range: notesStr.match(/Range \(\d+\/(\d+)\)/)?.[1]
-        ? parseInt(notesStr.match(/Range \(\d+\/(\d+)\)/)[1], 10)
-        : 0,
-    });
-  }
-
-  // 11. Spells list
-  const spellsCatalogPath = join(ROOT, "packages", `ruleset-${rulesetId}`, "catalogs", "spells.json");
-  let spellsCatalogMap = new Map();
-  try {
-    const catalogData = JSON.parse(await readFile(spellsCatalogPath, "utf8"));
-    for (const s of catalogData) {
-      spellsCatalogMap.set(s.name.toLowerCase(), s);
+  // 10. Spells list
+  const catalogRows = async (catalog) => {
+    try {
+      const doc = JSON.parse(
+        await readFile(join(ROOT, "packages", `ruleset-${rulesetId}`, "catalogs", catalog), "utf8"),
+      );
+      return new Map(doc.entries.map((e) => [e.label.toLowerCase(), e.rows[0].values]));
+    } catch {
+      return new Map(); // No catalog for this ruleset: fall back to what the sheet itself says.
     }
-  } catch {
-    // If catalog not available, fallback to header layout
-  }
+  };
+  const spellCatalog = await catalogRows("spells.json");
+  const spellClasses = new Set(
+    rulesetDoc.sheet.lists.find((l) => l.id === "spells").columns.find((c) => c.id === "class").values,
+  );
+  const headerLevels = spellLevelsFromLayout(layout);
 
   const spells = [];
-  const seenSpells = new Set();
-  for (let sIdx = 0; sIdx <= 99; sIdx++) {
-    const name = rawFields[`spellName${sIdx}`];
-    if (!name || !name.trim()) continue;
-    const cleanName = name.trim();
-    if (seenSpells.has(cleanName.toLowerCase())) continue;
-    seenSpells.add(cleanName.toLowerCase());
+  const spellByName = new Map();
+  const spellAttack = new Map(); // lower-case name -> { bonus, range } for spells that roll to hit
+  for (let sIdx = 0; sIdx <= 199; sIdx++) {
+    const rawName = rawFields[`spellName${sIdx}`]?.trim();
+    if (!rawName) continue;
+    const name = rawName.replace(/\s*\[R\]\s*$/i, "").trim();
+    const key = name.toLowerCase();
+    const catalogEntry = spellCatalog.get(key);
+    // D&D Beyond: "O" = not prepared, "P" = always prepared, any filled marker = prepared. Cantrips need no preparing.
+    const marker = String(rawFields[`spellPrepared${sIdx}`] || "").trim();
+    const level = headerLevels.get(sIdx) ?? catalogEntry?.level ?? 0;
+    const prepared =
+      level === 0 ||
+      /always prepared/i.test(rawFields[`spellSource${sIdx}`] || "") ||
+      !["", "O", "0", "false", "-", "--"].includes(marker);
 
-    const catalogEntry = spellsCatalogMap.get(cleanName.toLowerCase());
-    const prep = rawFields[`spellPrepared${sIdx}`];
-    const isPrepared = prep === "•" || prep === "X" || prep === "O" || prep === "true";
+    const existing = spellByName.get(key);
+    if (existing) {
+      existing.prepared ||= prepared; // an always-prepared copy beats the ordinary one
+      continue;
+    }
+    const source = String(rawFields[`spellSource${sIdx}`] || "").toLowerCase();
+    const row = {
+      name: cut(name, 80),
+      class: spellClasses.has(source) ? source : spellClasses.has(firstClass) ? firstClass : "any",
+      level,
+      prepared,
+      ritual: /\[R\]\s*$/i.test(rawName) || (catalogEntry?.ritual ?? false),
+      concentration:
+        /concentration/i.test(rawFields[`spellDuration${sIdx}`] || "") || (catalogEntry?.concentration ?? false),
+      notes: cut(String(rawFields[`spellNotes${sIdx}`] || "").trim(), 300),
+    };
+    if (key === "eldritch blast") row.eldritch_blast = 1;
+    spells.push(row);
+    spellByName.set(key, row);
+    const hit = String(rawFields[`spellSaveHit${sIdx}`] || "").trim();
+    if (/^[+-]\d+$/.test(hit))
+      spellAttack.set(key, { bonus: parseInt(hit, 10), range: String(rawFields[`spellRange${sIdx}`] || "") });
+  }
 
-    spells.push({
-      name: cleanName,
-      class: (rawFields[`spellSource${sIdx}`] || firstClass || "wizard").toLowerCase(),
-      level: catalogEntry?.level ?? (sIdx < 6 ? 0 : 1),
-      prepared: isPrepared,
-      ritual: catalogEntry?.ritual ?? false,
-      concentration: catalogEntry?.concentration ?? false,
-      notes: rawFields[`spellNotes${sIdx}`] || "",
+  // 11. Attacks list
+  const weaponCatalog = await catalogRows("weapons.json");
+  const attacks = [];
+  for (let i = 1; i <= 12; i++) {
+    const wpnName = rawFields[i === 1 ? "Wpn Name" : `Wpn Name ${i}`]?.trim();
+    if (!wpnName) continue;
+    const { dice, type } = parseDamage(rawFields[`Wpn${i} Damage`]);
+    if (!dice || Number(dice) === 0) continue; // "Unarmed Strike" prints 0 damage with a low Strength
+
+    const notes = String(rawFields[`Wpn Notes ${i}`] || "");
+    const spell = spellAttack.get(wpnName.toLowerCase());
+    const catalogWeapon = spell ? undefined : weaponCatalog.get(wpnName.toLowerCase());
+    const rangeNote = notes.match(/Range \((\d+)(?:\/(\d+))?\)/i);
+    const ranged = !!rangeNote || /ammunition|thrown/i.test(notes);
+
+    let row;
+    if (spell) {
+      const feet = parseInteger(spell.range.match(/(\d+)\s*(?:ft|feet)/i)?.[1], 0);
+      row = {
+        ability: spellcastingAbility === "none" ? "str" : spellcastingAbility,
+        finesse_or_ranged: false, // Sneak Attack and kin ask for a weapon
+        loading: false,
+        reach: feet ? 0 : 5,
+        range: feet,
+        long_range: 0,
+      };
+    } else {
+      // The weapons catalog's ability/finesse/reach are generic (str, 5 ft.), so only its ranges are used.
+      const finesse = /finesse/i.test(notes) || /\b(?:dagger|dart|rapier|scimitar|shortsword|whip)\b/i.test(wpnName);
+      const shoots = /ammunition/i.test(notes) || /bow|sling|blowgun/i.test(wpnName);
+      const catalogRange = catalogWeapon ?? {};
+      row = {
+        ability: finesse ? "finesse" : shoots ? "dex" : "str",
+        finesse_or_ranged: finesse || shoots || ranged,
+        loading: /loading/i.test(notes),
+        reach: shoots ? 0 : /\breach\b/i.test(notes) ? 10 : 5,
+        range: rangeNote ? parseInt(rangeNote[1], 10) : (catalogRange.range ?? 0),
+        long_range: rangeNote?.[2] ? parseInt(rangeNote[2], 10) : (catalogRange.long_range ?? 0),
+      };
+    }
+    // The to-hit the sheet prints is ability + proficiency + whatever else; only the "else" belongs in `bonus`.
+    const mod =
+      row.ability === "finesse"
+        ? Math.max(abilityMod(abilities.str), abilityMod(abilities.dex))
+        : abilityMod(abilities[row.ability]);
+    const printed = spell ? spell.bonus : parseInteger(rawFields[`Wpn${i} AtkBonus`], mod + proficiencyBonus);
+
+    attacks.push({
+      name: cut(wpnName, 80),
+      ability: row.ability,
+      proficient: true,
+      finesse_or_ranged: row.finesse_or_ranged,
+      loading: row.loading,
+      bonus: clamp(printed - mod - proficiencyBonus, -5, 10),
+      damage: dice,
+      damage_type: cut(type, 30),
+      reach: row.reach,
+      range: row.range,
+      long_range: row.long_range,
     });
   }
 
   // 12. Features list
-  const features = parseFeaturesText(featBlocks);
+  const defenseTypes = DAMAGE_TYPES.filter((t) =>
+    new RegExp(`resistances?[^\\n]*\\b${t}\\b`, "i").test(rawFields.Defenses || ""),
+  );
+  const parsedFeatures = parseFeaturesText(featBlocks);
   // The "<Class> Subclass" feature names the real subclass ("| Celestial Patron"); the regex above only guesses.
-  const subclassFeature = features.find((f) => /\bsubclass$/i.test(f.name) && /^\s*\|\s*\S/.test(f.text));
+  const subclassFeature = parsedFeatures.find((f) => /\bsubclass$/i.test(f.name) && /^\s*\|\s*\S/.test(f.text));
   if (subclassFeature)
     detectedSubclass = subclassFeature.text
       .replace(/^\s*\|\s*/, "")
       .split("\n")[0]
       .trim();
+  const features = parsedFeatures.map((f) => ({
+    name: cut(f.name, 80),
+    class: cut(f.class, 40),
+    text: cleanFeatureText(f.text),
+    ...featureExtras(f, defenseTypes),
+  }));
 
-  // 13. Proficiencies list
-  const proficiencies = [];
-  if (profLang) {
-    const toolsMatch = profLang.match(/===\s*TOOLS\s*===\s*\n([\s\S]+?)(?:===|$)/i);
-    if (toolsMatch) {
-      const toolLines = toolsMatch[1].trim().split("\n");
-      for (const t of toolLines) {
-        if (t.trim()) proficiencies.push({ name: t.trim() });
-      }
-    }
-  }
+  // 13. Proficiencies list: one row per armor, weapon group, tool and language
+  const proficiencies = parseProficiencies(profLang);
 
   // 14. Equipment & Inventory
   const inventory = [];
@@ -475,9 +643,6 @@ export async function importDndBeyondPdf(pdfPath, options = {}) {
   };
 
   // 16. Validate against ruleset evaluation
-  const rulesetDocPath = join(ROOT, "packages", `ruleset-${rulesetId}`, "ruleset.json");
-  const rulesetDoc = JSON.parse(await readFile(rulesetDocPath, "utf8"));
-
   let evaluation = null;
   try {
     const sheetEvaluator =
@@ -499,7 +664,7 @@ export async function importDndBeyondPdf(pdfPath, options = {}) {
     evaluation: evaluation
       ? {
           level: evaluation.derived("level"),
-          proficiencyBonus: evaluation.derived("slots_1") !== undefined ? 5 : 2,
+          proficiencyBonus,
         }
       : null,
   };
