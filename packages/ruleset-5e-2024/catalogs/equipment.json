@@ -1167,12 +1167,38 @@
   {
    "id": "breastplate",
    "label": "Breastplate",
-   "summary": "Breastplate",
+   "summary": "Medium armor. Armor Class 14 + Dex modifier (max 2).",
    "item": {
-    "category": "gear",
+    "category": "armor",
     "rarity": "common",
+    "slots": {
+     "body": 1
+    },
+    "requires": [
+     {
+      "value": {
+       "derived": "medium_armor_levels"
+      },
+      "atLeast": 1,
+      "otherwise": {
+       "keepsOn": [
+        "armor_untrained"
+       ]
+      }
+     }
+    ],
+    "tags": [
+     "medium_armor",
+     "mundane"
+    ],
     "stats": {
-     "weight": 20
+     "weight": 20,
+     "ac_base": 14,
+     "dex_cap": 2
+    },
+    "cost": {
+     "amount": 400,
+     "unit": "gp"
     }
    }
   },
@@ -1594,24 +1620,99 @@
   {
    "id": "chain-mail",
    "label": "Chain Mail",
-   "summary": "Chain Mail",
+   "summary": "Heavy armor. Armor Class 16. Strength 13, or speed -10 ft. Disadvantage on Stealth.",
    "item": {
-    "category": "gear",
+    "category": "armor",
     "rarity": "common",
+    "slots": {
+     "body": 1
+    },
+    "worn": {
+     "effects": [
+      "own-checks-disadvantage"
+     ],
+     "skills": [
+      "stealth"
+     ]
+    },
+    "requires": [
+     {
+      "value": {
+       "derived": "armor_speed_strength"
+      },
+      "atLeast": 13,
+      "otherwise": {
+       "modifiers": [
+        {
+         "to": "speed",
+         "flat": -10
+        }
+       ]
+      }
+     },
+     {
+      "value": {
+       "derived": "heavy_armor_levels"
+      },
+      "atLeast": 1,
+      "otherwise": {
+       "keepsOn": [
+        "armor_untrained"
+       ]
+      }
+     }
+    ],
+    "tags": [
+     "heavy_armor",
+     "mundane"
+    ],
     "stats": {
-     "weight": 55
+     "weight": 55,
+     "ac_base": 16,
+     "dex_cap": 0,
+     "dex_floor": 0
+    },
+    "cost": {
+     "amount": 75,
+     "unit": "gp"
     }
    }
   },
   {
    "id": "chain-shirt",
    "label": "Chain Shirt",
-   "summary": "Chain Shirt",
+   "summary": "Medium armor. Armor Class 13 + Dex modifier (max 2).",
    "item": {
-    "category": "gear",
+    "category": "armor",
     "rarity": "common",
+    "slots": {
+     "body": 1
+    },
+    "requires": [
+     {
+      "value": {
+       "derived": "medium_armor_levels"
+      },
+      "atLeast": 1,
+      "otherwise": {
+       "keepsOn": [
+        "armor_untrained"
+       ]
+      }
+     }
+    ],
+    "tags": [
+     "medium_armor",
+     "mundane"
+    ],
     "stats": {
-     "weight": 20
+     "weight": 20,
+     "ac_base": 13,
+     "dex_cap": 2
+    },
+    "cost": {
+     "amount": 50,
+     "unit": "gp"
     }
    }
   },
@@ -4421,12 +4522,46 @@
   {
    "id": "half-plate-armor",
    "label": "Half Plate Armor",
-   "summary": "Half Plate Armor",
+   "summary": "Medium armor. Armor Class 15 + Dex modifier (max 2). Disadvantage on Stealth.",
    "item": {
-    "category": "gear",
+    "category": "armor",
     "rarity": "common",
+    "slots": {
+     "body": 1
+    },
+    "worn": {
+     "effects": [
+      "own-checks-disadvantage"
+     ],
+     "skills": [
+      "stealth"
+     ]
+    },
+    "requires": [
+     {
+      "value": {
+       "derived": "medium_armor_levels"
+      },
+      "atLeast": 1,
+      "otherwise": {
+       "keepsOn": [
+        "armor_untrained"
+       ]
+      }
+     }
+    ],
+    "tags": [
+     "medium_armor",
+     "mundane"
+    ],
     "stats": {
-     "weight": 40
+     "weight": 40,
+     "ac_base": 15,
+     "dex_cap": 2
+    },
+    "cost": {
+     "amount": 750,
+     "unit": "gp"
     }
    }
   },
@@ -4633,12 +4768,38 @@
   {
    "id": "hide-armor",
    "label": "Hide Armor",
-   "summary": "Hide Armor",
+   "summary": "Medium armor. Armor Class 12 + Dex modifier (max 2).",
    "item": {
-    "category": "gear",
+    "category": "armor",
     "rarity": "common",
+    "slots": {
+     "body": 1
+    },
+    "requires": [
+     {
+      "value": {
+       "derived": "medium_armor_levels"
+      },
+      "atLeast": 1,
+      "otherwise": {
+       "keepsOn": [
+        "armor_untrained"
+       ]
+      }
+     }
+    ],
+    "tags": [
+     "medium_armor",
+     "mundane"
+    ],
     "stats": {
-     "weight": 12
+     "weight": 12,
+     "ac_base": 12,
+     "dex_cap": 2
+    },
+    "cost": {
+     "amount": 10,
+     "unit": "gp"
     }
    }
   },
@@ -5587,12 +5748,37 @@
   {
    "id": "leather-armor",
    "label": "Leather Armor",
-   "summary": "Leather Armor",
+   "summary": "Light armor. Armor Class 11 + Dex modifier.",
    "item": {
-    "category": "gear",
+    "category": "armor",
     "rarity": "common",
+    "slots": {
+     "body": 1
+    },
+    "requires": [
+     {
+      "value": {
+       "derived": "light_armor_levels"
+      },
+      "atLeast": 1,
+      "otherwise": {
+       "keepsOn": [
+        "armor_untrained"
+       ]
+      }
+     }
+    ],
+    "tags": [
+     "light_armor",
+     "mundane"
+    ],
     "stats": {
-     "weight": 10
+     "weight": 10,
+     "ac_base": 11
+    },
+    "cost": {
+     "amount": 10,
+     "unit": "gp"
     }
    }
   },
@@ -6724,12 +6910,45 @@
   {
    "id": "padded-armor",
    "label": "Padded Armor",
-   "summary": "Padded Armor",
+   "summary": "Light armor. Armor Class 11 + Dex modifier. Disadvantage on Stealth.",
    "item": {
-    "category": "gear",
+    "category": "armor",
     "rarity": "common",
+    "slots": {
+     "body": 1
+    },
+    "worn": {
+     "effects": [
+      "own-checks-disadvantage"
+     ],
+     "skills": [
+      "stealth"
+     ]
+    },
+    "requires": [
+     {
+      "value": {
+       "derived": "light_armor_levels"
+      },
+      "atLeast": 1,
+      "otherwise": {
+       "keepsOn": [
+        "armor_untrained"
+       ]
+      }
+     }
+    ],
+    "tags": [
+     "light_armor",
+     "mundane"
+    ],
     "stats": {
-     "weight": 8
+     "weight": 8,
+     "ac_base": 11
+    },
+    "cost": {
+     "amount": 5,
+     "unit": "gp"
     }
    }
   },
@@ -7073,12 +7292,61 @@
   {
    "id": "plate-armor",
    "label": "Plate Armor",
-   "summary": "Plate Armor",
+   "summary": "Heavy armor. Armor Class 18. Strength 15, or speed -10 ft. Disadvantage on Stealth.",
    "item": {
-    "category": "gear",
+    "category": "armor",
     "rarity": "common",
+    "slots": {
+     "body": 1
+    },
+    "worn": {
+     "effects": [
+      "own-checks-disadvantage"
+     ],
+     "skills": [
+      "stealth"
+     ]
+    },
+    "requires": [
+     {
+      "value": {
+       "derived": "armor_speed_strength"
+      },
+      "atLeast": 15,
+      "otherwise": {
+       "modifiers": [
+        {
+         "to": "speed",
+         "flat": -10
+        }
+       ]
+      }
+     },
+     {
+      "value": {
+       "derived": "heavy_armor_levels"
+      },
+      "atLeast": 1,
+      "otherwise": {
+       "keepsOn": [
+        "armor_untrained"
+       ]
+      }
+     }
+    ],
+    "tags": [
+     "heavy_armor",
+     "mundane"
+    ],
     "stats": {
-     "weight": 65
+     "weight": 65,
+     "ac_base": 18,
+     "dex_cap": 0,
+     "dex_floor": 0
+    },
+    "cost": {
+     "amount": 1500,
+     "unit": "gp"
     }
    }
   },
@@ -7775,12 +8043,47 @@
   {
    "id": "ring-mail",
    "label": "Ring Mail",
-   "summary": "Ring Mail",
+   "summary": "Heavy armor. Armor Class 14. Disadvantage on Stealth.",
    "item": {
-    "category": "gear",
+    "category": "armor",
     "rarity": "common",
+    "slots": {
+     "body": 1
+    },
+    "worn": {
+     "effects": [
+      "own-checks-disadvantage"
+     ],
+     "skills": [
+      "stealth"
+     ]
+    },
+    "requires": [
+     {
+      "value": {
+       "derived": "heavy_armor_levels"
+      },
+      "atLeast": 1,
+      "otherwise": {
+       "keepsOn": [
+        "armor_untrained"
+       ]
+      }
+     }
+    ],
+    "tags": [
+     "heavy_armor",
+     "mundane"
+    ],
     "stats": {
-     "weight": 40
+     "weight": 40,
+     "ac_base": 14,
+     "dex_cap": 0,
+     "dex_floor": 0
+    },
+    "cost": {
+     "amount": 30,
+     "unit": "gp"
     }
    }
   },
@@ -8072,12 +8375,46 @@
   {
    "id": "scale-mail",
    "label": "Scale Mail",
-   "summary": "Scale Mail",
+   "summary": "Medium armor. Armor Class 14 + Dex modifier (max 2). Disadvantage on Stealth.",
    "item": {
-    "category": "gear",
+    "category": "armor",
     "rarity": "common",
+    "slots": {
+     "body": 1
+    },
+    "worn": {
+     "effects": [
+      "own-checks-disadvantage"
+     ],
+     "skills": [
+      "stealth"
+     ]
+    },
+    "requires": [
+     {
+      "value": {
+       "derived": "medium_armor_levels"
+      },
+      "atLeast": 1,
+      "otherwise": {
+       "keepsOn": [
+        "armor_untrained"
+       ]
+      }
+     }
+    ],
+    "tags": [
+     "medium_armor",
+     "mundane"
+    ],
     "stats": {
-     "weight": 45
+     "weight": 45,
+     "ac_base": 14,
+     "dex_cap": 2
+    },
+    "cost": {
+     "amount": 50,
+     "unit": "gp"
     }
    }
   },
@@ -8281,12 +8618,36 @@
   {
    "id": "shield",
    "label": "Shield",
-   "summary": "Shield",
+   "summary": "Shield. +2 to Armor Class.",
    "item": {
-    "category": "gear",
+    "category": "shield",
     "rarity": "common",
+    "slots": {
+     "hands": 1
+    },
+    "requires": [
+     {
+      "value": {
+       "derived": "shield_levels"
+      },
+      "atLeast": 1,
+      "otherwise": {
+       "keepsOn": [
+        "armor_untrained"
+       ]
+      }
+     }
+    ],
+    "tags": [
+     "mundane"
+    ],
     "stats": {
-     "weight": 6
+     "weight": 6,
+     "ac_bonus": 2
+    },
+    "cost": {
+     "amount": 10,
+     "unit": "gp"
     }
    }
   },
@@ -9106,12 +9467,61 @@
   {
    "id": "splint-armor",
    "label": "Splint Armor",
-   "summary": "Splint Armor",
+   "summary": "Heavy armor. Armor Class 17. Strength 15, or speed -10 ft. Disadvantage on Stealth.",
    "item": {
-    "category": "gear",
+    "category": "armor",
     "rarity": "common",
+    "slots": {
+     "body": 1
+    },
+    "worn": {
+     "effects": [
+      "own-checks-disadvantage"
+     ],
+     "skills": [
+      "stealth"
+     ]
+    },
+    "requires": [
+     {
+      "value": {
+       "derived": "armor_speed_strength"
+      },
+      "atLeast": 15,
+      "otherwise": {
+       "modifiers": [
+        {
+         "to": "speed",
+         "flat": -10
+        }
+       ]
+      }
+     },
+     {
+      "value": {
+       "derived": "heavy_armor_levels"
+      },
+      "atLeast": 1,
+      "otherwise": {
+       "keepsOn": [
+        "armor_untrained"
+       ]
+      }
+     }
+    ],
+    "tags": [
+     "heavy_armor",
+     "mundane"
+    ],
     "stats": {
-     "weight": 60
+     "weight": 60,
+     "ac_base": 17,
+     "dex_cap": 0,
+     "dex_floor": 0
+    },
+    "cost": {
+     "amount": 200,
+     "unit": "gp"
     }
    }
   },
@@ -9312,12 +9722,37 @@
   {
    "id": "studded-leather-armor",
    "label": "Studded Leather Armor",
-   "summary": "Studded Leather Armor",
+   "summary": "Light armor. Armor Class 12 + Dex modifier.",
    "item": {
-    "category": "gear",
+    "category": "armor",
     "rarity": "common",
+    "slots": {
+     "body": 1
+    },
+    "requires": [
+     {
+      "value": {
+       "derived": "light_armor_levels"
+      },
+      "atLeast": 1,
+      "otherwise": {
+       "keepsOn": [
+        "armor_untrained"
+       ]
+      }
+     }
+    ],
+    "tags": [
+     "light_armor",
+     "mundane"
+    ],
     "stats": {
-     "weight": 13
+     "weight": 13,
+     "ac_base": 12
+    },
+    "cost": {
+     "amount": 45,
+     "unit": "gp"
     }
    }
   },
