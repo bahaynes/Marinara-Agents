@@ -44,3 +44,6 @@ Narrated tactical combat in the chat; building actors in Foundry by hand; a shee
   (no roll cards, no reactions). So an LLM-run turn needs an in-world harness: a GM-client module exposing act
   (`activity.use()` so midi-qol/DAE resolve), move (core movement: animation, walls, regions), state (current turn,
   positions, HP, conditions, reactions) and a turn guard. This slice comes before the chat button.
+- **State is one-way:** the bridge writes Foundry → chat at combat end only. Healing and slots spent in the chat between
+  fights never reach the Foundry actors, so the next fight starts from Foundry's stale values and its recap then
+  overwrites the chat's. Staging a fight (slice 1) must first push the chat's live HP/slots/conditions into the actors.
