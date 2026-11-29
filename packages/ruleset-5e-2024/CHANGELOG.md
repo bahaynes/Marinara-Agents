@@ -1,5 +1,11 @@
 # 5e (2024 Edition)
 
+## 1.1.6 - 2026-11-29
+
+- Armor and shields can be equipped: the 2024 catalog's Padded, Leather, Studded Leather, Hide, Chain Shirt, Scale Mail, Breastplate, Half Plate, Ring Mail, Chain Mail, Splint and Plate Armor are worn armor (body slot, base AC, Dexterity cap, Strength and Stealth where the table has them, training required), and the Shield wears in a hand for +2 AC. They were plain gear with no slot, so the inventory offered no Equip button.
+- The Artificer trains light armor, medium armor and shields, so its armor no longer counts as worn untrained.
+- Thieves' tools proficiency counts a Proficiencies row however it is spelled ("Tools: Thieves' Tools" from the tools catalog, "Thieves' Tools" from an imported sheet); only one exact spelling counted before.
+
 ## 1.1.5 - 2026-11-22
 
 - Fixed `Poison Spray` in the spells catalog: removed the leftover 2014 Constitution save and set its range to 30 ft for the 2024 ranged spell attack.

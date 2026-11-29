@@ -407,6 +407,60 @@ const ABILITY_PRIORITY = {
   Wizard: ["int", "con", "dex", "wis", "cha", "str"],
   Artificer: ["int", "con", "dex", "wis", "cha", "str"],
 };
+// 5etools armor types (LA/MA/HA, S for a shield, "|XPHB" on 2024 rows) as worn items: the slot, the AC
+// stats the ruleset's Armor Class reads, the training that keeps armor_untrained off, heavy armor's
+// Strength (speed -10 below it) and the Stealth disadvantage.
+const ARMOR_KINDS = {
+  LA: { tag: "light_armor", trained: "light_armor_levels", label: "Light armor" },
+  MA: { tag: "medium_armor", trained: "medium_armor_levels", label: "Medium armor" },
+  HA: { tag: "heavy_armor", trained: "heavy_armor_levels", label: "Heavy armor" },
+};
+function armorItem(it) {
+  const type = String(it.type ?? "").split("|")[0];
+  const cost = it.value ? { cost: { amount: it.value / 100, unit: "gp" } } : {};
+  const untrained = (derived) => ({ value: { derived }, atLeast: 1, otherwise: { keepsOn: ["armor_untrained"] } });
+  if (type === "S" && typeof it.ac === "number") {
+    return {
+      summary: `Shield. +${it.ac} to Armor Class.`,
+      item: {
+        category: "shield",
+        rarity: "common",
+        slots: { hands: 1 },
+        requires: [untrained("shield_levels")],
+        tags: ["mundane"],
+        stats: { weight: it.weight || 0, ac_bonus: it.ac },
+        ...cost,
+      },
+    };
+  }
+  const kind = ARMOR_KINDS[type];
+  if (!kind || typeof it.ac !== "number") return null;
+  const strength = Number(it.strength) || 0;
+  const dex = type === "LA" ? " + Dex modifier" : type === "MA" ? " + Dex modifier (max 2)" : "";
+  return {
+    summary: `${kind.label}. Armor Class ${it.ac}${dex}.${strength ? ` Strength ${strength}, or speed -10 ft.` : ""}${it.stealth ? " Disadvantage on Stealth." : ""}`,
+    item: {
+      category: "armor",
+      rarity: "common",
+      slots: { body: 1 },
+      ...(it.stealth ? { worn: { effects: ["own-checks-disadvantage"], skills: ["stealth"] } } : {}),
+      requires: [
+        ...(strength
+          ? [{ value: { derived: "armor_speed_strength" }, atLeast: strength, otherwise: { modifiers: [{ to: "speed", flat: -10 }] } }]
+          : []),
+        untrained(kind.trained),
+      ],
+      tags: [kind.tag, "mundane"],
+      stats: {
+        weight: it.weight || 0,
+        ac_base: it.ac,
+        ...(type === "MA" ? { dex_cap: 2 } : type === "HA" ? { dex_cap: 0, dex_floor: 0 } : {}),
+      },
+      ...cost,
+    },
+  };
+}
+
 const ARMOR_NAMES = { light: "Light armor", medium: "Medium armor", heavy: "Heavy armor", shield: "Shields" };
 
 /** The sheet's weapon_training enum predates 2024. Martial training maps exactly; the Rogue's
@@ -1255,13 +1309,20 @@ async function buildItems(dataDir, ownedSources, options) {
       continue;
     }
 
+    // Armor and shields wear in a slot and feed Armor Class, like the hand-made half plate.
+    const armor = armorItem(it);
+    if (armor) {
+      equipment.push({ id, label: it.name, summary: armor.summary, item: armor.item });
+      continue;
+    }
+
     // General Equipment
     equipment.push({
       id,
       label: it.name,
       summary: summary.slice(0, 300),
       item: {
-        category: it.armorCategory ? "armor" : "gear",
+        category: "gear",
         rarity: "common",
         stats: {
           weight: it.weight || 0,
