@@ -39,3 +39,8 @@ Narrated tactical combat in the chat; building actors in Foundry by hand; a shee
   only combats that belong to the linked chat (e.g. combats started after linking, or a scene/combat flag set at staging).
 - The gateway (foundry-mcp-gateway) is reachable over plain HTTP JSON-RPC from a script; no MCP registration needed to
   read combat state. It is bound to the world with the MCP-Bot user (currently testworlddonotupvote).
+- **Gateway writes are not live:** token moves, HP edits and conditions written through foundry-mcp-gateway land in the
+  world data but connected clients don't redraw until a page reload. Rolls made outside Foundry bypass midi-qol entirely
+  (no roll cards, no reactions). So an LLM-run turn needs an in-world harness: a GM-client module exposing act
+  (`activity.use()` so midi-qol/DAE resolve), move (core movement: animation, walls, regions), state (current turn,
+  positions, HP, conditions, reactions) and a turn guard. This slice comes before the chat button.
