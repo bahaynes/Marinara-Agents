@@ -113,7 +113,7 @@
         },
         "id": "ruleset-5e-2024",
         "name": "5e (2024 Edition)",
-        "version": "1.1.6",
+        "version": "1.1.7",
         "description": "Play Game Mode by the 2024 revised 5e rules: updated character progression, 13 classes including Artificer, Level-1 half-caster spell progression, 2024 species and backgrounds with Origin Feats, 2024 Weapon Masteries, updated Exhaustion, bonus-action potions, and extensive monster bestiaries built from your owned 5etools library. After installing, choose it under Rules in the Game Mode setup wizard when you create a new game.",
         "engine": {
           "min": "2.5.1",
@@ -177,8 +177,8 @@
           },
           {
             "path": "catalogs/magic_items.json",
-            "sha256": "57db771f26860f30921191529c6aad310f08d93623c127aed55e5871ee4ca505",
-            "bytes": 280692
+            "sha256": "627ad053bd6c6f43f6b89fa3d9c231385a595dedcc13ae9a931b66efaa67db6a",
+            "bytes": 594727
           },
           {
             "path": "catalogs/classes.json",
@@ -215,9 +215,9 @@
       "category": "misc",
       "iconUrl": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artwork/agent-covers/ruleset-5e-2024.png",
       "artifact": {
-        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/ruleset-5e-2024-1.1.6.ruleset.json",
-        "sha256": "7c2e31a98d2629582ec489859e8821e9f6cbbfa0df0e0f86c49be342bd56fac8",
-        "bytes": 6223224
+        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/ruleset-5e-2024-1.1.7.ruleset.json",
+        "sha256": "47a4277bdd7c7f5fb7410fcd159e2a7f6415d61d79042c22baac290fc44d3a1e",
+        "bytes": 6641940
       },
       "documentationUrl": "https://github.com/Pasta-Devs/Marinara-Engine/blob/staging/docs/game/getting-started.md#choosing-rules"
     },

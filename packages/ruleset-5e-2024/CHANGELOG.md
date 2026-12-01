@@ -1,5 +1,9 @@
 # 5e (2024 Edition)
 
+## 1.1.7 - 2026-12-01
+
+- Magic items keep their whole rules text. The catalog kept only an item's first paragraph, cut at 300 characters, so later rules never reached the narrator: the All-Purpose Tool lost its +1 to artificer spells and its daily borrowed cantrip. 513 of 708 items had text cut.
+
 ## 1.1.6 - 2026-11-29
 
 - Armor and shields can be equipped: the 2024 catalog's Padded, Leather, Studded Leather, Hide, Chain Shirt, Scale Mail, Breastplate, Half Plate, Ring Mail, Chain Mail, Splint and Plate Armor are worn armor (body slot, base AC, Dexterity cap, Strength and Stealth where the table has them, training required), and the Shield wears in a hand for +2 AC. They were plain gear with no slot, so the inventory offered no Equip button.
