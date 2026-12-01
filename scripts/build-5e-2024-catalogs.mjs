@@ -1297,7 +1297,9 @@ async function buildItems(dataDir, ownedSources, options) {
       magicItems.push({
         id,
         label: it.name,
-        summary: summary.slice(0, 300),
+        // A magic item's rules run past its first paragraph (the All-Purpose Tool's cantrip is its third),
+        // so it keeps its whole text, uncut: the narrator reads it to know what the item does.
+        summary: render5eEntries(it.entries ?? []) || it.name,
         item: {
           category: it.type === "RG" ? "ring" : it.type === "W" ? "wand" : it.type === "P" ? "potion" : "gear",
           rarity,
