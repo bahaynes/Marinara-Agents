@@ -139,6 +139,12 @@ test("blame: unsurfaced known NPC acting vs surfaced agenda contradicted; introd
   assert.deepEqual(blame.unsurfacedActed, [hidden]);
   assert.deepEqual(blame.contradicted, [shown[0]], "only surfaced NPCs count as contradicted");
   assert.deepEqual(blame.introduced, ["New"]);
+  assert.deepEqual(blame.noAgenda, []);
+  // A known NPC the extractor never gave an agenda cannot be shown: agent side, not unsurfaced.
+  c.play({ onScreen: ["Bare"] });
+  const next = c.play({ onScreen: ["Bare"] }).blame;
+  assert.deepEqual(next.unsurfacedActed, []);
+  assert.deepEqual(next.noAgenda, ["Bare"]);
 });
 
 test("swipes: a regenerated reply does not double-tick, and swiping back restores its facts", () => {

@@ -26,8 +26,8 @@
   "files": [
     {
       "path": "agendas.mjs",
-      "sha256": "56f4cd4b102196ddd91b034524ca4a5323258fea21ada1e3b27ae6394d935b5b",
-      "bytes": 10669
+      "sha256": "4d012f336eeefea324a0e45dde1c84c4dae7ea0c7b1755ac6e6de6aa258681dd",
+      "bytes": 10893
     },
     {
       "path": "agents.json",
@@ -36,8 +36,8 @@
     },
     {
       "path": "server.mjs",
-      "sha256": "13b7311c9ca0405c8865523e95a55adb0b100c32162de433b9e14896d02df437",
-      "bytes": 7502
+      "sha256": "d6a0a52cee44b084be0eb2bd15d42c9f71dcde2eb94f84ea278d8d95e44ec7f0",
+      "bytes": 7543
     }
   ],
   "permissions": [
