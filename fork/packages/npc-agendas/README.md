@@ -20,10 +20,10 @@ tokens every turn.
   location (they intercept), then the most recently seen. The block goes in late in the
   prompt, so it does not break the prompt cache.
 - **Who broke it**: each reply logs `[npc-agendas] blame` (Loki) with the narrator model:
-  `unsurfacedActed` (a known NPC the narrator was not shown took part: not a narrator
+  `unsurfacedActed` (a known NPC with an agenda the narrator was not shown took part: not a narrator
   error; frequent = the surfacing rule is wrong) and `contradicted` (the narrator went
   against an agenda or "not yet" it was shown: narrator side, or the injection wording). New NPCs count
-  as `introduced`, neither.
+  as `introduced`, neither; a known NPC on screen with no agenda yet counts as `noAgenda` (extractor side).
 - **Service** `npc-agendas`: `current(chatId)` returns the live state.
 
 ## State
