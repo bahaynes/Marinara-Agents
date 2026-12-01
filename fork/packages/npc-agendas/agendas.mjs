@@ -217,7 +217,9 @@ export function recordTurn(log, messages, anchor, out, { cap = DEFAULT_CAP, excl
 
   const blame = {
     // Not a narrator error: it pulled them in. Often = the surfacing rule is wrong (agent side).
-    unsurfacedActed: on.filter((key) => prev.npcs[key] && !shown.has(key)).map((key) => now.npcs[key].name),
+    unsurfacedActed: on.filter((key) => prev.npcs[key]?.agenda && !shown.has(key)).map((key) => now.npcs[key].name),
+    // Known NPC on screen that the extractor never gave an agenda, so it could not be shown (agent side).
+    noAgenda: on.filter((key) => prev.npcs[key] && !prev.npcs[key].agenda).map((key) => now.npcs[key].name),
     // The narrator went against an agenda or "not yet" it was shown (narrator side, or the injection wording).
     contradicted: contra.map((name) => prev.npcs[norm(name)]?.name ?? name),
     introduced: on.filter((key) => !prev.npcs[key]).map((key) => now.npcs[key].name),

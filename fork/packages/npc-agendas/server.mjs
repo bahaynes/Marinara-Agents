@@ -161,12 +161,13 @@ export async function finalize(runtime, store, { agent, context, result }) {
     const model = parseJson(anchor.extra)?.generationInfo?.model ?? "?";
     // Narration matrix evidence: who broke it, narrator or agent. Query Loki for "[npc-agendas] blame".
     runtime.logger?.info(
-      "[npc-agendas] blame chat=%s msg=%s model=%s tracked=%d unsurfacedActed=%d contradicted=%d introduced=%d",
+      "[npc-agendas] blame chat=%s msg=%s model=%s tracked=%d unsurfacedActed=%d noAgenda=%d contradicted=%d introduced=%d",
       context.chatId,
       anchor.id,
       model,
       Object.keys(state.npcs).length,
       blame.unsurfacedActed.length,
+      blame.noAgenda.length,
       blame.contradicted.length,
       blame.introduced.length,
     );
