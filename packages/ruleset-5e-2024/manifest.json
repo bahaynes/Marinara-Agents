@@ -74,8 +74,8 @@
     },
     {
       "path": "catalogs/magic_items.json",
-      "sha256": "627ad053bd6c6f43f6b89fa3d9c231385a595dedcc13ae9a931b66efaa67db6a",
-      "bytes": 594727
+      "sha256": "57db771f26860f30921191529c6aad310f08d93623c127aed55e5871ee4ca505",
+      "bytes": 280692
     },
     {
       "path": "catalogs/classes.json",
