@@ -68,6 +68,12 @@
     "ruleset-5e-2014": {
       "versions": [
         {
+          "version": "1.0.4",
+          "date": "2026-12-02",
+          "notes": "- Feature, invocation and pact boon descriptions hold up to 4000 characters, up from 800, so a whole feat pasted from D&D Beyond fits.",
+          "highlight": false
+        },
+        {
           "version": "1.0.3",
           "date": "2026-10-31",
           "notes": "- The Low magic layer's name and summary, and the magic items' Spell level filter, are translated in all 11 language packs.",
@@ -180,17 +186,17 @@
           "date": "2026-10-26",
           "notes": "- Attribution for release: the package's license names SRD 5.2.1 (the encounter budget table) beside SRD 5.1, with its CC BY 4.0 notice, and credits the Open5e srd-2014 data; it says the SRD material was adapted and reformatted, and that the package is not affiliated with or endorsed by Wizards of the Coast; the package description says it includes SRD 5.1 and 5.2.1 material under CC BY 4.0 and is not affiliated with or endorsed by Wizards of the Coast. The Engine's Capability API numbers from 1.385 up moved two places (upstream took 1.385 and 1.386), so every number the package names moved with them. It declares 1.806, so translations dropped in as locales/<language>.json ship with it.",
           "highlight": true
-        },
-        {
-          "version": "0.436.0",
-          "date": "2026-10-25",
-          "notes": "- A long rest ends temporary hit points (Capability API 1.804): \"they last until they're depleted or you finish a long rest\".",
-          "highlight": true
         }
       ]
     },
     "ruleset-5e-2024": {
       "versions": [
+        {
+          "version": "1.1.8",
+          "date": "2026-12-02",
+          "notes": "- Feature, invocation and pact boon descriptions hold up to 4000 characters, up from 800, so a whole feat pasted from D&D Beyond fits.",
+          "highlight": false
+        },
         {
           "version": "1.1.7",
           "date": "2026-12-01",
