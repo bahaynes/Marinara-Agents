@@ -1,5 +1,9 @@
 # 5e (2024 Edition)
 
+## 1.1.8 - 2026-12-02
+
+- Feature, invocation and pact boon descriptions hold up to 4000 characters, up from 800, so a whole feat pasted from D&D Beyond fits.
+
 ## 1.1.7 - 2026-12-01
 
 - Magic items keep their whole rules text. The catalog kept only an item's first paragraph, cut at 300 characters, so later rules never reached the narrator: the All-Purpose Tool lost its +1 to artificer spells and its daily borrowed cantrip. 513 of 708 items had text cut.

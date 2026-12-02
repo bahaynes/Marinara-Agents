@@ -1,5 +1,9 @@
 # 5e (SRD 5.1)
 
+## 1.0.4 - 2026-12-02
+
+- Feature, invocation and pact boon descriptions hold up to 4000 characters, up from 800, so a whole feat pasted from D&D Beyond fits.
+
 ## 1.0.3 - 2026-10-31
 
 - The Low magic layer's name and summary, and the magic items' Spell level filter, are translated in all 11 language packs.
