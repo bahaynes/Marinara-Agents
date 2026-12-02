@@ -3,6 +3,7 @@
 ## 1.1.8 - 2026-12-02
 
 - Feature, invocation and pact boon descriptions hold up to 4000 characters, up from 800, so a whole feat pasted from D&D Beyond fits.
+- Magic items are back to the 1.1.6 catalog. 1.1.7's whole-text summaries run past the Engine's 300-character, one-line limit for a catalog summary, so 1.1.7 could not be installed.
 
 ## 1.1.7 - 2026-12-01
 
