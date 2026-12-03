@@ -1,0 +1,17 @@
+[
+  {
+    "id": "tic-guard",
+    "name": "Tic Guard",
+    "description": "Detects repeated narrator and impersonate tics, mannerisms, and phrases across recent turns and puts them on cooldown at zero LLM cost. Add it in Chat Settings → Agents.",
+    "author": "custom-mods",
+    "phase": "post_processing",
+    "enabledByDefault": false,
+    "category": "writer",
+    "runtimeDisabled": true,
+    "modeAllowlist": ["roleplay", "game", "conversation"],
+    "defaultTools": [],
+    "defaultSettings": {},
+    "defaultPromptTemplate": "",
+    "execution": "feature"
+  }
+]
