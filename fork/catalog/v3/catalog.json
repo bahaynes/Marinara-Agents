@@ -5478,6 +5478,79 @@
           "engineVersion": "2.5.0",
           "engineCommit": "25f8df7b0a388fe36f657d69c6fcaa9f27e066ed"
         },
+        "id": "tic-guard",
+        "name": "Tic Guard",
+        "version": "1.0.0",
+        "description": "Detects repeated narrator and impersonate tics, mannerisms, and phrases across recent turns and puts them on cooldown at zero LLM cost. Surfaces detected tics in an editable list that also acts as a manual ban box. Add it in Chat Settings → Agents.",
+        "engine": {
+          "min": "2.5.1",
+          "maxExclusive": "4.0.0"
+        },
+        "kind": [
+          "agent"
+        ],
+        "entrypoints": {
+          "agents": "agents.json",
+          "client": "client.js",
+          "server": "server.mjs"
+        },
+        "contributions": {
+          "slots": [
+            "chat-settings",
+            "roleplay-tracker",
+            "tracker-panel"
+          ]
+        },
+        "permissions": [
+          "chat-read",
+          "prompt-context",
+          "routes",
+          "storage",
+          "ui"
+        ],
+        "restartRequired": true,
+        "files": [
+          {
+            "path": "agents.json",
+            "sha256": "975db72fe2e45ea08900100c75e7e417a114e0e4ef78d3738736a09e0b0ec251",
+            "bytes": 595
+          },
+          {
+            "path": "client.js",
+            "sha256": "2530d9fd8eae1a60321fe425d43deadd8896e1ec751960a5c7e5ed4c61a21612",
+            "bytes": 11194
+          },
+          {
+            "path": "detector.mjs",
+            "sha256": "ee41e8cd269cf9aab465dfad1b5ab8fbc52b97210d8947d4be94ad1d48745eaf",
+            "bytes": 10050
+          },
+          {
+            "path": "server.mjs",
+            "sha256": "7bd68a529f8868f316ecc470d13d57fa819c00f7a4289ee60db303b946fd0980",
+            "bytes": 8655
+          }
+        ]
+      },
+      "category": "writer",
+      "artifact": {
+        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/fork/artifacts/tic-guard-1.0.0.zip",
+        "sha256": "bae74e03020037589ec05de1514ece6c68d5b2147c07f68a6b75763601dfae23",
+        "bytes": 32594
+      },
+      "documentationUrl": "https://github.com/bahaynes/Marinara-Agents/blob/custom-mods/fork/packages/tic-guard/README.md"
+    },
+    {
+      "manifest": {
+        "schemaVersion": 2,
+        "capabilityApi": {
+          "major": 1,
+          "minor": 341
+        },
+        "builtAgainst": {
+          "engineVersion": "2.5.0",
+          "engineCommit": "25f8df7b0a388fe36f657d69c6fcaa9f27e066ed"
+        },
         "id": "tic-tac-toe",
         "name": "Tic-Tac-Toe",
         "version": "1.0.7",
