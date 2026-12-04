@@ -1,0 +1,4921 @@
+[
+ {
+  "id": "alchemy-jug",
+  "from2014": [],
+  "gaps": [
+   "summary is 903 characters"
+  ]
+ },
+ {
+  "id": "amulet-of-health",
+  "from2014": [
+   "slots"
+  ],
+  "gaps": []
+ },
+ {
+  "id": "amulet-of-proof-against-detection-and-location",
+  "from2014": [
+   "worn",
+   "slots"
+  ],
+  "gaps": []
+ },
+ {
+  "id": "amulet-of-the-planes",
+  "from2014": [
+   "slots"
+  ],
+  "gaps": [
+   "spells without a cost: plane shift|xphb",
+   "summary is 1284 characters"
+  ]
+ },
+ {
+  "id": "animated-shield",
+  "from2014": [
+   "slots",
+   "requires",
+   "toggle",
+   "stats"
+  ],
+  "gaps": [
+   "summary is 432 characters"
+  ]
+ },
+ {
+  "id": "apparatus-of-kwalish",
+  "from2014": [],
+  "gaps": [
+   "summary is 2753 characters"
+  ]
+ },
+ {
+  "id": "armor-of-invulnerability",
+  "from2014": [
+   "slots",
+   "worn",
+   "requires",
+   "charges",
+   "stack",
+   "use",
+   "stats"
+  ],
+  "gaps": [
+   "use text: the item's 325 characters"
+  ]
+ },
+ {
+  "id": "arrow-catching-shield",
+  "from2014": [
+   "slots",
+   "requires",
+   "use",
+   "worn"
+  ],
+  "gaps": [
+   "use text: the item's 308 characters"
+  ]
+ },
+ {
+  "id": "baba-yagas-dancing-broom",
+  "from2014": [],
+  "gaps": [
+   "summary is 924 characters"
+  ]
+ },
+ {
+  "id": "bag-of-beans",
+  "from2014": [
+   "slots",
+   "risky"
+  ],
+  "gaps": [
+   "summary is 3193 characters"
+  ]
+ },
+ {
+  "id": "bag-of-devouring",
+  "from2014": [],
+  "gaps": [
+   "summary is 1273 characters"
+  ]
+ },
+ {
+  "id": "bag-of-holding",
+  "from2014": [],
+  "gaps": [
+   "summary is 1123 characters"
+  ]
+ },
+ {
+  "id": "bag-of-tricks-gray",
+  "from2014": [],
+  "gaps": [
+   "summary is 1052 characters"
+  ]
+ },
+ {
+  "id": "bag-of-tricks-rust",
+  "from2014": [
+   "use",
+   "charges",
+   "stack"
+  ],
+  "gaps": [
+   "use text: the item's 1041 characters"
+  ]
+ },
+ {
+  "id": "bag-of-tricks-tan",
+  "from2014": [
+   "use",
+   "charges",
+   "stack"
+  ],
+  "gaps": [
+   "use text: the item's 1050 characters"
+  ]
+ },
+ {
+  "id": "bead-of-force",
+  "from2014": [
+   "use"
+  ],
+  "gaps": [
+   "use text: the item's 1042 characters"
+  ]
+ },
+ {
+  "id": "belt-of-cloud-giant-strength",
+  "from2014": [
+   "slots"
+  ],
+  "gaps": []
+ },
+ {
+  "id": "belt-of-dwarvenkind",
+  "from2014": [
+   "slots"
+  ],
+  "gaps": [
+   "summary is 734 characters"
+  ]
+ },
+ {
+  "id": "belt-of-fire-giant-strength",
+  "from2014": [
+   "slots"
+  ],
+  "gaps": []
+ },
+ {
+  "id": "belt-of-frost-giant-strength",
+  "from2014": [
+   "slots"
+  ],
+  "gaps": []
+ },
+ {
+  "id": "belt-of-hill-giant-strength",
+  "from2014": [
+   "slots"
+  ],
+  "gaps": []
+ },
+ {
+  "id": "belt-of-stone-giant-strength",
+  "from2014": [
+   "slots"
+  ],
+  "gaps": []
+ },
+ {
+  "id": "belt-of-storm-giant-strength",
+  "from2014": [
+   "slots"
+  ],
+  "gaps": []
+ },
+ {
+  "id": "black-dragon-scale-mail",
+  "from2014": [],
+  "gaps": [
+   "summary is 652 characters"
+  ]
+ },
+ {
+  "id": "blue-dragon-scale-mail",
+  "from2014": [],
+  "gaps": [
+   "summary is 651 characters"
+  ]
+ },
+ {
+  "id": "book-of-exalted-deeds",
+  "from2014": [],
+  "gaps": [
+   "summary is 3210 characters"
+  ]
+ },
+ {
+  "id": "book-of-vile-darkness",
+  "from2014": [],
+  "gaps": [
+   "spell animate dead|xphb (no item mechanics)",
+   "summary is 4218 characters"
+  ]
+ },
+ {
+  "id": "boots-of-elvenkind",
+  "from2014": [
+   "worn",
+   "slots"
+  ],
+  "gaps": []
+ },
+ {
+  "id": "boots-of-levitation",
+  "from2014": [
+   "use",
+   "slots"
+  ],
+  "gaps": []
+ },
+ {
+  "id": "boots-of-speed",
+  "from2014": [
+   "charges",
+   "stack",
+   "use",
+   "slots"
+  ],
+  "gaps": [
+   "use text: the item's 421 characters"
+  ]
+ },
+ {
+  "id": "boots-of-striding-and-springing",
+  "from2014": [
+   "worn",
+   "slots"
+  ],
+  "gaps": [
+   "speed change"
+  ]
+ },
+ {
+  "id": "boots-of-the-winterlands",
+  "from2014": [
+   "slots"
+  ],
+  "gaps": [
+   "summary is 314 characters"
+  ]
+ },
+ {
+  "id": "bowl-of-commanding-water-elementals",
+  "from2014": [
+   "use",
+   "charges",
+   "stack"
+  ],
+  "gaps": [
+   "use text: the item's 556 characters"
+  ]
+ },
+ {
+  "id": "bracers-of-archery",
+  "from2014": [
+   "slots",
+   "stats"
+  ],
+  "gaps": []
+ },
+ {
+  "id": "bracers-of-defense",
+  "from2014": [
+   "slots"
+  ],
+  "gaps": []
+ },
+ {
+  "id": "brass-dragon-scale-mail",
+  "from2014": [],
+  "gaps": [
+   "summary is 652 characters"
+  ]
+ },
+ {
+  "id": "brazier-of-commanding-fire-elementals",
+  "from2014": [
+   "use",
+   "charges",
+   "stack"
+  ],
+  "gaps": [
+   "use text: the item's 455 characters"
+  ]
+ },
+ {
+  "id": "bronze-dragon-scale-mail",
+  "from2014": [],
+  "gaps": [
+   "summary is 653 characters"
+  ]
+ },
+ {
+  "id": "brooch-of-shielding",
+  "from2014": [
+   "slots"
+  ],
+  "gaps": []
+ },
+ {
+  "id": "broom-of-flying",
+  "from2014": [],
+  "gaps": [
+   "2014 rules not used: they call flying-broom, not in this bestiary",
+   "summary is 646 characters"
+  ]
+ },
+ {
+  "id": "candle-of-invocation",
+  "from2014": [],
+  "gaps": [
+   "summary is 1024 characters"
+  ]
+ },
+ {
+  "id": "cape-of-the-mountebank",
+  "from2014": [
+   "slots",
+   "charges",
+   "stack",
+   "use"
+  ],
+  "gaps": [
+   "use text: the item's 324 characters"
+  ]
+ },
+ {
+  "id": "carpet-of-flying-3-ft-5-ft",
+  "from2014": [],
+  "gaps": [
+   "summary is 380 characters"
+  ]
+ },
+ {
+  "id": "carpet-of-flying-4-ft-6-ft",
+  "from2014": [],
+  "gaps": [
+   "summary is 380 characters"
+  ]
+ },
+ {
+  "id": "carpet-of-flying-5-ft-7-ft",
+  "from2014": [],
+  "gaps": [
+   "summary is 380 characters"
+  ]
+ },
+ {
+  "id": "carpet-of-flying-6-ft-9-ft",
+  "from2014": [],
+  "gaps": [
+   "summary is 380 characters"
+  ]
+ },
+ {
+  "id": "cauldron-of-rebirth",
+  "from2014": [],
+  "gaps": [
+   "spells without a cost: raise dead|xphb",
+   "summary is 957 characters"
+  ]
+ },
+ {
+  "id": "censer-of-controlling-air-elementals",
+  "from2014": [
+   "use",
+   "charges",
+   "stack"
+  ],
+  "gaps": [
+   "use text: the item's 443 characters"
+  ]
+ },
+ {
+  "id": "chime-of-opening",
+  "from2014": [],
+  "gaps": [
+   "spells without a cost: knock|xphb",
+   "summary is 337 characters"
+  ]
+ },
+ {
+  "id": "circlet-of-blasting",
+  "from2014": [
+   "slots",
+   "charges",
+   "stack",
+   "use"
+  ],
+  "gaps": []
+ },
+ {
+  "id": "cloak-of-arachnida",
+  "from2014": [
+   "slots"
+  ],
+  "gaps": [
+   "speed change",
+   "summary is 621 characters"
+  ]
+ },
+ {
+  "id": "cloak-of-displacement",
+  "from2014": [
+   "worn",
+   "slots"
+  ],
+  "gaps": [
+   "summary is 344 characters"
+  ]
+ },
+ {
+  "id": "cloak-of-elvenkind",
+  "from2014": [
+   "worn",
+   "slots"
+  ],
+  "gaps": []
+ },
+ {
+  "id": "cloak-of-invisibility",
+  "from2014": [],
+  "gaps": [
+   "3 charges, spent in words",
+   "summary is 327 characters"
+  ]
+ },
+ {
+  "id": "cloak-of-many-fashions",
+  "from2014": [],
+  "gaps": [
+   "summary is 330 characters"
+  ]
+ },
+ {
+  "id": "cloak-of-protection",
+  "from2014": [
+   "slots"
+  ],
+  "gaps": []
+ },
+ {
+  "id": "cloak-of-the-bat",
+  "from2014": [
+   "worn",
+   "slots"
+  ],
+  "gaps": [
+   "summary is 598 characters"
+  ]
+ },
+ {
+  "id": "cloak-of-the-manta-ray",
+  "from2014": [
+   "worn",
+   "slots",
+   "stats"
+  ],
+  "gaps": [
+   "speed change"
+  ]
+ },
+ {
+  "id": "clockwork-amulet",
+  "from2014": [],
+  "gaps": [
+   "1 charges, spent in words",
+   "summary is 357 characters"
+  ]
+ },
+ {
+  "id": "command-amulet",
+  "from2014": [],
+  "gaps": [
+   "summary is 512 characters"
+  ]
+ },
+ {
+  "id": "copper-dragon-scale-mail",
+  "from2014": [],
+  "gaps": [
+   "summary is 653 characters"
+  ]
+ },
+ {
+  "id": "crystal-ball",
+  "from2014": [],
+  "gaps": [
+   "spells without a cost: scrying|xphb"
+  ]
+ },
+ {
+  "id": "crystal-ball-of-mind-reading",
+  "from2014": [],
+  "gaps": [
+   "spells without a cost: detect thoughts|xphb, scrying|xphb",
+   "summary is 335 characters"
+  ]
+ },
+ {
+  "id": "crystal-ball-of-telepathy",
+  "from2014": [],
+  "gaps": [
+   "spell scrying|xphb (no item mechanics)",
+   "summary is 455 characters"
+  ]
+ },
+ {
+  "id": "crystal-ball-of-true-seeing",
+  "from2014": [],
+  "gaps": [
+   "spells without a cost: scrying|xphb"
+  ]
+ },
+ {
+  "id": "cube-of-force",
+  "from2014": [
+   "stack",
+   "use",
+   "moreUses"
+  ],
+  "gaps": [
+   "use \"Face 3: living matter\" has no named part",
+   "use \"Face 1: gases, wind and fog\" has no named part",
+   "use \"Face 2: nonliving matter\" has no named part",
+   "use \"Face 4: spell effects\" has no named part",
+   "use \"Face 5: nothing passes\" has no named part",
+   "summary is 536 characters"
+  ]
+ },
+ {
+  "id": "cube-of-summoning",
+  "from2014": [],
+  "gaps": [
+   "spells without a cost: summon aberration|xphb, summon beast|xphb, summon construct|xphb, summon dragon|xphb, summon elemental|xphb, summon fey|xphb",
+   "summary is 740 characters"
+  ]
+ },
+ {
+  "id": "cubic-gate",
+  "from2014": [],
+  "gaps": [
+   "spells without a cost: gate|xphb, plane shift|xphb",
+   "3 charges, spent in words",
+   "summary is 676 characters"
+  ]
+ },
+ {
+  "id": "daerns-instant-fortress",
+  "from2014": [],
+  "gaps": [
+   "summary is 1484 characters"
+  ]
+ },
+ {
+  "id": "dark-shard-amulet",
+  "from2014": [],
+  "gaps": [
+   "summary is 670 characters"
+  ]
+ },
+ {
+  "id": "decanter-of-endless-water",
+  "from2014": [
+   "slots"
+  ],
+  "gaps": [
+   "summary is 999 characters"
+  ]
+ },
+ {
+  "id": "deck-of-illusions",
+  "from2014": [],
+  "gaps": [
+   "summary is 2065 characters"
+  ]
+ },
+ {
+  "id": "deck-of-many-things",
+  "from2014": [
+   "slots",
+   "risky"
+  ],
+  "gaps": [
+   "spells without a cost: wish|xphb",
+   "summary is 7579 characters"
+  ]
+ },
+ {
+  "id": "demonomicon-of-iggwilv",
+  "from2014": [],
+  "gaps": [
+   "spell magic circle|xphb (no item mechanics)",
+   "spell planar binding|xphb (no item mechanics)",
+   "spell planar ally|xphb (no item mechanics)",
+   "spell plane shift|xphb (no item mechanics)",
+   "spell summon fiend|xphb (no item mechanics)",
+   "spell tasha's hideous laughter|xphb (no item mechanics)",
+   "summary is 3830 characters"
+  ]
+ },
+ {
+  "id": "dimensional-shackles",
+  "from2014": [
+   "use"
+  ],
+  "gaps": [
+   "use text: the item's 677 characters"
+  ]
+ },
+ {
+  "id": "driftglobe",
+  "from2014": [],
+  "gaps": [
+   "spell daylight|xphb (no item mechanics)",
+   "spell light|xphb (no item mechanics)",
+   "summary is 719 characters"
+  ]
+ },
+ {
+  "id": "dust-of-disappearance",
+  "from2014": [
+   "use"
+  ],
+  "gaps": [
+   "use text: the item's 495 characters"
+  ]
+ },
+ {
+  "id": "dust-of-dryness",
+  "from2014": [
+   "charges",
+   "stack",
+   "use"
+  ],
+  "gaps": [
+   "use text: the item's 838 characters"
+  ]
+ },
+ {
+  "id": "dust-of-sneezing-and-choking",
+  "from2014": [
+   "use"
+  ],
+  "gaps": [
+   "use text: the item's 707 characters"
+  ]
+ },
+ {
+  "id": "efreeti-bottle",
+  "from2014": [
+   "use",
+   "charges",
+   "stack"
+  ],
+  "gaps": [
+   "use text: the item's 1052 characters"
+  ]
+ },
+ {
+  "id": "elemental-gem-blue-sapphire",
+  "from2014": [],
+  "gaps": [
+   "summary is 454 characters"
+  ]
+ },
+ {
+  "id": "elemental-gem-emerald",
+  "from2014": [],
+  "gaps": [
+   "summary is 455 characters"
+  ]
+ },
+ {
+  "id": "elemental-gem-red-corundum",
+  "from2014": [],
+  "gaps": [
+   "summary is 454 characters"
+  ]
+ },
+ {
+  "id": "elemental-gem-yellow-diamond",
+  "from2014": [],
+  "gaps": [
+   "summary is 456 characters"
+  ]
+ },
+ {
+  "id": "ersatz-eye",
+  "from2014": [],
+  "gaps": [
+   "summary is 306 characters"
+  ]
+ },
+ {
+  "id": "eversmoking-bottle",
+  "from2014": [
+   "use"
+  ],
+  "gaps": [
+   "use text: the item's 557 characters"
+  ]
+ },
+ {
+  "id": "eye-of-vecna",
+  "from2014": [],
+  "gaps": [
+   "spell crown of madness|xphb (no item mechanics)",
+   "spell clairvoyance|xphb (no item mechanics)",
+   "summary is 2561 characters"
+  ]
+ },
+ {
+  "id": "eyes-of-charming",
+  "from2014": [
+   "slots",
+   "stack",
+   "use"
+  ],
+  "gaps": [
+   "use text: the item's 336 characters"
+  ]
+ },
+ {
+  "id": "eyes-of-minute-seeing",
+  "from2014": [
+   "worn",
+   "slots"
+  ],
+  "gaps": []
+ },
+ {
+  "id": "eyes-of-the-eagle",
+  "from2014": [
+   "worn",
+   "slots",
+   "binds"
+  ],
+  "gaps": []
+ },
+ {
+  "id": "figurine-of-wondrous-power-bronze-griffon",
+  "from2014": [
+   "use",
+   "charges",
+   "stack"
+  ],
+  "gaps": [
+   "use text: the item's 1294 characters"
+  ]
+ },
+ {
+  "id": "figurine-of-wondrous-power-ebony-fly",
+  "from2014": [
+   "use",
+   "charges",
+   "stack",
+   "binds"
+  ],
+  "gaps": [
+   "use text: the item's 1336 characters"
+  ]
+ },
+ {
+  "id": "figurine-of-wondrous-power-golden-lions",
+  "from2014": [
+   "use",
+   "charges",
+   "stack"
+  ],
+  "gaps": [
+   "use text: the item's 1358 characters"
+  ]
+ },
+ {
+  "id": "figurine-of-wondrous-power-ivory-goats",
+  "from2014": [
+   "use",
+   "stack"
+  ],
+  "gaps": [
+   "use text: the item's 2800 characters"
+  ]
+ },
+ {
+  "id": "figurine-of-wondrous-power-marble-elephant",
+  "from2014": [
+   "use",
+   "charges",
+   "stack"
+  ],
+  "gaps": [
+   "use text: the item's 1305 characters"
+  ]
+ },
+ {
+  "id": "figurine-of-wondrous-power-obsidian-steed",
+  "from2014": [
+   "use",
+   "charges",
+   "stack"
+  ],
+  "gaps": [
+   "use text: the item's 1641 characters"
+  ]
+ },
+ {
+  "id": "figurine-of-wondrous-power-onyx-dog",
+  "from2014": [],
+  "gaps": [
+   "2014 rules not used: they call onyx-dog-mastiff, not in this bestiary",
+   "summary is 1397 characters"
+  ]
+ },
+ {
+  "id": "figurine-of-wondrous-power-serpentine-owl",
+  "from2014": [
+   "use",
+   "charges",
+   "stack"
+  ],
+  "gaps": [
+   "use text: the item's 1393 characters"
+  ]
+ },
+ {
+  "id": "figurine-of-wondrous-power-silver-raven",
+  "from2014": [
+   "use",
+   "charges",
+   "stack"
+  ],
+  "gaps": [
+   "use text: the item's 1365 characters"
+  ]
+ },
+ {
+  "id": "folding-boat",
+  "from2014": [],
+  "gaps": [
+   "summary is 888 characters"
+  ]
+ },
+ {
+  "id": "gauntlets-of-ogre-power",
+  "from2014": [
+   "slots"
+  ],
+  "gaps": []
+ },
+ {
+  "id": "gem-of-brightness",
+  "from2014": [
+   "stack",
+   "use",
+   "moreUses",
+   "carried",
+   "toggle"
+  ],
+  "gaps": [
+   "use \"Beam\" has no named part",
+   "use \"Flare\" has no named part",
+   "summary is 1080 characters"
+  ]
+ },
+ {
+  "id": "gem-of-seeing",
+  "from2014": [
+   "stack",
+   "use"
+  ],
+  "gaps": []
+ },
+ {
+  "id": "glamoured-studded-leather",
+  "from2014": [
+   "slots",
+   "requires"
+  ],
+  "gaps": [
+   "summary is 398 characters"
+  ]
+ },
+ {
+  "id": "gloves-of-missile-snaring",
+  "from2014": [
+   "use",
+   "moreUses",
+   "slots"
+  ],
+  "gaps": [
+   "use \"Snare a Missile\" has no named part",
+   "use \"Catch the Missile\" has no named part",
+   "summary is 324 characters"
+  ]
+ },
+ {
+  "id": "gloves-of-swimming-and-climbing",
+  "from2014": [
+   "worn",
+   "slots"
+  ],
+  "gaps": []
+ },
+ {
+  "id": "goggles-of-night",
+  "from2014": [
+   "worn",
+   "slots"
+  ],
+  "gaps": []
+ },
+ {
+  "id": "gold-dragon-scale-mail",
+  "from2014": [],
+  "gaps": [
+   "summary is 651 characters"
+  ]
+ },
+ {
+  "id": "green-dragon-scale-mail",
+  "from2014": [],
+  "gaps": [
+   "summary is 652 characters"
+  ]
+ },
+ {
+  "id": "hag-eye",
+  "from2014": [],
+  "gaps": [
+   "summary is 1092 characters"
+  ]
+ },
+ {
+  "id": "hand-of-vecna",
+  "from2014": [],
+  "gaps": [
+   "spell teleport|xphb (no item mechanics)",
+   "summary is 2336 characters"
+  ]
+ },
+ {
+  "id": "hat-of-disguise",
+  "from2014": [
+   "slots"
+  ],
+  "gaps": [
+   "spell disguise self|xphb (no item mechanics)"
+  ]
+ },
+ {
+  "id": "hat-of-many-spells",
+  "from2014": [],
+  "gaps": [
+   "spells without a cost: enlarge/reduce|xphb, faerie fire|xphb, fireball|xphb, gust of wind|xphb, invisibility|xphb, lightning bolt|xphb, phantasmal force|xphb, polymorph|xphb, stinking cloud|xphb",
+   "summary is 3274 characters"
+  ]
+ },
+ {
+  "id": "hat-of-vermin",
+  "from2014": [],
+  "gaps": [
+   "3 charges, spent in words",
+   "summary is 504 characters"
+  ]
+ },
+ {
+  "id": "hat-of-wizardry",
+  "from2014": [],
+  "gaps": [
+   "summary is 626 characters"
+  ]
+ },
+ {
+  "id": "headband-of-intellect",
+  "from2014": [
+   "slots"
+  ],
+  "gaps": []
+ },
+ {
+  "id": "helm-of-brilliance",
+  "from2014": [
+   "charges",
+   "stack",
+   "use",
+   "moreUses",
+   "slots"
+  ],
+  "gaps": [
+   "use \"Prismatic Spray (diamond)\" has no named part",
+   "use \"Daylight (opal)\" has no named part",
+   "use \"Fireball (fire opal)\" has no named part",
+   "use \"Wall of Fire (ruby)\" has no named part",
+   "use \"Blazing weapon (fire opal)\" has no named part",
+   "summary is 1804 characters"
+  ]
+ },
+ {
+  "id": "helm-of-comprehending-languages",
+  "from2014": [
+   "use",
+   "slots"
+  ],
+  "gaps": []
+ },
+ {
+  "id": "helm-of-telepathy",
+  "from2014": [
+   "charges",
+   "stack",
+   "use",
+   "slots"
+  ],
+  "gaps": []
+ },
+ {
+  "id": "helm-of-teleportation",
+  "from2014": [
+   "slots",
+   "stack",
+   "use"
+  ],
+  "gaps": []
+ },
+ {
+  "id": "hewards-handy-haversack",
+  "from2014": [],
+  "gaps": [
+   "summary is 1491 characters"
+  ]
+ },
+ {
+  "id": "hewards-handy-spice-pouch",
+  "from2014": [],
+  "gaps": [
+   "10 charges, spent in words",
+   "summary is 364 characters"
+  ]
+ },
+ {
+  "id": "horn-of-blasting",
+  "from2014": [
+   "use"
+  ],
+  "gaps": [
+   "use text: the item's 606 characters"
+  ]
+ },
+ {
+  "id": "horn-of-silent-alarm",
+  "from2014": [],
+  "gaps": [
+   "4 charges, spent in words"
+  ]
+ },
+ {
+  "id": "horn-of-valhalla-brass",
+  "from2014": [
+   "use",
+   "charges",
+   "stack"
+  ],
+  "gaps": [
+   "use text: the item's 765 characters"
+  ]
+ },
+ {
+  "id": "horn-of-valhalla-bronze",
+  "from2014": [
+   "use",
+   "charges",
+   "stack"
+  ],
+  "gaps": [
+   "use text: the item's 762 characters"
+  ]
+ },
+ {
+  "id": "horn-of-valhalla-iron",
+  "from2014": [
+   "use",
+   "charges",
+   "stack"
+  ],
+  "gaps": [
+   "use text: the item's 765 characters"
+  ]
+ },
+ {
+  "id": "horn-of-valhalla-silver",
+  "from2014": [
+   "use",
+   "charges",
+   "stack",
+   "binds"
+  ],
+  "gaps": [
+   "use text: the item's 552 characters"
+  ]
+ },
+ {
+  "id": "horseshoes-of-a-zephyr",
+  "from2014": [
+   "slots",
+   "worn"
+  ],
+  "gaps": [
+   "summary is 688 characters"
+  ]
+ },
+ {
+  "id": "horseshoes-of-speed",
+  "from2014": [
+   "slots",
+   "worn"
+  ],
+  "gaps": [
+   "summary is 334 characters"
+  ]
+ },
+ {
+  "id": "immovable-rod",
+  "from2014": [],
+  "gaps": [
+   "summary is 511 characters"
+  ]
+ },
+ {
+  "id": "instrument-of-illusions",
+  "from2014": [],
+  "gaps": [
+   "summary is 481 characters"
+  ]
+ },
+ {
+  "id": "instrument-of-scribing",
+  "from2014": [],
+  "gaps": [
+   "3 charges, spent in words",
+   "summary is 593 characters"
+  ]
+ },
+ {
+  "id": "instrument-of-the-bards-anstruth-harp",
+  "from2014": [],
+  "gaps": [
+   "summary is 654 characters"
+  ]
+ },
+ {
+  "id": "instrument-of-the-bards-canaith-mandolin",
+  "from2014": [],
+  "gaps": [
+   "spell dispel magic|xphb (no item mechanics)",
+   "summary is 699 characters"
+  ]
+ },
+ {
+  "id": "instrument-of-the-bards-cli-lyre",
+  "from2014": [],
+  "gaps": [
+   "spell stone shape|xphb (no item mechanics)",
+   "summary is 636 characters"
+  ]
+ },
+ {
+  "id": "instrument-of-the-bards-doss-lute",
+  "from2014": [],
+  "gaps": [
+   "summary is 686 characters"
+  ]
+ },
+ {
+  "id": "instrument-of-the-bards-fochlucan-bandore",
+  "from2014": [],
+  "gaps": [
+   "spell speak with animals|xphb (no item mechanics)",
+   "summary is 671 characters"
+  ]
+ },
+ {
+  "id": "instrument-of-the-bards-mac-fuirmidh-cittern",
+  "from2014": [],
+  "gaps": [
+   "spell fog cloud|xphb (no item mechanics)",
+   "summary is 656 characters"
+  ]
+ },
+ {
+  "id": "instrument-of-the-bards-ollamh-harp",
+  "from2014": [],
+  "gaps": [
+   "spell control weather|xphb (no item mechanics)",
+   "summary is 644 characters"
+  ]
+ },
+ {
+  "id": "ioun-stone-absorption",
+  "from2014": [
+   "slots",
+   "charges",
+   "stack",
+   "worn"
+  ],
+  "gaps": [
+   "summary is 1242 characters"
+  ]
+ },
+ {
+  "id": "ioun-stone-agility",
+  "from2014": [
+   "slots"
+  ],
+  "gaps": [
+   "summary is 1012 characters"
+  ]
+ },
+ {
+  "id": "ioun-stone-awareness",
+  "from2014": [
+   "worn",
+   "slots"
+  ],
+  "gaps": [
+   "summary is 1035 characters"
+  ]
+ },
+ {
+  "id": "ioun-stone-fortitude",
+  "from2014": [
+   "slots"
+  ],
+  "gaps": [
+   "summary is 1013 characters"
+  ]
+ },
+ {
+  "id": "ioun-stone-greater-absorption",
+  "from2014": [
+   "slots",
+   "charges",
+   "stack",
+   "worn"
+  ],
+  "gaps": [
+   "summary is 1255 characters"
+  ]
+ },
+ {
+  "id": "ioun-stone-insight",
+  "from2014": [
+   "slots"
+  ],
+  "gaps": [
+   "summary is 1018 characters"
+  ]
+ },
+ {
+  "id": "ioun-stone-intellect",
+  "from2014": [
+   "slots"
+  ],
+  "gaps": [
+   "summary is 1031 characters"
+  ]
+ },
+ {
+  "id": "ioun-stone-leadership",
+  "from2014": [
+   "slots"
+  ],
+  "gaps": [
+   "summary is 1025 characters"
+  ]
+ },
+ {
+  "id": "ioun-stone-mastery",
+  "from2014": [
+   "worn",
+   "slots"
+  ],
+  "gaps": [
+   "summary is 1000 characters"
+  ]
+ },
+ {
+  "id": "ioun-stone-protection",
+  "from2014": [
+   "slots"
+  ],
+  "gaps": [
+   "summary is 997 characters"
+  ]
+ },
+ {
+  "id": "ioun-stone-regeneration",
+  "from2014": [
+   "slots"
+  ],
+  "gaps": [
+   "summary is 1042 characters"
+  ]
+ },
+ {
+  "id": "ioun-stone-reserve",
+  "from2014": [
+   "slots",
+   "stores"
+  ],
+  "gaps": [
+   "summary is 1760 characters"
+  ]
+ },
+ {
+  "id": "ioun-stone-strength",
+  "from2014": [
+   "slots"
+  ],
+  "gaps": [
+   "summary is 1014 characters"
+  ]
+ },
+ {
+  "id": "ioun-stone-sustenance",
+  "from2014": [
+   "slots"
+  ],
+  "gaps": [
+   "summary is 990 characters"
+  ]
+ },
+ {
+  "id": "iron-bands-of-bilarro",
+  "from2014": [],
+  "gaps": [
+   "summary is 1007 characters"
+  ]
+ },
+ {
+  "id": "iron-flask",
+  "from2014": [
+   "use"
+  ],
+  "gaps": [
+   "use text: the item's 2081 characters"
+  ]
+ },
+ {
+  "id": "keoghtoms-ointment",
+  "from2014": [],
+  "gaps": [
+   "summary is 365 characters"
+  ]
+ },
+ {
+  "id": "lantern-of-revealing",
+  "from2014": [
+   "carried",
+   "toggle"
+  ],
+  "gaps": [
+   "summary is 355 characters"
+  ]
+ },
+ {
+  "id": "mantle-of-spell-resistance",
+  "from2014": [
+   "worn",
+   "slots"
+  ],
+  "gaps": []
+ },
+ {
+  "id": "manual-of-bodily-health",
+  "from2014": [
+   "use"
+  ],
+  "gaps": [
+   "use text: the item's 309 characters"
+  ]
+ },
+ {
+  "id": "manual-of-clay-golems",
+  "from2014": [],
+  "gaps": [
+   "summary is 698 characters"
+  ]
+ },
+ {
+  "id": "manual-of-flesh-golems",
+  "from2014": [],
+  "gaps": [
+   "summary is 700 characters"
+  ]
+ },
+ {
+  "id": "manual-of-gainful-exercise",
+  "from2014": [
+   "use"
+  ],
+  "gaps": [
+   "use text: the item's 303 characters"
+  ]
+ },
+ {
+  "id": "manual-of-iron-golems",
+  "from2014": [],
+  "gaps": [
+   "summary is 701 characters"
+  ]
+ },
+ {
+  "id": "manual-of-quickness-of-action",
+  "from2014": [
+   "use"
+  ],
+  "gaps": [
+   "use text: the item's 320 characters"
+  ]
+ },
+ {
+  "id": "manual-of-stone-golems",
+  "from2014": [],
+  "gaps": [
+   "summary is 700 characters"
+  ]
+ },
+ {
+  "id": "medallion-of-thoughts",
+  "from2014": [
+   "slots"
+  ],
+  "gaps": [
+   "spell detect thoughts|xphb (no item mechanics)",
+   "5 charges, spent in words"
+  ]
+ },
+ {
+  "id": "mirror-of-life-trapping",
+  "from2014": [
+   "use",
+   "slots"
+  ],
+  "gaps": [
+   "use text: the item's 2638 characters"
+  ]
+ },
+ {
+  "id": "necklace-of-adaptation",
+  "from2014": [
+   "worn",
+   "slots"
+  ],
+  "gaps": []
+ },
+ {
+  "id": "necklace-of-fireballs",
+  "from2014": [
+   "charges",
+   "stack",
+   "use"
+  ],
+  "gaps": [
+   "use text: the item's 399 characters"
+  ]
+ },
+ {
+  "id": "necklace-of-prayer-beads",
+  "from2014": [
+   "moreUses",
+   "moreUsesRolled",
+   "stack",
+   "slots"
+  ],
+  "gaps": [
+   "use \"Bless (blessing bead)\" has no named part",
+   "use \"Cure Wounds (curing bead)\" has no named part",
+   "use \"Lesser Restoration (curing bead)\" has no named part",
+   "use \"Greater Restoration (favor bead)\" has no named part",
+   "use \"Branding Smite (smiting bead)\" has no named part",
+   "use \"Planar Ally (summons bead)\" has no named part",
+   "use \"Wind Walk (wind walking bead)\" has no named part",
+   "summary is 1042 characters"
+  ]
+ },
+ {
+  "id": "nolzurs-marvelous-pigments",
+  "from2014": [],
+  "gaps": [
+   "summary is 1392 characters"
+  ]
+ },
+ {
+  "id": "oil-of-etherealness",
+  "from2014": [
+   "use"
+  ],
+  "gaps": [
+   "use text: the item's 392 characters"
+  ]
+ },
+ {
+  "id": "oil-of-sharpness",
+  "from2014": [
+   "use"
+  ],
+  "gaps": [
+   "use text: the item's 440 characters"
+  ]
+ },
+ {
+  "id": "oil-of-slipperiness",
+  "from2014": [
+   "use",
+   "moreUses"
+  ],
+  "gaps": [
+   "use \"Apply the Oil\" has no named part",
+   "use \"Pour the Oil\" has no named part",
+   "summary is 563 characters"
+  ]
+ },
+ {
+  "id": "orb-of-dragonkind",
+  "from2014": [],
+  "gaps": [
+   "spell daylight|xphb (no item mechanics)",
+   "spell scrying|xphb (no item mechanics)",
+   "spell detect magic|xphb (no item mechanics)",
+   "summary is 3106 characters"
+  ]
+ },
+ {
+  "id": "pearl-of-power",
+  "from2014": [
+   "charges",
+   "stack",
+   "use"
+  ],
+  "gaps": []
+ },
+ {
+  "id": "periapt-of-health",
+  "from2014": [
+   "worn",
+   "slots"
+  ],
+  "gaps": []
+ },
+ {
+  "id": "periapt-of-proof-against-poison",
+  "from2014": [
+   "slots"
+  ],
+  "gaps": []
+ },
+ {
+  "id": "periapt-of-wound-closure",
+  "from2014": [
+   "worn",
+   "slots",
+   "stats"
+  ],
+  "gaps": [
+   "summary is 333 characters"
+  ]
+ },
+ {
+  "id": "philter-of-love",
+  "from2014": [
+   "use"
+  ],
+  "gaps": []
+ },
+ {
+  "id": "pipes-of-haunting",
+  "from2014": [
+   "stack",
+   "use"
+  ],
+  "gaps": [
+   "use text: the item's 522 characters"
+  ]
+ },
+ {
+  "id": "pipes-of-the-sewers",
+  "from2014": [
+   "stack",
+   "worn",
+   "use",
+   "moreUses"
+  ],
+  "gaps": [
+   "use \"Call Swarms\" has no named part",
+   "use \"Play\" has no named part",
+   "use \"Sway a Swarm\" has no named part",
+   "summary is 1471 characters"
+  ]
+ },
+ {
+  "id": "portable-hole",
+  "from2014": [],
+  "gaps": [
+   "summary is 1639 characters"
+  ]
+ },
+ {
+  "id": "pot-of-awakening",
+  "from2014": [],
+  "gaps": [
+   "summary is 338 characters"
+  ]
+ },
+ {
+  "id": "potion-of-animal-friendship",
+  "from2014": [
+   "use"
+  ],
+  "gaps": []
+ },
+ {
+  "id": "potion-of-clairvoyance",
+  "from2014": [],
+  "gaps": [
+   "spells without a cost: clairvoyance|xphb"
+  ]
+ },
+ {
+  "id": "potion-of-climbing",
+  "from2014": [
+   "use"
+  ],
+  "gaps": []
+ },
+ {
+  "id": "potion-of-cloud-giant-strength",
+  "from2014": [
+   "use"
+  ],
+  "gaps": []
+ },
+ {
+  "id": "potion-of-comprehension",
+  "from2014": [],
+  "gaps": [
+   "spells without a cost: comprehend languages|xphb"
+  ]
+ },
+ {
+  "id": "potion-of-diminution",
+  "from2014": [
+   "use"
+  ],
+  "gaps": [
+   "use text: the item's 302 characters"
+  ]
+ },
+ {
+  "id": "potion-of-fire-breath",
+  "from2014": [],
+  "gaps": [
+   "summary is 440 characters"
+  ]
+ },
+ {
+  "id": "potion-of-fire-giant-strength",
+  "from2014": [
+   "use"
+  ],
+  "gaps": []
+ },
+ {
+  "id": "potion-of-flying",
+  "from2014": [
+   "use"
+  ],
+  "gaps": [
+   "use text: the item's 312 characters"
+  ]
+ },
+ {
+  "id": "potion-of-frost-giant-strength",
+  "from2014": [
+   "use"
+  ],
+  "gaps": []
+ },
+ {
+  "id": "potion-of-gaseous-form",
+  "from2014": [
+   "use"
+  ],
+  "gaps": []
+ },
+ {
+  "id": "potion-of-greater-healing",
+  "from2014": [
+   "use"
+  ],
+  "gaps": []
+ },
+ {
+  "id": "potion-of-growth",
+  "from2014": [
+   "use"
+  ],
+  "gaps": [
+   "use text: the item's 306 characters"
+  ]
+ },
+ {
+  "id": "potion-of-healing",
+  "from2014": [
+   "use",
+   "sold"
+  ],
+  "gaps": []
+ },
+ {
+  "id": "potion-of-heroism",
+  "from2014": [
+   "use"
+  ],
+  "gaps": []
+ },
+ {
+  "id": "potion-of-hill-giant-strength",
+  "from2014": [
+   "use"
+  ],
+  "gaps": []
+ },
+ {
+  "id": "potion-of-invisibility",
+  "from2014": [
+   "use"
+  ],
+  "gaps": []
+ },
+ {
+  "id": "potion-of-longevity",
+  "from2014": [],
+  "gaps": [
+   "summary is 376 characters"
+  ]
+ },
+ {
+  "id": "potion-of-mind-reading",
+  "from2014": [],
+  "gaps": [
+   "spells without a cost: detect thoughts|xphb"
+  ]
+ },
+ {
+  "id": "potion-of-poison",
+  "from2014": [
+   "use"
+  ],
+  "gaps": [
+   "use text: the item's 337 characters"
+  ]
+ },
+ {
+  "id": "potion-of-speed",
+  "from2014": [
+   "use"
+  ],
+  "gaps": []
+ },
+ {
+  "id": "potion-of-stone-giant-strength",
+  "from2014": [
+   "use"
+  ],
+  "gaps": []
+ },
+ {
+  "id": "potion-of-storm-giant-strength",
+  "from2014": [
+   "use"
+  ],
+  "gaps": []
+ },
+ {
+  "id": "potion-of-superior-healing",
+  "from2014": [
+   "use"
+  ],
+  "gaps": []
+ },
+ {
+  "id": "potion-of-supreme-healing",
+  "from2014": [
+   "use"
+  ],
+  "gaps": []
+ },
+ {
+  "id": "potion-of-vitality",
+  "from2014": [],
+  "gaps": [
+   "summary is 301 characters"
+  ]
+ },
+ {
+  "id": "potion-of-water-breathing",
+  "from2014": [
+   "use"
+  ],
+  "gaps": []
+ },
+ {
+  "id": "quaals-feather-token-bird",
+  "from2014": [],
+  "gaps": [
+   "summary is 606 characters"
+  ]
+ },
+ {
+  "id": "quaals-feather-token-fan",
+  "from2014": [],
+  "gaps": [
+   "summary is 380 characters"
+  ]
+ },
+ {
+  "id": "quaals-feather-token-swan-boat",
+  "from2014": [],
+  "gaps": [
+   "summary is 499 characters"
+  ]
+ },
+ {
+  "id": "quaals-feather-token-tree",
+  "from2014": [],
+  "gaps": [
+   "summary is 354 characters"
+  ]
+ },
+ {
+  "id": "quaals-feather-token-whip",
+  "from2014": [],
+  "gaps": [
+   "summary is 628 characters"
+  ]
+ },
+ {
+  "id": "quiver-of-ehlonna",
+  "from2014": [],
+  "gaps": [
+   "summary is 494 characters"
+  ]
+ },
+ {
+  "id": "red-dragon-scale-mail",
+  "from2014": [],
+  "gaps": [
+   "summary is 650 characters"
+  ]
+ },
+ {
+  "id": "ring-of-animal-influence",
+  "from2014": [
+   "slots",
+   "stack",
+   "use",
+   "moreUses"
+  ],
+  "gaps": [
+   "use \"Animal Friendship\" has no named part",
+   "use \"Fear\" has no named part"
+  ]
+ },
+ {
+  "id": "ring-of-djinni-summoning",
+  "from2014": [
+   "slots",
+   "use",
+   "charges",
+   "stack"
+  ],
+  "gaps": [
+   "use text: the item's 749 characters"
+  ]
+ },
+ {
+  "id": "ring-of-elemental-command-air",
+  "from2014": [],
+  "gaps": [
+   "speed change",
+   "summary is 1240 characters"
+  ]
+ },
+ {
+  "id": "ring-of-elemental-command-earth",
+  "from2014": [],
+  "gaps": [
+   "spell stone shape|xphb (no item mechanics)",
+   "summary is 1523 characters"
+  ]
+ },
+ {
+  "id": "ring-of-elemental-command-fire",
+  "from2014": [],
+  "gaps": [
+   "summary is 1175 characters"
+  ]
+ },
+ {
+  "id": "ring-of-elemental-command-water",
+  "from2014": [],
+  "gaps": [
+   "spell create or destroy water|xphb (no item mechanics)",
+   "spell tsunami|xphb (no item mechanics)",
+   "summary is 1237 characters"
+  ]
+ },
+ {
+  "id": "ring-of-evasion",
+  "from2014": [
+   "stack",
+   "use",
+   "slots"
+  ],
+  "gaps": []
+ },
+ {
+  "id": "ring-of-feather-falling",
+  "from2014": [
+   "worn",
+   "slots"
+  ],
+  "gaps": []
+ },
+ {
+  "id": "ring-of-free-action",
+  "from2014": [
+   "worn",
+   "slots"
+  ],
+  "gaps": []
+ },
+ {
+  "id": "ring-of-invisibility",
+  "from2014": [
+   "use",
+   "slots"
+  ],
+  "gaps": []
+ },
+ {
+  "id": "ring-of-jumping",
+  "from2014": [
+   "use",
+   "slots"
+  ],
+  "gaps": []
+ },
+ {
+  "id": "ring-of-mind-shielding",
+  "from2014": [
+   "slots"
+  ],
+  "gaps": [
+   "summary is 729 characters"
+  ]
+ },
+ {
+  "id": "ring-of-protection",
+  "from2014": [
+   "slots"
+  ],
+  "gaps": []
+ },
+ {
+  "id": "ring-of-regeneration",
+  "from2014": [
+   "slots"
+  ],
+  "gaps": []
+ },
+ {
+  "id": "ring-of-shooting-stars",
+  "from2014": [
+   "stack",
+   "use",
+   "moreUses",
+   "slots"
+  ],
+  "gaps": [
+   "use \"Dancing Lights\" has no named part",
+   "use \"Light\" has no named part",
+   "use \"Ball Lightning\" has no named part",
+   "use \"Shooting Stars (1 charge)\" has no named part",
+   "use \"Shooting Stars (2 charges)\" has no named part",
+   "use \"Shooting Stars (3 charges)\" has no named part",
+   "summary is 1537 characters"
+  ]
+ },
+ {
+  "id": "ring-of-spell-storing",
+  "from2014": [
+   "slots",
+   "stores"
+  ],
+  "gaps": [
+   "summary is 843 characters"
+  ]
+ },
+ {
+  "id": "ring-of-spell-turning",
+  "from2014": [
+   "slots",
+   "worn"
+  ],
+  "gaps": [
+   "summary is 395 characters"
+  ]
+ },
+ {
+  "id": "ring-of-swimming",
+  "from2014": [
+   "slots",
+   "stats"
+  ],
+  "gaps": [
+   "speed change"
+  ]
+ },
+ {
+  "id": "ring-of-telekinesis",
+  "from2014": [
+   "slots"
+  ],
+  "gaps": []
+ },
+ {
+  "id": "ring-of-the-ram",
+  "from2014": [
+   "slots",
+   "stack",
+   "use"
+  ],
+  "gaps": [
+   "use text: the item's 691 characters"
+  ]
+ },
+ {
+  "id": "ring-of-three-wishes",
+  "from2014": [
+   "charges",
+   "stack",
+   "use",
+   "slots"
+  ],
+  "gaps": []
+ },
+ {
+  "id": "ring-of-warmth",
+  "from2014": [
+   "slots"
+  ],
+  "gaps": []
+ },
+ {
+  "id": "ring-of-water-walking",
+  "from2014": [
+   "worn",
+   "slots"
+  ],
+  "gaps": []
+ },
+ {
+  "id": "ring-of-x-ray-vision",
+  "from2014": [
+   "use",
+   "slots"
+  ],
+  "gaps": [
+   "use text: the item's 523 characters"
+  ]
+ },
+ {
+  "id": "rival-coin",
+  "from2014": [],
+  "gaps": [
+   "1 charges, spent in words",
+   "summary is 959 characters"
+  ]
+ },
+ {
+  "id": "robe-of-eyes",
+  "from2014": [
+   "worn",
+   "slots"
+  ],
+  "gaps": [
+   "summary is 579 characters"
+  ]
+ },
+ {
+  "id": "robe-of-scintillating-colors",
+  "from2014": [
+   "stack",
+   "use",
+   "slots"
+  ],
+  "gaps": [
+   "use text: the item's 610 characters"
+  ]
+ },
+ {
+  "id": "robe-of-stars",
+  "from2014": [
+   "stack",
+   "use",
+   "moreUses",
+   "slots"
+  ],
+  "gaps": [
+   "use \"Magic Missile\" has no named part",
+   "use \"Enter the Astral Plane\" has no named part",
+   "summary is 725 characters"
+  ]
+ },
+ {
+  "id": "robe-of-the-archmagi",
+  "from2014": [
+   "worn",
+   "slots"
+  ],
+  "gaps": [
+   "summary is 383 characters"
+  ]
+ },
+ {
+  "id": "robe-of-useful-items",
+  "from2014": [
+   "slots"
+  ],
+  "gaps": [
+   "summary is 1414 characters"
+  ]
+ },
+ {
+  "id": "rod-of-absorption",
+  "from2014": [
+   "charges",
+   "stack",
+   "worn"
+  ],
+  "gaps": [
+   "summary is 1407 characters"
+  ]
+ },
+ {
+  "id": "rod-of-alertness",
+  "from2014": [],
+  "gaps": [
+   "spell detect magic|xphb (no item mechanics)",
+   "spell detect poison and disease|xphb (no item mechanics)",
+   "summary is 888 characters"
+  ]
+ },
+ {
+  "id": "rod-of-lordly-might",
+  "from2014": [
+   "slots",
+   "attack",
+   "charges",
+   "stack",
+   "use"
+  ],
+  "gaps": [
+   "use text: the item's 3277 characters"
+  ]
+ },
+ {
+  "id": "rod-of-resurrection",
+  "from2014": [],
+  "gaps": [
+   "spell resurrection|xphb (no item mechanics)",
+   "summary is 303 characters"
+  ]
+ },
+ {
+  "id": "rod-of-rulership",
+  "from2014": [
+   "charges",
+   "stack",
+   "use"
+  ],
+  "gaps": [
+   "use text: the item's 516 characters"
+  ]
+ },
+ {
+  "id": "rod-of-security",
+  "from2014": [],
+  "gaps": [
+   "summary is 1219 characters"
+  ]
+ },
+ {
+  "id": "rope-of-climbing",
+  "from2014": [],
+  "gaps": [
+   "summary is 984 characters"
+  ]
+ },
+ {
+  "id": "rope-of-entanglement",
+  "from2014": [
+   "use",
+   "moreUses"
+  ],
+  "gaps": [
+   "use \"Entangle\" has no named part",
+   "use \"Release\" has no named part",
+   "summary is 1095 characters"
+  ]
+ },
+ {
+  "id": "rope-of-mending",
+  "from2014": [],
+  "gaps": [
+   "summary is 307 characters"
+  ]
+ },
+ {
+  "id": "ruby-of-the-war-mage",
+  "from2014": [],
+  "gaps": [
+   "summary is 402 characters"
+  ]
+ },
+ {
+  "id": "scarab-of-protection",
+  "from2014": [
+   "carried",
+   "stack",
+   "use"
+  ],
+  "gaps": [
+   "use text: the item's 471 characters"
+  ]
+ },
+ {
+  "id": "scroll-of-protection-aberrations",
+  "from2014": [],
+  "gaps": [
+   "summary is 485 characters"
+  ]
+ },
+ {
+  "id": "scroll-of-protection-beasts",
+  "from2014": [],
+  "gaps": [
+   "summary is 475 characters"
+  ]
+ },
+ {
+  "id": "scroll-of-protection-celestials",
+  "from2014": [],
+  "gaps": [
+   "summary is 483 characters"
+  ]
+ },
+ {
+  "id": "scroll-of-protection-constructs",
+  "from2014": [],
+  "gaps": [
+   "summary is 483 characters"
+  ]
+ },
+ {
+  "id": "scroll-of-protection-dragons",
+  "from2014": [],
+  "gaps": [
+   "summary is 477 characters"
+  ]
+ },
+ {
+  "id": "scroll-of-protection-elementals",
+  "from2014": [],
+  "gaps": [
+   "summary is 483 characters"
+  ]
+ },
+ {
+  "id": "scroll-of-protection-fey",
+  "from2014": [],
+  "gaps": [
+   "summary is 470 characters"
+  ]
+ },
+ {
+  "id": "scroll-of-protection-fiends",
+  "from2014": [],
+  "gaps": [
+   "summary is 475 characters"
+  ]
+ },
+ {
+  "id": "scroll-of-protection-giants",
+  "from2014": [],
+  "gaps": [
+   "summary is 475 characters"
+  ]
+ },
+ {
+  "id": "scroll-of-protection-humanoids",
+  "from2014": [],
+  "gaps": [
+   "summary is 481 characters"
+  ]
+ },
+ {
+  "id": "scroll-of-protection-monstrosities",
+  "from2014": [],
+  "gaps": [
+   "summary is 488 characters"
+  ]
+ },
+ {
+  "id": "scroll-of-protection-oozes",
+  "from2014": [],
+  "gaps": [
+   "summary is 473 characters"
+  ]
+ },
+ {
+  "id": "scroll-of-protection-plants",
+  "from2014": [],
+  "gaps": [
+   "summary is 475 characters"
+  ]
+ },
+ {
+  "id": "scroll-of-protection-undead",
+  "from2014": [],
+  "gaps": [
+   "summary is 476 characters"
+  ]
+ },
+ {
+  "id": "scroll-of-titan-summoning-animal-lord",
+  "from2014": [],
+  "gaps": [
+   "summary is 395 characters"
+  ]
+ },
+ {
+  "id": "scroll-of-titan-summoning-blob-of-annihilation",
+  "from2014": [],
+  "gaps": [
+   "summary is 421 characters"
+  ]
+ },
+ {
+  "id": "scroll-of-titan-summoning-colossus",
+  "from2014": [],
+  "gaps": [
+   "summary is 385 characters"
+  ]
+ },
+ {
+  "id": "scroll-of-titan-summoning-elemental-cataclysm",
+  "from2014": [],
+  "gaps": [
+   "summary is 419 characters"
+  ]
+ },
+ {
+  "id": "scroll-of-titan-summoning-empyrean",
+  "from2014": [],
+  "gaps": [
+   "summary is 386 characters"
+  ]
+ },
+ {
+  "id": "scroll-of-titan-summoning-kraken",
+  "from2014": [],
+  "gaps": [
+   "summary is 472 characters"
+  ]
+ },
+ {
+  "id": "scroll-of-titan-summoning-tarrasque",
+  "from2014": [],
+  "gaps": [
+   "summary is 388 characters"
+  ]
+ },
+ {
+  "id": "sending-stones",
+  "from2014": [],
+  "gaps": [
+   "spell sending|xphb (no item mechanics)",
+   "summary is 499 characters"
+  ]
+ },
+ {
+  "id": "shield-of-missile-attraction",
+  "from2014": [
+   "slots",
+   "requires",
+   "worn",
+   "stats"
+  ],
+  "gaps": [
+   "summary is 400 characters"
+  ]
+ },
+ {
+  "id": "shield-of-the-cavalier",
+  "from2014": [],
+  "gaps": [
+   "summary is 1585 characters"
+  ]
+ },
+ {
+  "id": "silver-dragon-scale-mail",
+  "from2014": [],
+  "gaps": [
+   "summary is 653 characters"
+  ]
+ },
+ {
+  "id": "slippers-of-spider-climbing",
+  "from2014": [
+   "worn",
+   "slots",
+   "stats"
+  ],
+  "gaps": [
+   "speed change"
+  ]
+ },
+ {
+  "id": "sovereign-glue",
+  "from2014": [],
+  "gaps": [
+   "summary is 541 characters"
+  ]
+ },
+ {
+  "id": "spellguard-shield",
+  "from2014": [
+   "slots",
+   "requires",
+   "worn",
+   "stats"
+  ],
+  "gaps": []
+ },
+ {
+  "id": "sphere-of-annihilation",
+  "from2014": [
+   "use"
+  ],
+  "gaps": [
+   "use text: the item's 1891 characters"
+  ]
+ },
+ {
+  "id": "spirit-board",
+  "from2014": [],
+  "gaps": [
+   "spell augury|xphb (no item mechanics)",
+   "spell commune|xphb (no item mechanics)",
+   "3 charges, spent in words",
+   "summary is 820 characters"
+  ]
+ },
+ {
+  "id": "stone-of-controlling-earth-elementals",
+  "from2014": [
+   "use",
+   "charges",
+   "stack"
+  ],
+  "gaps": [
+   "use text: the item's 433 characters"
+  ]
+ },
+ {
+  "id": "talisman-of-pure-good",
+  "from2014": [
+   "statsIf",
+   "touchHarms",
+   "stack",
+   "use",
+   "slots"
+  ],
+  "gaps": [
+   "use text: the item's 1051 characters"
+  ]
+ },
+ {
+  "id": "talisman-of-the-sphere",
+  "from2014": [],
+  "gaps": [
+   "summary is 396 characters"
+  ]
+ },
+ {
+  "id": "talisman-of-ultimate-evil",
+  "from2014": [
+   "statsIf",
+   "touchHarms",
+   "stack",
+   "use",
+   "slots"
+  ],
+  "gaps": [
+   "use text: the item's 1056 characters"
+  ]
+ },
+ {
+  "id": "talking-doll",
+  "from2014": [],
+  "gaps": [
+   "summary is 499 characters"
+  ]
+ },
+ {
+  "id": "tentacle-rod",
+  "from2014": [],
+  "gaps": [
+   "summary is 815 characters"
+  ]
+ },
+ {
+  "id": "tome-of-clear-thought",
+  "from2014": [
+   "use"
+  ],
+  "gaps": [
+   "use text: the item's 315 characters"
+  ]
+ },
+ {
+  "id": "tome-of-leadership-and-influence",
+  "from2014": [
+   "use"
+  ],
+  "gaps": [
+   "use text: the item's 331 characters"
+  ]
+ },
+ {
+  "id": "tome-of-the-stilled-tongue",
+  "from2014": [],
+  "gaps": [
+   "summary is 1039 characters"
+  ]
+ },
+ {
+  "id": "tome-of-understanding",
+  "from2014": [
+   "use"
+  ],
+  "gaps": [
+   "use text: the item's 314 characters"
+  ]
+ },
+ {
+  "id": "universal-solvent",
+  "from2014": [],
+  "gaps": [
+   "summary is 311 characters"
+  ]
+ },
+ {
+  "id": "wand-of-binding",
+  "from2014": [
+   "stack",
+   "use",
+   "moreUses"
+  ],
+  "gaps": [
+   "use \"Hold Person\" has no named part",
+   "use \"Hold Monster\" has no named part",
+   "summary is 463 characters"
+  ]
+ },
+ {
+  "id": "wand-of-conducting",
+  "from2014": [],
+  "gaps": [
+   "3 charges, spent in words",
+   "summary is 418 characters"
+  ]
+ },
+ {
+  "id": "wand-of-enemy-detection",
+  "from2014": [],
+  "gaps": [
+   "7 charges, spent in words",
+   "summary is 577 characters"
+  ]
+ },
+ {
+  "id": "wand-of-fear",
+  "from2014": [
+   "stack",
+   "use",
+   "moreUses"
+  ],
+  "gaps": [
+   "use \"Cone of Fear\" has no named part",
+   "use \"Command (Flee)\" has no named part",
+   "use \"Command (Grovel)\" has no named part",
+   "summary is 492 characters"
+  ]
+ },
+ {
+  "id": "wand-of-fireballs",
+  "from2014": [
+   "stack",
+   "use"
+  ],
+  "gaps": [
+   "use text: the item's 416 characters"
+  ]
+ },
+ {
+  "id": "wand-of-lightning-bolts",
+  "from2014": [
+   "stack",
+   "use"
+  ],
+  "gaps": [
+   "use text: the item's 422 characters"
+  ]
+ },
+ {
+  "id": "wand-of-magic-detection",
+  "from2014": [],
+  "gaps": [
+   "spell detect magic|xphb (no item mechanics)",
+   "3 charges, spent in words"
+  ]
+ },
+ {
+  "id": "wand-of-magic-missiles",
+  "from2014": [
+   "stack",
+   "use"
+  ],
+  "gaps": [
+   "use text: the item's 408 characters"
+  ]
+ },
+ {
+  "id": "wand-of-paralysis",
+  "from2014": [
+   "stack",
+   "use"
+  ],
+  "gaps": [
+   "use text: the item's 568 characters"
+  ]
+ },
+ {
+  "id": "wand-of-polymorph",
+  "from2014": [
+   "stack",
+   "use",
+   "moreUses"
+  ],
+  "gaps": [
+   "use \"Polymorph\" has no named part",
+   "use \"Polymorph (unwilling)\" has no named part"
+  ]
+ },
+ {
+  "id": "wand-of-pyrotechnics",
+  "from2014": [],
+  "gaps": [
+   "7 charges, spent in words",
+   "summary is 543 characters"
+  ]
+ },
+ {
+  "id": "wand-of-secrets",
+  "from2014": [],
+  "gaps": [
+   "3 charges, spent in words"
+  ]
+ },
+ {
+  "id": "wand-of-web",
+  "from2014": [
+   "stack",
+   "use"
+  ],
+  "gaps": []
+ },
+ {
+  "id": "wand-of-wonder",
+  "from2014": [
+   "slots",
+   "risky",
+   "use",
+   "useTable",
+   "stack"
+  ],
+  "gaps": [
+   "use text: the item's 4896 characters"
+  ]
+ },
+ {
+  "id": "well-of-many-worlds",
+  "from2014": [],
+  "gaps": [
+   "summary is 643 characters"
+  ]
+ },
+ {
+  "id": "white-dragon-scale-mail",
+  "from2014": [],
+  "gaps": [
+   "summary is 652 characters"
+  ]
+ },
+ {
+  "id": "wind-fan",
+  "from2014": [
+   "charges",
+   "stack",
+   "use"
+  ],
+  "gaps": []
+ },
+ {
+  "id": "winged-boots",
+  "from2014": [
+   "slots",
+   "stats"
+  ],
+  "gaps": [
+   "4 charges, spent in words",
+   "speed change"
+  ]
+ },
+ {
+  "id": "wings-of-flying",
+  "from2014": [
+   "use",
+   "charges",
+   "stack",
+   "slots"
+  ],
+  "gaps": [
+   "use text: the item's 349 characters"
+  ]
+ },
+ {
+  "id": "1-all-purpose-tool",
+  "from2014": [],
+  "gaps": [
+   "summary is 719 characters"
+  ]
+ },
+ {
+  "id": "1-amulet-of-the-devout",
+  "from2014": [],
+  "gaps": [
+   "summary is 380 characters"
+  ]
+ },
+ {
+  "id": "1-arcane-grimoire",
+  "from2014": [],
+  "gaps": [
+   "summary is 366 characters"
+  ]
+ },
+ {
+  "id": "1-bloodwell-vial",
+  "from2014": [],
+  "gaps": [
+   "summary is 588 characters"
+  ]
+ },
+ {
+  "id": "1-fate-dealers-deck",
+  "from2014": [],
+  "gaps": [
+   "summary is 572 characters"
+  ]
+ },
+ {
+  "id": "2-all-purpose-tool",
+  "from2014": [],
+  "gaps": [
+   "summary is 719 characters"
+  ]
+ },
+ {
+  "id": "2-amulet-of-the-devout",
+  "from2014": [],
+  "gaps": [
+   "summary is 380 characters"
+  ]
+ },
+ {
+  "id": "2-arcane-grimoire",
+  "from2014": [],
+  "gaps": [
+   "summary is 366 characters"
+  ]
+ },
+ {
+  "id": "2-bloodwell-vial",
+  "from2014": [],
+  "gaps": [
+   "summary is 588 characters"
+  ]
+ },
+ {
+  "id": "2-fate-dealers-deck",
+  "from2014": [],
+  "gaps": [
+   "summary is 572 characters"
+  ]
+ },
+ {
+  "id": "3-all-purpose-tool",
+  "from2014": [],
+  "gaps": [
+   "summary is 719 characters"
+  ]
+ },
+ {
+  "id": "3-amulet-of-the-devout",
+  "from2014": [],
+  "gaps": [
+   "summary is 380 characters"
+  ]
+ },
+ {
+  "id": "3-arcane-grimoire",
+  "from2014": [],
+  "gaps": [
+   "summary is 366 characters"
+  ]
+ },
+ {
+  "id": "3-bloodwell-vial",
+  "from2014": [],
+  "gaps": [
+   "summary is 588 characters"
+  ]
+ },
+ {
+  "id": "3-fate-dealers-deck",
+  "from2014": [],
+  "gaps": [
+   "summary is 572 characters"
+  ]
+ },
+ {
+  "id": "acid-absorbing-tattoo",
+  "from2014": [],
+  "gaps": [
+   "summary is 859 characters"
+  ]
+ },
+ {
+  "id": "alchemical-compendium",
+  "from2014": [],
+  "gaps": [
+   "spells without a cost: enlarge/reduce, feather fall, flesh to stone, gaseous form, magic weapon, polymorph",
+   "3 charges, spent in words",
+   "summary is 1165 characters"
+  ]
+ },
+ {
+  "id": "alchemists-doom",
+  "from2014": [],
+  "gaps": [
+   "summary is 432 characters"
+  ]
+ },
+ {
+  "id": "amethyst-lodestone",
+  "from2014": [],
+  "gaps": [
+   "spell reverse gravity (no item mechanics)",
+   "6 charges, spent in words",
+   "speed change",
+   "summary is 894 characters"
+  ]
+ },
+ {
+  "id": "arcane-cannon",
+  "from2014": [],
+  "gaps": [
+   "summary is 2561 characters"
+  ]
+ },
+ {
+  "id": "arcane-propulsion-arm",
+  "from2014": [],
+  "gaps": [
+   "summary is 813 characters"
+  ]
+ },
+ {
+  "id": "armor-of-vulnerability-bludgeoning",
+  "from2014": [
+   "slots",
+   "requires",
+   "stats"
+  ],
+  "gaps": [
+   "summary is 403 characters"
+  ]
+ },
+ {
+  "id": "armor-of-vulnerability-piercing",
+  "from2014": [
+   "slots",
+   "requires",
+   "stats"
+  ],
+  "gaps": [
+   "summary is 403 characters"
+  ]
+ },
+ {
+  "id": "armor-of-vulnerability-slashing",
+  "from2014": [
+   "slots",
+   "requires",
+   "stats"
+  ],
+  "gaps": [
+   "summary is 403 characters"
+  ]
+ },
+ {
+  "id": "ascendant-dragon-vessel",
+  "from2014": [],
+  "gaps": [
+   "summary is 637 characters"
+  ]
+ },
+ {
+  "id": "ascendant-dragon-touched-focus",
+  "from2014": [],
+  "gaps": [
+   "summary is 1572 characters"
+  ]
+ },
+ {
+  "id": "ascendant-scaled-ornament",
+  "from2014": [],
+  "gaps": [
+   "speed change",
+   "summary is 916 characters"
+  ]
+ },
+ {
+  "id": "astral-shard",
+  "from2014": [],
+  "gaps": [
+   "summary is 508 characters"
+  ]
+ },
+ {
+  "id": "astromancy-archive",
+  "from2014": [],
+  "gaps": [
+   "spells without a cost: augury, divination, find the path, foresight, locate creature, locate object",
+   "3 charges, spent in words",
+   "summary is 1208 characters"
+  ]
+ },
+ {
+  "id": "atlas-of-endless-horizons",
+  "from2014": [],
+  "gaps": [
+   "spells without a cost: arcane gate, dimension door, gate, misty step, plane shift, teleportation circle, word of recall",
+   "3 charges, spent in words",
+   "summary is 999 characters"
+  ]
+ },
+ {
+  "id": "azorius-guild-signet",
+  "from2014": [],
+  "gaps": [
+   "spell ensnaring strike (no item mechanics)",
+   "3 charges, spent in words",
+   "summary is 506 characters"
+  ]
+ },
+ {
+  "id": "azorius-keyrune",
+  "from2014": [],
+  "gaps": [
+   "summary is 1283 characters"
+  ]
+ },
+ {
+  "id": "baba-yagas-mortar-and-pestle",
+  "from2014": [],
+  "gaps": [
+   "12 charges, spent in words",
+   "summary is 4074 characters"
+  ]
+ },
+ {
+  "id": "balance-card",
+  "from2014": [],
+  "gaps": [
+   "summary is 370 characters"
+  ]
+ },
+ {
+  "id": "barrier-tattoo-large",
+  "from2014": [],
+  "gaps": [
+   "summary is 643 characters"
+  ]
+ },
+ {
+  "id": "barrier-tattoo-medium",
+  "from2014": [],
+  "gaps": [
+   "summary is 685 characters"
+  ]
+ },
+ {
+  "id": "barrier-tattoo-small",
+  "from2014": [],
+  "gaps": [
+   "summary is 666 characters"
+  ]
+ },
+ {
+  "id": "battering-shield",
+  "from2014": [],
+  "gaps": [
+   "3 charges, spent in words",
+   "summary is 401 characters"
+  ]
+ },
+ {
+  "id": "belashyrras-beholder-crown",
+  "from2014": [],
+  "gaps": [
+   "summary is 1294 characters"
+  ]
+ },
+ {
+  "id": "bell-branch",
+  "from2014": [],
+  "gaps": [
+   "summary is 671 characters"
+  ]
+ },
+ {
+  "id": "bigbys-beneficent-bracelet",
+  "from2014": [],
+  "gaps": [
+   "spell bigby's hand#9 (no item mechanics)",
+   "spell mage hand (no item mechanics)",
+   "summary is 1512 characters"
+  ]
+ },
+ {
+  "id": "blasted-goggles",
+  "from2014": [],
+  "gaps": [
+   "3 charges, spent in words",
+   "summary is 735 characters"
+  ]
+ },
+ {
+  "id": "blood-fury-tattoo",
+  "from2014": [],
+  "gaps": [
+   "10 charges, spent in words",
+   "summary is 1009 characters"
+  ]
+ },
+ {
+  "id": "boomerang-shield",
+  "from2014": [],
+  "gaps": [
+   "summary is 423 characters"
+  ]
+ },
+ {
+  "id": "boros-guild-signet",
+  "from2014": [],
+  "gaps": [
+   "summary is 492 characters"
+  ]
+ },
+ {
+  "id": "boros-keyrune",
+  "from2014": [],
+  "gaps": [
+   "summary is 1222 characters"
+  ]
+ },
+ {
+  "id": "bottle-of-boundless-coffee",
+  "from2014": [],
+  "gaps": [
+   "summary is 546 characters"
+  ]
+ },
+ {
+  "id": "breastplate-of-balance",
+  "from2014": [],
+  "gaps": [
+   "spell lesser restoration (no item mechanics)",
+   "4 charges, spent in words",
+   "summary is 892 characters"
+  ]
+ },
+ {
+  "id": "butchers-bib",
+  "from2014": [],
+  "gaps": [
+   "summary is 399 characters"
+  ]
+ },
+ {
+  "id": "card-sharps-deck",
+  "from2014": [],
+  "gaps": [
+   "spell spray of cards|bmt (no item mechanics)",
+   "summary is 550 characters"
+  ]
+ },
+ {
+  "id": "catapult-munition",
+  "from2014": [],
+  "gaps": [
+   "summary is 438 characters"
+  ]
+ },
+ {
+  "id": "cleansing-stone",
+  "from2014": [],
+  "gaps": [
+   "summary is 306 characters"
+  ]
+ },
+ {
+  "id": "coiling-grasp-tattoo",
+  "from2014": [],
+  "gaps": [
+   "summary is 1057 characters"
+  ]
+ },
+ {
+  "id": "cold-absorbing-tattoo",
+  "from2014": [],
+  "gaps": [
+   "summary is 858 characters"
+  ]
+ },
+ {
+  "id": "comet-card",
+  "from2014": [],
+  "gaps": [
+   "summary is 429 characters"
+  ]
+ },
+ {
+  "id": "crook-of-rao",
+  "from2014": [],
+  "gaps": [
+   "spell aura of life (no item mechanics)",
+   "spell aura of purity (no item mechanics)",
+   "summary is 4013 characters"
+  ]
+ },
+ {
+  "id": "crown-of-the-wrath-bringer",
+  "from2014": [],
+  "gaps": [
+   "summary is 658 characters"
+  ]
+ },
+ {
+  "id": "crown-of-whirling-comets",
+  "from2014": [],
+  "gaps": [
+   "spells without a cost: ice storm",
+   "6 charges, spent in words",
+   "speed change",
+   "summary is 1034 characters"
+  ]
+ },
+ {
+  "id": "crystalline-chronicle",
+  "from2014": [],
+  "gaps": [
+   "spells without a cost: detect thoughts, intellect fortress|tce, mage hand, message, mind sliver|tce, rary's telepathic bond, sending, tasha's mind whip|tce, telekinesis, tenser's floating disk",
+   "3 charges, spent in words",
+   "summary is 1217 characters"
+  ]
+ },
+ {
+  "id": "cuddly-strixhaven-mascot",
+  "from2014": [],
+  "gaps": [
+   "summary is 575 characters"
+  ]
+ },
+ {
+  "id": "danoths-visor-dormant",
+  "from2014": [],
+  "gaps": [
+   "summary is 405 characters"
+  ]
+ },
+ {
+  "id": "deck-of-dimensions",
+  "from2014": [],
+  "gaps": [
+   "spells without a cost: arcane gate",
+   "6 charges, spent in words",
+   "summary is 1320 characters"
+  ]
+ },
+ {
+  "id": "deck-of-many-more-things",
+  "from2014": [],
+  "gaps": [
+   "spells without a cost: gate, speak with plants, time stop, true resurrection",
+   "speed change",
+   "summary is 12185 characters"
+  ]
+ },
+ {
+  "id": "deck-of-miscellany",
+  "from2014": [],
+  "gaps": [
+   "summary is 1570 characters"
+  ]
+ },
+ {
+  "id": "deck-of-oracles",
+  "from2014": [],
+  "gaps": [
+   "spell divination (no item mechanics)",
+   "summary is 638 characters"
+  ]
+ },
+ {
+  "id": "deck-of-wild-cards",
+  "from2014": [],
+  "gaps": [
+   "summary is 1520 characters"
+  ]
+ },
+ {
+  "id": "deck-of-wonder",
+  "from2014": [],
+  "gaps": [
+   "spells without a cost: augury, knock",
+   "summary is 5486 characters"
+  ]
+ },
+ {
+  "id": "delvers-claws",
+  "from2014": [],
+  "gaps": [
+   "speed change",
+   "summary is 793 characters"
+  ]
+ },
+ {
+  "id": "demon-armor",
+  "from2014": [
+   "slots",
+   "worn",
+   "requires"
+  ],
+  "gaps": [
+   "summary is 555 characters"
+  ]
+ },
+ {
+  "id": "dimir-guild-signet",
+  "from2014": [],
+  "gaps": [
+   "spell disguise self (no item mechanics)",
+   "3 charges, spent in words",
+   "summary is 499 characters"
+  ]
+ },
+ {
+  "id": "dimir-keyrune",
+  "from2014": [],
+  "gaps": [
+   "summary is 1397 characters"
+  ]
+ },
+ {
+  "id": "docent",
+  "from2014": [],
+  "gaps": [
+   "spell detect magic (no item mechanics)",
+   "summary is 1586 characters"
+  ]
+ },
+ {
+  "id": "donjon-card",
+  "from2014": [],
+  "gaps": [
+   "summary is 417 characters"
+  ]
+ },
+ {
+  "id": "donjons-sundering-sphere",
+  "from2014": [],
+  "gaps": [
+   "summary is 1137 characters"
+  ]
+ },
+ {
+  "id": "duplicitous-manuscript",
+  "from2014": [],
+  "gaps": [
+   "spells without a cost: hallucinatory terrain, major image, mirror image, mislead, nystul's magic aura, phantasmal force, silent image",
+   "3 charges, spent in words",
+   "summary is 1107 characters"
+  ]
+ },
+ {
+  "id": "dust-of-deliciousness",
+  "from2014": [],
+  "gaps": [
+   "summary is 303 characters"
+  ]
+ },
+ {
+  "id": "dwarven-plate",
+  "from2014": [
+   "slots",
+   "worn",
+   "requires"
+  ],
+  "gaps": []
+ },
+ {
+  "id": "earworm",
+  "from2014": [],
+  "gaps": [
+   "spell dissonant whispers (no item mechanics)",
+   "spell detect thoughts (no item mechanics)",
+   "4 charges, spent in words",
+   "summary is 935 characters"
+  ]
+ },
+ {
+  "id": "eldritch-claw-tattoo",
+  "from2014": [],
+  "gaps": [
+   "summary is 1119 characters"
+  ]
+ },
+ {
+  "id": "elemental-essence-shard",
+  "from2014": [],
+  "gaps": [
+   "summary is 743 characters"
+  ]
+ },
+ {
+  "id": "elemental-essence-shard-air",
+  "from2014": [],
+  "gaps": [
+   "summary is 504 characters"
+  ]
+ },
+ {
+  "id": "elemental-essence-shard-earth",
+  "from2014": [],
+  "gaps": [
+   "summary is 514 characters"
+  ]
+ },
+ {
+  "id": "elemental-essence-shard-fire",
+  "from2014": [],
+  "gaps": [
+   "summary is 583 characters"
+  ]
+ },
+ {
+  "id": "elemental-essence-shard-water",
+  "from2014": [],
+  "gaps": [
+   "summary is 703 characters"
+  ]
+ },
+ {
+  "id": "elven-chain",
+  "from2014": [
+   "slots"
+  ],
+  "gaps": []
+ },
+ {
+  "id": "emerald-pen",
+  "from2014": [],
+  "gaps": [
+   "spell illusory script (no item mechanics)"
+  ]
+ },
+ {
+  "id": "euryale-card",
+  "from2014": [],
+  "gaps": [
+   "summary is 623 characters"
+  ]
+ },
+ {
+  "id": "euryales-aegis",
+  "from2014": [],
+  "gaps": [
+   "spell lesser restoration (no item mechanics)",
+   "spell locate creature (no item mechanics)",
+   "spell transport via plants (no item mechanics)",
+   "summary is 1160 characters"
+  ]
+ },
+ {
+  "id": "fabulist-gem",
+  "from2014": [],
+  "gaps": [
+   "summary is 823 characters"
+  ]
+ },
+ {
+  "id": "far-realm-shard",
+  "from2014": [],
+  "gaps": [
+   "summary is 685 characters"
+  ]
+ },
+ {
+  "id": "fates-card",
+  "from2014": [],
+  "gaps": [
+   "summary is 449 characters"
+  ]
+ },
+ {
+  "id": "feywild-shard",
+  "from2014": [],
+  "gaps": [
+   "summary is 856 characters"
+  ]
+ },
+ {
+  "id": "finders-goggles",
+  "from2014": [],
+  "gaps": [
+   "spell locate creature (no item mechanics)",
+   "summary is 634 characters"
+  ]
+ },
+ {
+  "id": "fire-absorbing-tattoo",
+  "from2014": [],
+  "gaps": [
+   "summary is 857 characters"
+  ]
+ },
+ {
+  "id": "fish-suit",
+  "from2014": [],
+  "gaps": [
+   "summary is 397 characters"
+  ]
+ },
+ {
+  "id": "flames-card",
+  "from2014": [],
+  "gaps": [
+   "summary is 953 characters"
+  ]
+ },
+ {
+  "id": "flensing-claws-huge",
+  "from2014": [],
+  "gaps": [
+   "summary is 593 characters"
+  ]
+ },
+ {
+  "id": "flensing-claws-large",
+  "from2014": [],
+  "gaps": [
+   "summary is 593 characters"
+  ]
+ },
+ {
+  "id": "flensing-claws-medium",
+  "from2014": [],
+  "gaps": [
+   "summary is 593 characters"
+  ]
+ },
+ {
+  "id": "flensing-claws-small",
+  "from2014": [],
+  "gaps": [
+   "summary is 593 characters"
+  ]
+ },
+ {
+  "id": "flying-chariot",
+  "from2014": [],
+  "gaps": [
+   "summary is 708 characters"
+  ]
+ },
+ {
+  "id": "flying-citadel-helm",
+  "from2014": [],
+  "gaps": [
+   "summary is 1733 characters"
+  ]
+ },
+ {
+  "id": "fool-card",
+  "from2014": [],
+  "gaps": [
+   "summary is 404 characters"
+  ]
+ },
+ {
+  "id": "force-absorbing-tattoo",
+  "from2014": [],
+  "gaps": [
+   "summary is 861 characters"
+  ]
+ },
+ {
+  "id": "fulminating-treatise",
+  "from2014": [],
+  "gaps": [
+   "spells without a cost: contingency, fireball, gust of wind, leomund's tiny hut, magic missile, thunderwave, wall of force",
+   "3 charges, spent in words",
+   "summary is 966 characters"
+  ]
+ },
+ {
+  "id": "ghost-step-tattoo",
+  "from2014": [],
+  "gaps": [
+   "3 charges, spent in words",
+   "summary is 1223 characters"
+  ]
+ },
+ {
+  "id": "glowrune-pigment",
+  "from2014": [],
+  "gaps": [
+   "summary is 1221 characters"
+  ]
+ },
+ {
+  "id": "goggles-of-object-reading",
+  "from2014": [],
+  "gaps": [
+   "spell identify (no item mechanics)",
+   "summary is 327 characters"
+  ]
+ },
+ {
+  "id": "gold-canary-figurine-of-wondrous-power",
+  "from2014": [],
+  "gaps": [
+   "summary is 1643 characters"
+  ]
+ },
+ {
+  "id": "golgari-guild-signet",
+  "from2014": [],
+  "gaps": [
+   "summary is 498 characters"
+  ]
+ },
+ {
+  "id": "golgari-keyrune",
+  "from2014": [],
+  "gaps": [
+   "summary is 1172 characters"
+  ]
+ },
+ {
+  "id": "grimoire-infinitus-dormant",
+  "from2014": [],
+  "gaps": [
+   "summary is 969 characters"
+  ]
+ },
+ {
+  "id": "gruul-guild-signet",
+  "from2014": [],
+  "gaps": [
+   "spell compelled duel (no item mechanics)",
+   "3 charges, spent in words",
+   "summary is 500 characters"
+  ]
+ },
+ {
+  "id": "gruul-keyrune",
+  "from2014": [],
+  "gaps": [
+   "summary is 1122 characters"
+  ]
+ },
+ {
+  "id": "guardian-emblem",
+  "from2014": [],
+  "gaps": [
+   "3 charges, spent in words",
+   "summary is 482 characters"
+  ]
+ },
+ {
+  "id": "harkons-bite",
+  "from2014": [],
+  "gaps": [
+   "summary is 683 characters"
+  ]
+ },
+ {
+  "id": "harp-of-gilded-plenty",
+  "from2014": [],
+  "gaps": [
+   "spell calm emotions (no item mechanics)",
+   "summary is 1721 characters"
+  ]
+ },
+ {
+  "id": "heart-weavers-primer",
+  "from2014": [],
+  "gaps": [
+   "spells without a cost: antipathy/sympathy, charm person, dominate person, enthrall, hypnotic pattern, modify memory, suggestion",
+   "3 charges, spent in words",
+   "summary is 844 characters"
+  ]
+ },
+ {
+  "id": "helm-of-perfect-potential",
+  "from2014": [],
+  "gaps": [
+   "spell elemental weapon (no item mechanics)",
+   "spell conjure elemental (no item mechanics)",
+   "spell tsunami (no item mechanics)",
+   "summary is 1342 characters"
+  ]
+ },
+ {
+  "id": "helm-of-the-gods",
+  "from2014": [],
+  "gaps": [
+   "3 charges, spent in words",
+   "summary is 997 characters"
+  ]
+ },
+ {
+  "id": "hide-of-the-feral-guardian-dormant",
+  "from2014": [],
+  "gaps": [
+   "summary is 764 characters"
+  ]
+ },
+ {
+  "id": "horizon-puzzle-cube",
+  "from2014": [],
+  "gaps": [
+   "summary is 707 characters"
+  ]
+ },
+ {
+  "id": "house-of-cards",
+  "from2014": [],
+  "gaps": [
+   "summary is 902 characters"
+  ]
+ },
+ {
+  "id": "hunters-coat",
+  "from2014": [],
+  "gaps": [
+   "3 charges, spent in words",
+   "summary is 486 characters"
+  ]
+ },
+ {
+  "id": "illuminators-tattoo",
+  "from2014": [],
+  "gaps": [
+   "summary is 1008 characters"
+  ]
+ },
+ {
+  "id": "illusionists-bracers",
+  "from2014": [],
+  "gaps": [
+   "summary is 329 characters"
+  ]
+ },
+ {
+  "id": "infernal-tack",
+  "from2014": [],
+  "gaps": [
+   "summary is 996 characters"
+  ]
+ },
+ {
+  "id": "infiltrators-key-dormant",
+  "from2014": [],
+  "gaps": [
+   "summary is 554 characters"
+  ]
+ },
+ {
+  "id": "ivanas-whisper",
+  "from2014": [],
+  "gaps": [
+   "spells without a cost: dream",
+   "summary is 646 characters"
+  ]
+ },
+ {
+  "id": "izzet-guild-signet",
+  "from2014": [],
+  "gaps": [
+   "spell chaos bolt|XGE (no item mechanics)",
+   "3 charges, spent in words",
+   "summary is 496 characters"
+  ]
+ },
+ {
+  "id": "izzet-keyrune",
+  "from2014": [],
+  "gaps": [
+   "summary is 1249 characters"
+  ]
+ },
+ {
+  "id": "jester-card",
+  "from2014": [],
+  "gaps": [
+   "spell otto's irresistible dance (no item mechanics)"
+  ]
+ },
+ {
+  "id": "jesters-mask",
+  "from2014": [],
+  "gaps": [
+   "summary is 838 characters"
+  ]
+ },
+ {
+  "id": "kagonesti-forest-shroud",
+  "from2014": [],
+  "gaps": [
+   "summary is 473 characters"
+  ]
+ },
+ {
+  "id": "key-card",
+  "from2014": [],
+  "gaps": [
+   "spell knock (no item mechanics)",
+   "5 charges, spent in words"
+  ]
+ },
+ {
+  "id": "keycharm",
+  "from2014": [],
+  "gaps": [
+   "summary is 612 characters"
+  ]
+ },
+ {
+  "id": "knight-card",
+  "from2014": [],
+  "gaps": [
+   "summary is 609 characters"
+  ]
+ },
+ {
+  "id": "kyrzins-ooze",
+  "from2014": [],
+  "gaps": [
+   "summary is 1404 characters"
+  ]
+ },
+ {
+  "id": "libram-of-souls-and-flesh",
+  "from2014": [],
+  "gaps": [
+   "spells without a cost: animate dead, circle of death, false life, finger of death, speak with dead, summon undead|tce, vampiric touch",
+   "3 charges, spent in words",
+   "summary is 1196 characters"
+  ]
+ },
+ {
+  "id": "lifewell-tattoo",
+  "from2014": [],
+  "gaps": [
+   "summary is 688 characters"
+  ]
+ },
+ {
+  "id": "lightning-absorbing-tattoo",
+  "from2014": [],
+  "gaps": [
+   "summary is 870 characters"
+  ]
+ },
+ {
+  "id": "living-gloves",
+  "from2014": [],
+  "gaps": [
+   "summary is 846 characters"
+  ]
+ },
+ {
+  "id": "lorehold-primer",
+  "from2014": [],
+  "gaps": [
+   "3 charges, spent in words",
+   "summary is 713 characters"
+  ]
+ },
+ {
+  "id": "lubas-tarokka-of-souls",
+  "from2014": [],
+  "gaps": [
+   "spell detect magic (no item mechanics)",
+   "spell detect poison and disease (no item mechanics)",
+   "spell locate object (no item mechanics)",
+   "spell scrying (no item mechanics)",
+   "summary is 5424 characters"
+  ]
+ },
+ {
+  "id": "luxon-beacon",
+  "from2014": [],
+  "gaps": [
+   "summary is 1479 characters"
+  ]
+ },
+ {
+  "id": "lyre-of-building",
+  "from2014": [],
+  "gaps": [
+   "spell fabricate (no item mechanics)",
+   "spell move earth (no item mechanics)",
+   "spell passwall (no item mechanics)",
+   "spell summon construct|tce (no item mechanics)",
+   "spell mending (no item mechanics)",
+   "summary is 467 characters"
+  ]
+ },
+ {
+  "id": "masque-charm",
+  "from2014": [],
+  "gaps": [
+   "spell disguise self (no item mechanics)",
+   "summary is 484 characters"
+  ]
+ },
+ {
+  "id": "masquerade-tattoo",
+  "from2014": [],
+  "gaps": [
+   "spell disguise self (no item mechanics)",
+   "summary is 986 characters"
+  ]
+ },
+ {
+  "id": "mighty-servant-of-leuk-o",
+  "from2014": [],
+  "gaps": [
+   "summary is 5642 characters"
+  ]
+ },
+ {
+  "id": "mimir",
+  "from2014": [],
+  "gaps": [
+   "spell legend lore (no item mechanics)",
+   "summary is 1373 characters"
+  ]
+ },
+ {
+  "id": "mind-sharpener",
+  "from2014": [],
+  "gaps": [
+   "4 charges, spent in words"
+  ]
+ },
+ {
+  "id": "mirror-of-reflected-pasts",
+  "from2014": [],
+  "gaps": [
+   "summary is 1533 characters"
+  ]
+ },
+ {
+  "id": "mistral-mantle",
+  "from2014": [],
+  "gaps": [
+   "summary is 870 characters"
+  ]
+ },
+ {
+  "id": "mizzium-apparatus",
+  "from2014": [],
+  "gaps": [
+   "summary is 2156 characters"
+  ]
+ },
+ {
+  "id": "mizzium-mortar",
+  "from2014": [],
+  "gaps": [
+   "4 charges, spent in words",
+   "summary is 1014 characters"
+  ]
+ },
+ {
+  "id": "moodmark-paint",
+  "from2014": [],
+  "gaps": [
+   "summary is 760 characters"
+  ]
+ },
+ {
+  "id": "moon-card",
+  "from2014": [],
+  "gaps": [
+   "summary is 381 characters"
+  ]
+ },
+ {
+  "id": "murgaxors-orb",
+  "from2014": [],
+  "gaps": [
+   "spell suggestion (no item mechanics)",
+   "summary is 2456 characters"
+  ]
+ },
+ {
+  "id": "necrotic-absorbing-tattoo",
+  "from2014": [],
+  "gaps": [
+   "summary is 867 characters"
+  ]
+ },
+ {
+  "id": "nightfall-pearl",
+  "from2014": [],
+  "gaps": [
+   "summary is 390 characters"
+  ]
+ },
+ {
+  "id": "nimbus-coronet",
+  "from2014": [],
+  "gaps": [
+   "speed change",
+   "summary is 797 characters"
+  ]
+ },
+ {
+  "id": "orb-of-skoraeus",
+  "from2014": [],
+  "gaps": [
+   "3 charges, spent in words",
+   "summary is 914 characters"
+  ]
+ },
+ {
+  "id": "orb-of-the-veil",
+  "from2014": [],
+  "gaps": [
+   "summary is 701 characters"
+  ]
+ },
+ {
+  "id": "orzhov-guild-signet",
+  "from2014": [],
+  "gaps": [
+   "spell command (no item mechanics)",
+   "3 charges, spent in words",
+   "summary is 495 characters"
+  ]
+ },
+ {
+  "id": "orzhov-keyrune",
+  "from2014": [],
+  "gaps": [
+   "summary is 1193 characters"
+  ]
+ },
+ {
+  "id": "outer-essence-shard",
+  "from2014": [],
+  "gaps": [
+   "summary is 726 characters"
+  ]
+ },
+ {
+  "id": "outer-essence-shard-chaotic",
+  "from2014": [],
+  "gaps": [
+   "summary is 570 characters"
+  ]
+ },
+ {
+  "id": "outer-essence-shard-evil",
+  "from2014": [],
+  "gaps": [
+   "summary is 513 characters"
+  ]
+ },
+ {
+  "id": "outer-essence-shard-good",
+  "from2014": [],
+  "gaps": [
+   "summary is 518 characters"
+  ]
+ },
+ {
+  "id": "outer-essence-shard-lawful",
+  "from2014": [],
+  "gaps": [
+   "summary is 588 characters"
+  ]
+ },
+ {
+  "id": "pariahs-shield",
+  "from2014": [],
+  "gaps": [
+   "summary is 576 characters"
+  ]
+ },
+ {
+  "id": "peregrine-mask",
+  "from2014": [],
+  "gaps": [
+   "speed change"
+  ]
+ },
+ {
+  "id": "planecallers-codex",
+  "from2014": [],
+  "gaps": [
+   "spells without a cost: banishment, find familiar, gate, magic circle, planar binding, summon elemental|tce",
+   "3 charges, spent in words",
+   "summary is 889 characters"
+  ]
+ },
+ {
+  "id": "plate-armor-of-etherealness",
+  "from2014": [
+   "slots",
+   "worn",
+   "requires",
+   "charges",
+   "stack",
+   "use",
+   "stats"
+  ],
+  "gaps": []
+ },
+ {
+  "id": "plate-of-knights-fellowship",
+  "from2014": [],
+  "gaps": [
+   "summary is 1039 characters"
+  ]
+ },
+ {
+  "id": "platinum-scarf",
+  "from2014": [],
+  "gaps": [
+   "summary is 1041 characters"
+  ]
+ },
+ {
+  "id": "poison-absorbing-tattoo",
+  "from2014": [],
+  "gaps": [
+   "summary is 864 characters"
+  ]
+ },
+ {
+  "id": "potion-of-aqueous-form",
+  "from2014": [],
+  "gaps": [
+   "speed change",
+   "summary is 877 characters"
+  ]
+ },
+ {
+  "id": "potion-of-dragons-majesty",
+  "from2014": [],
+  "gaps": [
+   "summary is 588 characters"
+  ]
+ },
+ {
+  "id": "potion-of-maximum-power",
+  "from2014": [],
+  "gaps": [
+   "summary is 307 characters"
+  ]
+ },
+ {
+  "id": "potion-of-possibility",
+  "from2014": [],
+  "gaps": [
+   "summary is 868 characters"
+  ]
+ },
+ {
+  "id": "prehistoric-figurine-of-wondrous-power-carnelian-triceratops",
+  "from2014": [],
+  "gaps": [
+   "summary is 1448 characters"
+  ]
+ },
+ {
+  "id": "prehistoric-figurine-of-wondrous-power-jasper-tyrannosaurus-rex",
+  "from2014": [],
+  "gaps": [
+   "summary is 1785 characters"
+  ]
+ },
+ {
+  "id": "prehistoric-figurine-of-wondrous-power-kyanite-pteranodon",
+  "from2014": [],
+  "gaps": [
+   "summary is 1488 characters"
+  ]
+ },
+ {
+  "id": "prehistoric-figurine-of-wondrous-power-pyrite-plesiosaurus",
+  "from2014": [],
+  "gaps": [
+   "spells without a cost: water breathing",
+   "summary is 1535 characters"
+  ]
+ },
+ {
+  "id": "prismari-primer",
+  "from2014": [],
+  "gaps": [
+   "3 charges, spent in words",
+   "summary is 715 characters"
+  ]
+ },
+ {
+  "id": "protective-verses",
+  "from2014": [],
+  "gaps": [
+   "spells without a cost: arcane lock, dispel magic, globe of invulnerability, glyph of warding, mordenkainen's private sanctum, protection from evil and good, symbol",
+   "3 charges, spent in words",
+   "summary is 1001 characters"
+  ]
+ },
+ {
+  "id": "psychic-absorbing-tattoo",
+  "from2014": [],
+  "gaps": [
+   "summary is 866 characters"
+  ]
+ },
+ {
+  "id": "puzzle-card",
+  "from2014": [],
+  "gaps": [
+   "summary is 481 characters"
+  ]
+ },
+ {
+  "id": "pyroconverger",
+  "from2014": [],
+  "gaps": [
+   "summary is 616 characters"
+  ]
+ },
+ {
+  "id": "pyxis-of-pandemonium",
+  "from2014": [],
+  "gaps": [
+   "summary is 2279 characters"
+  ]
+ },
+ {
+  "id": "quandrix-primer",
+  "from2014": [],
+  "gaps": [
+   "3 charges, spent in words",
+   "summary is 714 characters"
+  ]
+ },
+ {
+  "id": "radiant-absorbing-tattoo",
+  "from2014": [],
+  "gaps": [
+   "summary is 864 characters"
+  ]
+ },
+ {
+  "id": "rakdos-guild-signet",
+  "from2014": [],
+  "gaps": [
+   "summary is 501 characters"
+  ]
+ },
+ {
+  "id": "rakdos-keyrune",
+  "from2014": [],
+  "gaps": [
+   "summary is 1002 characters"
+  ]
+ },
+ {
+  "id": "reincarnation-dust",
+  "from2014": [],
+  "gaps": [
+   "spells without a cost: reincarnate"
+  ]
+ },
+ {
+  "id": "repulsion-shield",
+  "from2014": [],
+  "gaps": [
+   "4 charges, spent in words",
+   "summary is 361 characters"
+  ]
+ },
+ {
+  "id": "revelers-concertina",
+  "from2014": [],
+  "gaps": [
+   "spell otto's irresistible dance (no item mechanics)"
+  ]
+ },
+ {
+  "id": "ring-of-amity",
+  "from2014": [],
+  "gaps": [
+   "summary is 1103 characters"
+  ]
+ },
+ {
+  "id": "ring-of-obscuring",
+  "from2014": [],
+  "gaps": [
+   "spell fog cloud (no item mechanics)",
+   "3 charges, spent in words",
+   "summary is 374 characters"
+  ]
+ },
+ {
+  "id": "ring-of-puzzlers-wit",
+  "from2014": [],
+  "gaps": [
+   "3 charges, spent in words"
+  ]
+ },
+ {
+  "id": "ring-of-temporal-salvation",
+  "from2014": [],
+  "gaps": [
+   "summary is 502 characters"
+  ]
+ },
+ {
+  "id": "rod-of-hellish-flames",
+  "from2014": [],
+  "gaps": [
+   "summary is 648 characters"
+  ]
+ },
+ {
+  "id": "rod-of-retribution",
+  "from2014": [],
+  "gaps": [
+   "3 charges, spent in words",
+   "summary is 453 characters"
+  ]
+ },
+ {
+  "id": "rogues-mantle",
+  "from2014": [],
+  "gaps": [
+   "spell antagonize|bmt (no item mechanics)",
+   "summary is 765 characters"
+  ]
+ },
+ {
+  "id": "ruby-weave-gem",
+  "from2014": [],
+  "gaps": [
+   "3 charges, spent in words",
+   "summary is 580 characters"
+  ]
+ },
+ {
+  "id": "sage-card",
+  "from2014": [],
+  "gaps": [
+   "spell contact other plane (no item mechanics)"
+  ]
+ },
+ {
+  "id": "sages-signet-bear",
+  "from2014": [],
+  "gaps": [
+   "spell augury (no item mechanics)",
+   "summary is 538 characters"
+  ]
+ },
+ {
+  "id": "sages-signet-hart",
+  "from2014": [],
+  "gaps": [
+   "spell augury (no item mechanics)",
+   "spell aura of vitality (no item mechanics)",
+   "summary is 547 characters"
+  ]
+ },
+ {
+  "id": "sages-signet-lion",
+  "from2014": [],
+  "gaps": [
+   "spell augury (no item mechanics)",
+   "spell destructive wave (no item mechanics)",
+   "spell fireball (no item mechanics)",
+   "summary is 539 characters"
+  ]
+ },
+ {
+  "id": "sages-signet-serpent",
+  "from2014": [],
+  "gaps": [
+   "spell augury (no item mechanics)",
+   "spell fear (no item mechanics)",
+   "spell hex (no item mechanics)",
+   "summary is 522 characters"
+  ]
+ },
+ {
+  "id": "sages-signet-songbird",
+  "from2014": [],
+  "gaps": [
+   "spell augury (no item mechanics)",
+   "spell charm person (no item mechanics)",
+   "spell hypnotic pattern (no item mechanics)",
+   "summary is 543 characters"
+  ]
+ },
+ {
+  "id": "sages-signet-wolf",
+  "from2014": [],
+  "gaps": [
+   "spell augury (no item mechanics)",
+   "summary is 552 characters"
+  ]
+ },
+ {
+  "id": "sanctum-amulet",
+  "from2014": [],
+  "gaps": [
+   "spell spare the dying (no item mechanics)",
+   "summary is 636 characters"
+  ]
+ },
+ {
+  "id": "sapphire-buckler",
+  "from2014": [],
+  "gaps": [
+   "summary is 694 characters"
+  ]
+ },
+ {
+  "id": "scribes-pen",
+  "from2014": [],
+  "gaps": [
+   "summary is 387 characters"
+  ]
+ },
+ {
+  "id": "selesnya-guild-signet",
+  "from2014": [],
+  "gaps": [
+   "summary is 504 characters"
+  ]
+ },
+ {
+  "id": "selesnya-keyrune",
+  "from2014": [],
+  "gaps": [
+   "summary is 1144 characters"
+  ]
+ },
+ {
+  "id": "sensory-stone",
+  "from2014": [],
+  "gaps": [
+   "summary is 765 characters"
+  ]
+ },
+ {
+  "id": "shadowfell-brand-tattoo",
+  "from2014": [],
+  "gaps": [
+   "summary is 775 characters"
+  ]
+ },
+ {
+  "id": "shadowfell-shard",
+  "from2014": [],
+  "gaps": [
+   "summary is 614 characters"
+  ]
+ },
+ {
+  "id": "shield-of-far-sight",
+  "from2014": [],
+  "gaps": [
+   "summary is 750 characters"
+  ]
+ },
+ {
+  "id": "shield-of-the-blazing-dreadnought",
+  "from2014": [],
+  "gaps": [
+   "summary is 1274 characters"
+  ]
+ },
+ {
+  "id": "shield-of-the-tortoise",
+  "from2014": [],
+  "gaps": [
+   "summary is 516 characters"
+  ]
+ },
+ {
+  "id": "shiftweave",
+  "from2014": [],
+  "gaps": [
+   "summary is 443 characters"
+  ]
+ },
+ {
+  "id": "shrieking-greaves",
+  "from2014": [],
+  "gaps": [
+   "3 charges, spent in words",
+   "summary is 932 characters"
+  ]
+ },
+ {
+  "id": "silverquill-primer",
+  "from2014": [],
+  "gaps": [
+   "3 charges, spent in words",
+   "summary is 719 characters"
+  ]
+ },
+ {
+  "id": "simic-guild-signet",
+  "from2014": [],
+  "gaps": [
+   "summary is 505 characters"
+  ]
+ },
+ {
+  "id": "simic-keyrune",
+  "from2014": [],
+  "gaps": [
+   "summary is 1235 characters"
+  ]
+ },
+ {
+  "id": "siren-song-lyre",
+  "from2014": [],
+  "gaps": [
+   "spell animal friendship (no item mechanics)",
+   "spell charm person (no item mechanics)",
+   "spell enthrall (no item mechanics)",
+   "spell suggestion (no item mechanics)",
+   "summary is 317 characters"
+  ]
+ },
+ {
+  "id": "skull-card",
+  "from2014": [],
+  "gaps": [
+   "spell spirit of death|bmt (no item mechanics)"
+  ]
+ },
+ {
+  "id": "skull-helm",
+  "from2014": [],
+  "gaps": [
+   "spell spirit of death|bmt (no item mechanics)",
+   "summary is 308 characters"
+  ]
+ },
+ {
+  "id": "sling-bullets-of-althemone",
+  "from2014": [],
+  "gaps": [
+   "summary is 1149 characters"
+  ]
+ },
+ {
+  "id": "slumbering-dragon-vessel",
+  "from2014": [],
+  "gaps": [
+   "summary is 453 characters"
+  ]
+ },
+ {
+  "id": "slumbering-dragon-touched-focus",
+  "from2014": [],
+  "gaps": [
+   "summary is 312 characters"
+  ]
+ },
+ {
+  "id": "soul-bag",
+  "from2014": [],
+  "gaps": [
+   "summary is 359 characters"
+  ]
+ },
+ {
+  "id": "speaking-stone",
+  "from2014": [],
+  "gaps": [
+   "spells without a cost: sending",
+   "summary is 765 characters"
+  ]
+ },
+ {
+  "id": "spell-bottle",
+  "from2014": [],
+  "gaps": [
+   "summary is 1221 characters"
+  ]
+ },
+ {
+  "id": "spelljamming-helm",
+  "from2014": [],
+  "gaps": [
+   "summary is 2025 characters"
+  ]
+ },
+ {
+  "id": "spellshard",
+  "from2014": [],
+  "gaps": [
+   "summary is 916 characters"
+  ]
+ },
+ {
+  "id": "spellwrought-tattoo-1st-level",
+  "from2014": [],
+  "gaps": [
+   "summary is 628 characters"
+  ]
+ },
+ {
+  "id": "spellwrought-tattoo-2nd-level",
+  "from2014": [],
+  "gaps": [
+   "summary is 628 characters"
+  ]
+ },
+ {
+  "id": "spellwrought-tattoo-3rd-level",
+  "from2014": [],
+  "gaps": [
+   "summary is 628 characters"
+  ]
+ },
+ {
+  "id": "spellwrought-tattoo-4th-level",
+  "from2014": [],
+  "gaps": [
+   "summary is 628 characters"
+  ]
+ },
+ {
+  "id": "spellwrought-tattoo-5th-level",
+  "from2014": [],
+  "gaps": [
+   "summary is 628 characters"
+  ]
+ },
+ {
+  "id": "spellwrought-tattoo-cantrip",
+  "from2014": [],
+  "gaps": [
+   "summary is 620 characters"
+  ]
+ },
+ {
+  "id": "spies-murmur",
+  "from2014": [],
+  "gaps": [
+   "summary is 386 characters"
+  ]
+ },
+ {
+  "id": "spindle-of-fate",
+  "from2014": [],
+  "gaps": [
+   "6 charges, spent in words",
+   "summary is 1109 characters"
+  ]
+ },
+ {
+  "id": "stirring-dragon-vessel",
+  "from2014": [],
+  "gaps": [
+   "summary is 513 characters"
+  ]
+ },
+ {
+  "id": "stirring-dragon-touched-focus",
+  "from2014": [],
+  "gaps": [
+   "summary is 935 characters"
+  ]
+ },
+ {
+  "id": "stirring-scaled-ornament",
+  "from2014": [],
+  "gaps": [
+   "summary is 421 characters"
+  ]
+ },
+ {
+  "id": "stonebreakers-breastplate",
+  "from2014": [],
+  "gaps": [
+   "summary is 864 characters"
+  ]
+ },
+ {
+  "id": "stormgirdle-dormant",
+  "from2014": [],
+  "gaps": [
+   "summary is 1088 characters"
+  ]
+ },
+ {
+  "id": "survival-mantle",
+  "from2014": [],
+  "gaps": [
+   "summary is 530 characters"
+  ]
+ },
+ {
+  "id": "talarith",
+  "from2014": [],
+  "gaps": [
+   "summary is 631 characters"
+  ]
+ },
+ {
+  "id": "teeth-of-dahlver-nar",
+  "from2014": [],
+  "gaps": [
+   "spell counterspell#9 (no item mechanics)",
+   "spell create undead (no item mechanics)",
+   "spell dominate monster (no item mechanics)",
+   "spell evard's black tentacles (no item mechanics)",
+   "spell eyebite (no item mechanics)",
+   "8 charges, spent in words",
+   "speed change",
+   "summary is 9535 characters"
+  ]
+ },
+ {
+  "id": "telescopic-transporter",
+  "from2014": [],
+  "gaps": [
+   "summary is 1649 characters"
+  ]
+ },
+ {
+  "id": "thayan-spell-tattoo",
+  "from2014": [],
+  "gaps": [
+   "summary is 1378 characters"
+  ]
+ },
+ {
+  "id": "throne-card",
+  "from2014": [],
+  "gaps": [
+   "spell command (no item mechanics)",
+   "summary is 325 characters"
+  ]
+ },
+ {
+  "id": "thunder-absorbing-tattoo",
+  "from2014": [],
+  "gaps": [
+   "summary is 866 characters"
+  ]
+ },
+ {
+  "id": "uncommon-glamerweave",
+  "from2014": [],
+  "gaps": [
+   "summary is 620 characters"
+  ]
+ },
+ {
+  "id": "ventilating-lungs",
+  "from2014": [],
+  "gaps": [
+   "summary is 936 characters"
+  ]
+ },
+ {
+  "id": "verminshroud-dormant",
+  "from2014": [],
+  "gaps": [
+   "summary is 806 characters"
+  ]
+ },
+ {
+  "id": "void-card",
+  "from2014": [],
+  "gaps": [
+   "summary is 380 characters"
+  ]
+ },
+ {
+  "id": "voidwalker-armor",
+  "from2014": [],
+  "gaps": [
+   "summary is 1346 characters"
+  ]
+ },
+ {
+  "id": "vox-seeker",
+  "from2014": [],
+  "gaps": [
+   "summary is 341 characters"
+  ]
+ },
+ {
+  "id": "wakened-dragon-vessel",
+  "from2014": [],
+  "gaps": [
+   "summary is 569 characters"
+  ]
+ },
+ {
+  "id": "wakened-dragon-touched-focus",
+  "from2014": [],
+  "gaps": [
+   "spell fizban's platinum shield|ftd (no item mechanics)",
+   "spell hold monster (no item mechanics)",
+   "spell legend lore (no item mechanics)",
+   "spell rary's telepathic bond (no item mechanics)",
+   "spell raulothim's psychic lance|ftd (no item mechanics)",
+   "spell rime's binding ice|ftd (no item mechanics)",
+   "summary is 1356 characters"
+  ]
+ },
+ {
+  "id": "wakened-scaled-ornament",
+  "from2014": [],
+  "gaps": [
+   "summary is 731 characters"
+  ]
+ },
+ {
+  "id": "wand-of-scowls",
+  "from2014": [],
+  "gaps": [
+   "3 charges, spent in words",
+   "summary is 395 characters"
+  ]
+ },
+ {
+  "id": "wand-of-smiles",
+  "from2014": [],
+  "gaps": [
+   "3 charges, spent in words",
+   "summary is 395 characters"
+  ]
+ },
+ {
+  "id": "wand-sheath",
+  "from2014": [],
+  "gaps": [
+   "summary is 704 characters"
+  ]
+ },
+ {
+  "id": "war-horn-of-valor",
+  "from2014": [],
+  "gaps": [
+   "summary is 691 characters"
+  ]
+ },
+ {
+  "id": "warriors-passkey",
+  "from2014": [],
+  "gaps": [
+   "spell knock (no item mechanics)",
+   "summary is 648 characters"
+  ]
+ },
+ {
+  "id": "wayfarers-boots",
+  "from2014": [],
+  "gaps": [
+   "summary is 438 characters"
+  ]
+ },
+ {
+  "id": "wheel-of-wind-and-water",
+  "from2014": [],
+  "gaps": [
+   "summary is 411 characters"
+  ]
+ },
+ {
+  "id": "wildspace-orrery",
+  "from2014": [],
+  "gaps": [
+   "summary is 328 characters"
+  ]
+ },
+ {
+  "id": "witherbloom-primer",
+  "from2014": [],
+  "gaps": [
+   "3 charges, spent in words",
+   "summary is 713 characters"
+  ]
+ },
+ {
+  "id": "wreath-of-the-prism-dormant",
+  "from2014": [],
+  "gaps": [
+   "summary is 907 characters"
+  ]
+ },
+ {
+  "id": "wyrmreaver-gauntlets",
+  "from2014": [],
+  "gaps": [
+   "summary is 1263 characters"
+  ]
+ }
+]

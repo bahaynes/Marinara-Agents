@@ -1,5 +1,14 @@
 # 5e (2024 Edition)
 
+## 1.2.0 - 2026-12-04
+
+Needs a custom-mods Engine with item use `text` and `showsSummary`.
+
+- Magic items carry rules the Engine runs: attunement (class-restricted too), charges and recharge, AC, save and spell bonuses, resistances, condition immunities, set ability scores, and spells cast from an item with their save DCs.
+- Each item use carries its own words for the narrator, such as the Pearl of Power's "regain one expended spell slot of level 3 or lower", and further uses reach the narrator too. The summary keeps what the uses leave out.
+- Item families (Armor of Resistance, the tattoos, grenades) show their text instead of a raw `{#itemEntry}` tag, and named list entries such as the Decanter's Splash, Fountain and Geyser are no longer blank.
+- 191 items use the 5e 2014 package's rules, which 2024 changed for some. These and over-long words are listed in `fork/reports/5e-2024-magic-items.json` for review.
+
 ## 1.1.8 - 2026-12-02
 
 - Feature, invocation and pact boon descriptions hold up to 4000 characters, up from 800, so a whole feat pasted from D&D Beyond fits.
