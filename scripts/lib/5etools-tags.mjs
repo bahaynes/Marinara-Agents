@@ -174,3 +174,35 @@ function mapShortAbility(short) {
   };
   return map[short] || short;
 }
+
+/**
+ * An item's entries with its family's shared text filled in: 5etools writes a variant (Acid Absorbing
+ * Tattoo, Armor of Resistance) as `{#itemEntry Absorbing Tattoo|TCE}`, the template in
+ * items-base.json's `itemEntry`, whose `{{item.resist}}` holes are read off the item (a list joined).
+ * `itemEntries` is that `itemEntry` array; an entry naming no template is kept as it is.
+ */
+export function resolve5eItemEntries(entries, item, itemEntries) {
+  const fill = (text) =>
+    text.replace(/\{\{item\.([A-Za-z0-9]+)\}\}/g, (whole, key) => {
+      const value = item[key];
+      return value === undefined ? whole : Array.isArray(value) ? value.join(", ") : String(value);
+    });
+  const deep = (value) =>
+    typeof value === "string"
+      ? fill(value)
+      : Array.isArray(value)
+        ? value.map(deep)
+        : value && typeof value === "object"
+          ? Object.fromEntries(Object.entries(value).map(([key, inner]) => [key, deep(inner)]))
+          : value;
+  return (entries ?? []).flatMap((entry) => {
+    const match = typeof entry === "string" ? /^\{#itemEntry ([^|}]+)(?:\|([^}]+))?\}$/.exec(entry.trim()) : null;
+    if (!match) return [entry];
+    const template = itemEntries.find(
+      (one) =>
+        one.name.toLowerCase() === match[1].toLowerCase() &&
+        (!match[2] || one.source.toLowerCase() === match[2].toLowerCase()),
+    );
+    return template ? deep(template.entriesTemplate) : [entry];
+  });
+}
