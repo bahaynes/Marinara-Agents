@@ -446,7 +446,13 @@ function armorItem(it) {
       ...(it.stealth ? { worn: { effects: ["own-checks-disadvantage"], skills: ["stealth"] } } : {}),
       requires: [
         ...(strength
-          ? [{ value: { derived: "armor_speed_strength" }, atLeast: strength, otherwise: { modifiers: [{ to: "speed", flat: -10 }] } }]
+          ? [
+              {
+                value: { derived: "armor_speed_strength" },
+                atLeast: strength,
+                otherwise: { modifiers: [{ to: "speed", flat: -10 }] },
+              },
+            ]
           : []),
         untrained(kind.trained),
       ],
