@@ -54,8 +54,10 @@ Content is compiled deterministically from local 5etools dumps using a 2024-firs
 # 1. (Optional) Sync or inspect owned sourcebook manifest
 node scripts/sync-ddb-owned-sources.mjs --status
 
-# 2. Build the 12 catalogs from local 5etools data
-node scripts/build-5e-2024-catalogs.mjs
+# 2. Build the 12 catalogs from local 5etools data. `--only=items` (or any of spells, classes,
+#    species, languages, backgrounds, features, fighting-styles, items, creatures) rebuilds just
+#    those: a full rebuild loses spells.json's hand-patched Poison Spray.
+node scripts/build-5e-2024-catalogs.mjs --only=items
 
 # 3. Build the core ruleset envelope (ruleset.json)
 node scripts/build-ruleset-5e-2024.mjs
