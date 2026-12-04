@@ -89,6 +89,11 @@ export function render5eEntries(entries) {
       }
       return out;
     }
+    // A list's named item ("Splash", "Fountain"): its name, then its words, as in an entries array.
+    if (entries.type === "item") {
+      const header = entries.name ? `**${entries.name}.** ` : "";
+      return header + render5eEntries(entries.entry || entries.entries);
+    }
     if (entries.entry) return render5eEntries(entries.entry);
     return "";
   }
