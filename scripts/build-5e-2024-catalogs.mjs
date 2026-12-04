@@ -10,7 +10,8 @@ import { readFile, writeFile, mkdir } from "node:fs/promises";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { loadOwnedConfig, deduplicate2024First, toCatalogId } from "./lib/5etools-loader.mjs";
-import { strip5eTags, render5eEntries, extract5eMechanics } from "./lib/5etools-tags.mjs";
+import { strip5eTags, render5eEntries, extract5eMechanics, resolve5eItemEntries } from "./lib/5etools-tags.mjs";
+import { itemMechanics, itemTexts } from "./lib/5etools-item-mechanics.mjs";
 
 /** The 5e damage types, as a creature attack's `damage.type` names them. */
 const DAMAGE_TYPES = new Set([
@@ -48,43 +49,49 @@ async function main() {
   console.log(`Active owned sources (${ownedSources.size}):`, [...ownedSources].join(", "));
   await mkdir(outputDir, { recursive: true });
 
+  // `--only items,creatures` builds just those steps, leaving the other catalogs as committed: a
+  // rebuilt spells.json loses its hand-patched Poison Spray (1.1.5).
+  const onlyArg = process.argv.find((arg) => arg.startsWith("--only="))?.slice("--only=".length);
+  const only = onlyArg ? new Set(onlyArg.split(",")) : undefined;
+  const step = (name) => !only || only.has(name);
+
   // 1. Spells
   console.log("\nBuilding spells catalog...");
-  await buildSpells(dataDir, ownedSources);
+  if (step("spells")) await buildSpells(dataDir, ownedSources);
 
   // 2. Classes & Subclasses
   console.log("\nBuilding classes catalog...");
-  await buildClasses(dataDir, ownedSources);
+  if (step("classes")) await buildClasses(dataDir, ownedSources);
 
   // 3. Species (Races)
   console.log("\nBuilding species (races) catalog...");
-  await buildSpecies(dataDir, ownedSources);
+  if (step("species")) await buildSpecies(dataDir, ownedSources);
 
   // Languages and tools come before backgrounds, which name the tools they give.
   console.log("\nBuilding languages and tools catalogs...");
-  await buildLanguagesAndTools(dataDir, ownedSources);
+  if (step("languages")) await buildLanguagesAndTools(dataDir, ownedSources);
 
   // 4. Backgrounds
   console.log("\nBuilding backgrounds catalog...");
-  await buildBackgrounds(dataDir, ownedSources);
+  if (step("backgrounds")) await buildBackgrounds(dataDir, ownedSources);
 
   // 5. Features & Feats
   console.log("\nBuilding features & feats catalog...");
-  await buildFeatures(dataDir, ownedSources);
+  if (step("features")) await buildFeatures(dataDir, ownedSources);
 
   // 6. Fighting Styles
   console.log("\nBuilding fighting styles catalog...");
-  await buildFightingStyles(dataDir, ownedSources);
+  if (step("fighting-styles")) await buildFightingStyles(dataDir, ownedSources);
 
   // 7. Weapons, Equipment & Magic Items
   console.log("\nBuilding items catalogs (weapons, equipment, magic_items)...");
-  await buildItems(dataDir, ownedSources, config.options);
+  if (step("items")) await buildItems(dataDir, ownedSources, config.options);
 
   // 8. Creatures (Bestiary)
   console.log("\nBuilding creatures catalog...");
-  await buildCreatures(dataDir, ownedSources, config.options);
+  if (step("creatures")) await buildCreatures(dataDir, ownedSources, config.options);
 
-  console.log("\nDone! All 12 catalogs emitted to", outputDir);
+  console.log(`\nDone! ${only ? [...only].join(", ") : "All 12 catalogs"} emitted to`, outputDir);
 }
 
 async function writeCatalog(filename, catalogId, entries) {
@@ -1219,8 +1226,26 @@ function extractMastery(masteryVal) {
 }
 
 async function buildItems(dataDir, ownedSources, options) {
-  const baseItems = JSON.parse(await readFile(join(dataDir, "items-base.json"), "utf8")).baseitem || [];
-  const items = JSON.parse(await readFile(join(dataDir, "items.json"), "utf8")).item || [];
+  const base = JSON.parse(await readFile(join(dataDir, "items-base.json"), "utf8"));
+  const baseItems = base.baseitem || [];
+  const items = (JSON.parse(await readFile(join(dataDir, "items.json"), "utf8")).item || []).map((it) =>
+    it.entries ? { ...it, entries: resolve5eItemEntries(it.entries, it, base.itemEntry || []) } : it,
+  );
+  // What a magic item does as the Engine runs it (scripts/lib/5etools-item-mechanics.mjs): the 2014
+  // package's hand-built item of the same id, this edition's spells, and Foundry's spell save DCs.
+  const foundryItems = JSON.parse(await readFile(join(dataDir, "foundry-items.json"), "utf8")).item || [];
+  const foundryOf = (it) => foundryItems.find((row) => row.name === it.name && row.source === it.source);
+  const items2014 = new Map(
+    JSON.parse(
+      await readFile(join(repoRoot, "packages/ruleset-5e-2014/catalogs/magic_items.json"), "utf8"),
+    ).entries.map((entry) => [entry.id, entry.item]),
+  );
+  const spells = new Map(
+    JSON.parse(await readFile(join(outputDir, "spells.json"), "utf8")).entries.map((entry) => [entry.id, entry]),
+  );
+  const creatures = new Set(
+    JSON.parse(await readFile(join(outputDir, "creatures.json"), "utf8")).entries.map((entry) => entry.id),
+  );
 
   const baseItemMasteryMap = new Map();
   for (const b of baseItems) {
@@ -1233,6 +1258,7 @@ async function buildItems(dataDir, ownedSources, options) {
   const weapons = [];
   const equipment = [];
   const magicItems = [];
+  const itemReport = [];
 
   const allItems = [...baseItems, ...items];
   const deduped = deduplicate2024First(allItems, ownedSources);
@@ -1300,18 +1326,20 @@ async function buildItems(dataDir, ownedSources, options) {
         .replace(/^_+|_+$/g, "");
       if (rarity === "very_rare" || rarity === "veryrare") rarity = "very_rare";
       if (!VALID_RARITIES.has(rarity)) rarity = "common";
+      const mechanics = itemMechanics(it, { base2014: items2014.get(id), foundry: foundryOf(it), spells, creatures });
+      const worded = itemTexts(it, mechanics.item, render5eEntries);
       magicItems.push({
         id,
         label: it.name,
-        summary: summary.slice(0, 300),
+        ...(worded.summary ? { summary: worded.summary } : {}),
         item: {
           category: it.type === "RG" ? "ring" : it.type === "W" ? "wand" : it.type === "P" ? "potion" : "gear",
           rarity,
-          stats: {
-            weight: it.weight || 0,
-          },
+          ...worded.item,
+          stats: { weight: it.weight || 0, ...(worded.item.stats ?? {}) },
         },
       });
+      itemReport.push({ id, from2014: mechanics.from2014, gaps: [...mechanics.gaps, ...worded.gaps] });
       continue;
     }
 
@@ -1415,6 +1443,20 @@ async function buildItems(dataDir, ownedSources, options) {
   await writeCatalog("weapons.json", "weapons", weapons);
   await writeCatalog("equipment.json", "equipment", equipment);
   await writeCatalog("magic_items.json", "magic_items", magicItems);
+  await mkdir(join(repoRoot, "fork/reports"), { recursive: true });
+  // What a hand still has to look at: items built on 2014 rules (2024 changed some), and words over
+  // 300 characters cut at a sentence. Not shipped; read by whoever reviews a rebuild.
+  await writeFile(
+    join(repoRoot, "fork/reports/5e-2024-magic-items.json"),
+    `${JSON.stringify(
+      itemReport.filter((row) => row.from2014.length || row.gaps.length),
+      null,
+      1,
+    )}\n`,
+  );
+  console.log(
+    `  magic items: ${itemReport.filter((row) => row.from2014.length).length} built on 2014, ${itemReport.filter((row) => row.gaps.length).length} with words to trim or rules in prose (fork/reports/5e-2024-magic-items.json)`,
+  );
 }
 
 function mapDamageType(t) {
