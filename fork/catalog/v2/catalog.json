@@ -3194,7 +3194,7 @@
         },
         "id": "long-term-memory",
         "name": "Long-Term Memory",
-        "version": "1.6.17",
+        "version": "1.6.20",
         "description": "Remembers important things from your chats, characters, and lorebooks, and brings them back when they matter. Enable it per chat from Chat Settings → Agents → Long-Term Memory. In Roleplay and Game, you can also add it from Chat Settings → Agents → Misc Agents.",
         "engine": {
           "min": "2.5.2",
@@ -3266,8 +3266,8 @@
           },
           {
             "path": "client.js",
-            "sha256": "8b1462e0c63db9c50034d0b19fc9d5d70f5d1206ff218fa3d9705fe23e1fd56e",
-            "bytes": 1171554
+            "sha256": "abf87c9ab0bc658413c2d49517d84fca23ebd5707988231760cf145aaa8db7bd",
+            "bytes": 1188902
           },
           {
             "path": "assets/onboarding/activity-log-small.webp",
@@ -3423,9 +3423,9 @@
       "category": "misc",
       "iconUrl": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artwork/agent-covers/long-term-memory.png",
       "artifact": {
-        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/long-term-memory-1.6.17.zip",
-        "sha256": "dc3db0db587980b15b923bfcf0eecc5037b8079b327e1133357f0a6affd563ba",
-        "bytes": 3665780
+        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/long-term-memory-1.6.20.zip",
+        "sha256": "188177e74c6b81768c0cd2d91e571b6d15302011ebd4647063071c24f88b165d",
+        "bytes": 3683128
       },
       "documentationUrl": "https://github.com/Pasta-Devs/Marinara-Agents#long-term-memory"
     },
@@ -3964,7 +3964,7 @@
         },
         "id": "otome-forge",
         "name": "Otome Hearth",
-        "version": "0.58.1",
+        "version": "0.59.1",
         "description": "An otome game in its own Home tab, made from your own characters: love interests who remember what you chose, their messages to you, dates and mini-games, and wishes for outfits and memories paid for only with Starlight you earn. Install it, restart Marinara Engine when prompted, then open Home → Otome Hearth.",
         "engine": {
           "min": "2.5.1",
@@ -4022,13 +4022,13 @@
           },
           {
             "path": "server.mjs",
-            "sha256": "660fca417f772fec60ff2339f31df9294e0b432799a4473bb9f4c8eca8ba9db5",
-            "bytes": 944537
+            "sha256": "f282204eeebe2efc9dfc23a055408f16cd41cfac0a7cc013e5c13a05f38224d1",
+            "bytes": 946212
           },
           {
             "path": "client.js",
-            "sha256": "048ea4d9bbde56deffede6f3a50f73baffc76d70a6fce8875ef4187bfcfaded4",
-            "bytes": 1714943
+            "sha256": "2eacbe6f3eaa6ff4a6fc6f5d787548ce43ce0fada8da489090f18c1628adf4c0",
+            "bytes": 1715813
           },
           {
             "path": "otome-hearth-icon.png",
@@ -4157,9 +4157,9 @@
       "category": "misc",
       "iconUrl": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artwork/agent-covers/otome-forge.png",
       "artifact": {
-        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/otome-forge-0.58.1.zip",
-        "sha256": "48d2980d40c72e3baaf7914394bb80caca7ffad599084dfd59a21214bdefd485",
-        "bytes": 3731728
+        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/otome-forge-0.59.1.zip",
+        "sha256": "2f150f625504968459de2e21648b16cc44b52687667c35494446c954e432c0fd",
+        "bytes": 3734273
       },
       "documentationUrl": "https://github.com/Pasta-Devs/Marinara-Agents/blob/main/packages/otome-forge/README.md"
     },
