@@ -3964,7 +3964,7 @@
         },
         "id": "otome-forge",
         "name": "Otome Hearth",
-        "version": "0.59.1",
+        "version": "0.60.0",
         "description": "An otome game in its own Home tab, made from your own characters: love interests who remember what you chose, their messages to you, dates and mini-games, and wishes for outfits and memories paid for only with Starlight you earn. Install it, restart Marinara Engine when prompted, then open Home → Otome Hearth.",
         "engine": {
           "min": "2.5.1",
@@ -4022,13 +4022,13 @@
           },
           {
             "path": "server.mjs",
-            "sha256": "f282204eeebe2efc9dfc23a055408f16cd41cfac0a7cc013e5c13a05f38224d1",
-            "bytes": 946212
+            "sha256": "f6bfbc71e8a9e147b30872674eb9117663a573a010964aa0cb6c712db6a79d40",
+            "bytes": 954921
           },
           {
             "path": "client.js",
-            "sha256": "2eacbe6f3eaa6ff4a6fc6f5d787548ce43ce0fada8da489090f18c1628adf4c0",
-            "bytes": 1715813
+            "sha256": "bc8c7d711b269f808e94f1a45a32ca5b41fc46d7875c9ee35e88e026b2246ca5",
+            "bytes": 1721635
           },
           {
             "path": "otome-hearth-icon.png",
@@ -4157,9 +4157,9 @@
       "category": "misc",
       "iconUrl": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artwork/agent-covers/otome-forge.png",
       "artifact": {
-        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/otome-forge-0.59.1.zip",
-        "sha256": "2f150f625504968459de2e21648b16cc44b52687667c35494446c954e432c0fd",
-        "bytes": 3734273
+        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/otome-forge-0.60.0.zip",
+        "sha256": "c9b894e72f744135cddff9140587e8cb5fa6430efe86734de8dfc0191317c34b",
+        "bytes": 3748804
       },
       "documentationUrl": "https://github.com/Pasta-Devs/Marinara-Agents/blob/main/packages/otome-forge/README.md"
     },
