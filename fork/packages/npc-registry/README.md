@@ -13,7 +13,10 @@ keyword.
   renamed or given pronouns. It also covers models or modes that cannot call the tool.
 - **`npc_registry_lookup` tool**: checks a `name` against the roster and returns the
   established NPC or names that are too similar (same name, near-identical spelling,
-  a shared name token).
+  a shared name token). On a custom-mods Engine with the name registry (`runtime.names`),
+  a name with no match here is also checked against Ben's other stories and lorebooks
+  this chat doesn't load, and comes back `taken` without saying where. Any name kind:
+  people, places, factions, ships.
 - **Service** `npc-registry` for the Engine: `current(chatId)`, and `setAvatar` /
   `setLooks(chatId, npcIdOrName, value)`, which pin a value (an empty value clears it).
   The roster never shows looks, so they never touch the story prompt cache.

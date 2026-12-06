@@ -185,6 +185,14 @@ test("extractor -> store -> lookup tool and roster, end to end", async () => {
   assert.equal(conflict.verdict, "conflict");
   assert.equal(conflict.matches[0].name, "Hessa");
   assert.equal((await lookup(runtime, store, "c1", { name: "Bram" })).verdict, "clear");
+  // The Engine name registry, when present, answers for other stories and lore; this chat's own NPCs win first.
+  runtime.names = {
+    check: async (_chat, [name]) => [{ name, verdict: name === "Brannoc" ? "taken" : "ok", reason: "other-story" }],
+  };
+  assert.equal((await lookup(runtime, store, "c1", { name: "Brannoc" })).verdict, "taken");
+  assert.equal((await lookup(runtime, store, "c1", { name: "Bram" })).verdict, "clear");
+  assert.equal((await lookup(runtime, store, "c1", { name: "Hessa" })).verdict, "established");
+  delete runtime.names;
   const roster = await rosterContext(store)({ chatId: "c1", chatMeta: meta, mode: "roleplay" });
   assert.match(roster, /Established NPCs: Hessa \(she\)$/);
   chat.metadata = "{}";
