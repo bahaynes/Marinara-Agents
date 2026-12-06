@@ -10,7 +10,7 @@
   },
   "id": "npc-registry",
   "name": "NPC Registry",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "description": "Keeps the names, pronouns and looks of every named NPC in a per-chat graph and shows the names and pronouns to the story model as a roster, with an npc_registry_lookup name check, so it never invents a duplicate name or flips someone's pronouns. Looks and portraits feed the Engine's Illustrator for people with no card. Entries follow the message swipe that produced them. Add the Agent in Chat Settings → Agents → Tracker Agents for Roleplay and Game modes.",
   "engine": {
     "min": "2.5.0",
@@ -36,8 +36,8 @@
     },
     {
       "path": "server.mjs",
-      "sha256": "a47231469291e46aa3c9cc0e05e79a9d22b9e45274afb869c2a0bed00905669c",
-      "bytes": 11022
+      "sha256": "5eb942cc48cc2ba28eb6218dbfec90c3cfaeaacb78d693313430253eb7e3ce5b",
+      "bytes": 11909
     }
   ],
   "permissions": [
