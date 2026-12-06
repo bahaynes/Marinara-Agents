@@ -133,7 +133,24 @@ export async function lookup(runtime, store, chatId, args) {
           ? "This NPC already exists; keep their established pronouns."
           : "Reuse the existing NPC if it is the same person; otherwise pick a clearly different name.",
       }
-    : { verdict: "clear", matches: [], note: "No established NPC by that name or a similar one." };
+    : await elsewhere(runtime, chatId, name);
+}
+
+/** No NPC here by that name: ask the Engine name registry (custom-mods Engine, feature-detected) about other
+ *  stories and lore this chat doesn't load. It never says which story, so nothing leaks into this one. */
+async function elsewhere(runtime, chatId, name) {
+  const clear = { verdict: "clear", matches: [], note: "No established NPC by that name or a similar one." };
+  if (typeof runtime.names?.check !== "function") return clear;
+  const [result] = await runtime.names.check(chatId, [name]);
+  if (result?.verdict !== "taken") return clear;
+  return {
+    verdict: "taken",
+    matches: [],
+    note:
+      result.reason === "lore-elsewhere"
+        ? "That name belongs to a setting this story doesn't use. Choose a clearly different name that fits this story."
+        : "That name is already used elsewhere. Choose a clearly different name that fits this story.",
+  };
 }
 
 /** The extractor's view: the roster as [id, name, gender, ...aliases]. */
@@ -217,12 +234,13 @@ const TOOL = {
   name: "lookup",
   description:
     "Only use when the system prompt contains an NPC registry block; otherwise ignore this tool. " +
-    "Checks a character name against the NPCs already in this story: returns the established NPC (with pronouns) " +
-    "or names that are too similar. Call it before naming a new character.",
+    "Checks a name against the NPCs already in this story: returns the established NPC (with pronouns), names " +
+    "that are too similar, or `taken` when the name is used elsewhere. Call it before naming a new character, " +
+    "place, faction or ship.",
   parameters: {
     type: "object",
     properties: {
-      name: { type: "string", description: "The name to check: a new character's intended name or an existing NPC." },
+      name: { type: "string", description: "The name to check: an intended new name, or an existing NPC." },
     },
     required: ["name"],
     additionalProperties: false,
