@@ -56,6 +56,97 @@
         "schemaVersion": 2,
         "capabilityApi": {
           "major": 1,
+          "minor": 788
+        },
+        "builtAgainst": {
+          "engineVersion": "2.5.2",
+          "engineCommit": "fc0333c3fe978cda5e0b919bd6faec985901704e"
+        },
+        "id": "ruleset-2e-remaster-orc",
+        "name": "2e Remaster (ORC)",
+        "version": "0.4.0",
+        "description": "Play Game Mode by a first slice of the 2e Remaster rules: d20 checks with proficiency ranks against a DC, read as four degrees of success; a character sheet with saves, Perception, the sixteen skills, class and spell DCs, hit, hero and focus points, spell slots and the dying track; the 8-hour rest and Refocus; the core book's ancestries, heritages, backgrounds and classes, with its ancestry, general, skill and class feats and its spells, focus spells and rituals; and a guided builder that makes a character at any level from 1 to 20. Fights use the Engine's generic battle rules for now: they borrow hit points, focus points and spell slots from the sheet, but the 2e combat rules are not enforced yet. This product is licensed under the ORC License located at the Library of Congress at TX 9-307-067 and available online at various locations. All warranties are disclaimed as set forth therein. This product is based on the following Licensed Material: Pathfinder Player Core, © 2023 Paizo Inc., Designed by Logan Bonner, Jason Bulmahn, Stephen Radney-MacFarland, and Mark Seifter; Pathfinder GM Core, © 2023 Paizo Inc., Designed by Logan Bonner and Mark Seifter. Not affiliated with or endorsed by Paizo Inc. After installing, choose it under Rules in the Game Mode setup wizard when you create a new game.",
+        "engine": {
+          "min": "2.5.2",
+          "maxExclusive": "4.0.0"
+        },
+        "kind": [
+          "ruleset"
+        ],
+        "entrypoints": {},
+        "contributions": {
+          "assets": {
+            "paths": [
+              "ruleset.json",
+              "catalogs/advancement.json",
+              "catalogs/ancestries.json",
+              "catalogs/backgrounds.json",
+              "catalogs/classes.json",
+              "catalogs/feats.json",
+              "catalogs/heritages.json",
+              "catalogs/spells.json"
+            ]
+          }
+        },
+        "files": [
+          {
+            "path": "ruleset.json",
+            "sha256": "ab431e604fe34e526fcc315f7131aa1f47a051c406672cd0f46c12ef253d6aaa",
+            "bytes": 347484
+          },
+          {
+            "path": "catalogs/advancement.json",
+            "sha256": "3bfb39ad8328fb14e9a4f8ba4bf78f25a9c386c01d75dd6327724f46c2e71879",
+            "bytes": 181331
+          },
+          {
+            "path": "catalogs/ancestries.json",
+            "sha256": "9fab481b87e20e55976019ff371f436b8f6023d385b3e203b1af1ec6f0779e05",
+            "bytes": 9706
+          },
+          {
+            "path": "catalogs/backgrounds.json",
+            "sha256": "1f28623eae4b781fe0c78837d2340bcebdbcb6415f808ea141ddc433a7bcc123",
+            "bytes": 64281
+          },
+          {
+            "path": "catalogs/classes.json",
+            "sha256": "d0c6f3aed2f93030eaa2ee791ba6077bfdcd48318308b279d2ae9d27668e3924",
+            "bytes": 27401
+          },
+          {
+            "path": "catalogs/feats.json",
+            "sha256": "272643adb4d5fec72b00980cb08f36291e86d538bff45c57801b9546cec9b827",
+            "bytes": 1040039
+          },
+          {
+            "path": "catalogs/heritages.json",
+            "sha256": "7ac3ea51c3fb27c85fa7d38a84be6fb6d911a46d91223a5407b2956b1b7a1fa3",
+            "bytes": 33696
+          },
+          {
+            "path": "catalogs/spells.json",
+            "sha256": "7840f6b54e446169af8b2722b2308d0252d8672f92aa0203a366b9de94068c2d",
+            "bytes": 587626
+          }
+        ],
+        "permissions": [],
+        "restartRequired": false
+      },
+      "category": "misc",
+      "iconUrl": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artwork/agent-covers/ruleset-2e-remaster-orc.png",
+      "artifact": {
+        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/ruleset-2e-remaster-orc-0.4.0.ruleset.json",
+        "sha256": "8d3e6653800f37b5bd7b796dd2aaaea39edd2c115d0c6e799062db00a303823d",
+        "bytes": 3059128
+      },
+      "documentationUrl": "https://github.com/Pasta-Devs/Marinara-Engine/blob/staging/docs/game/getting-started.md#choosing-rules"
+    },
+    {
+      "manifest": {
+        "schemaVersion": 2,
+        "capabilityApi": {
+          "major": 1,
           "minor": 73
         },
         "builtAgainst": {
@@ -862,13 +953,13 @@
     },
     {
       "manifest": {
-        "schemaVersion": 1,
+        "schemaVersion": 2,
         "id": "character-tracker",
         "name": "Character Tracker",
-        "version": "1.1.1",
+        "version": "1.2.0",
         "description": "Tracks who is in the scene and how each character looks, feels, and acts, plus stats like HP. Add the Agent in Chat Settings → Agents → Tracker Agents for Roleplay mode.",
         "engine": {
-          "min": "2.3.0",
+          "min": "2.5.3",
           "maxExclusive": "4.0.0"
         },
         "kind": [
@@ -880,8 +971,8 @@
         "files": [
           {
             "path": "agents.json",
-            "sha256": "a1449d2fb4d56d5d6133d02966c9ae132a977aa3fe922239999abf39bfffa91d",
-            "bytes": 3298
+            "sha256": "fe2411bd789971a7fd505beef92d8b14bd6198271d037704edc38c5f7ebd0d4a",
+            "bytes": 3090
           }
         ],
         "permissions": [
@@ -891,14 +982,22 @@
           "storage",
           "ui"
         ],
-        "restartRequired": false
+        "restartRequired": false,
+        "capabilityApi": {
+          "major": 1,
+          "minor": 852
+        },
+        "builtAgainst": {
+          "engineVersion": "2.5.3",
+          "engineCommit": "32653f6a76bba0d1877d52d6f227d34c10e3d807"
+        }
       },
       "category": "tracker",
       "iconUrl": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artwork/agent-covers/character-tracker.png",
       "artifact": {
-        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/character-tracker-1.1.1.zip",
-        "sha256": "828442219565f73063c1addc1af2731d3228270737bd782e7c49b24185775268",
-        "bytes": 2193
+        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/character-tracker-1.2.0.zip",
+        "sha256": "7ed0de34cf9e652da487b7e33ce2bb8e22a105cfd0ffb018ce8419c627befecb",
+        "bytes": 2163
       },
       "documentationUrl": "https://github.com/Pasta-Devs/Marinara-Engine/blob/staging/docs/agents/built-in-agents.md#character-tracker"
     },
@@ -1127,13 +1226,13 @@
     },
     {
       "manifest": {
-        "schemaVersion": 1,
+        "schemaVersion": 2,
         "id": "custom-tracker",
         "name": "Custom Tracker",
-        "version": "1.1.1",
+        "version": "1.2.0",
         "description": "Tracks anything you want during the roleplay, like money, counters, or flags. Add the Agent in Chat Settings → Agents → Tracker Agents for Roleplay mode.",
         "engine": {
-          "min": "2.3.0",
+          "min": "2.5.3",
           "maxExclusive": "4.0.0"
         },
         "kind": [
@@ -1145,8 +1244,8 @@
         "files": [
           {
             "path": "agents.json",
-            "sha256": "402f571b8637356bdcbffbb8c5f25a78598ed11e92efdc68de4afff9cf70ec31",
-            "bytes": 2124
+            "sha256": "b04e9d8855bb33a8f569e4675a2d61ac44394f84e1bd31998168f0fe5be2353b",
+            "bytes": 1953
           }
         ],
         "permissions": [
@@ -1156,14 +1255,22 @@
           "storage",
           "ui"
         ],
-        "restartRequired": false
+        "restartRequired": false,
+        "capabilityApi": {
+          "major": 1,
+          "minor": 852
+        },
+        "builtAgainst": {
+          "engineVersion": "2.5.3",
+          "engineCommit": "32653f6a76bba0d1877d52d6f227d34c10e3d807"
+        }
       },
       "category": "tracker",
       "iconUrl": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artwork/agent-covers/custom-tracker.png",
       "artifact": {
-        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/custom-tracker-1.1.1.zip",
-        "sha256": "9da6be906c6c7fc331e1d307f7203388ab6227c4b05138b71a56a747050740e9",
-        "bytes": 1728
+        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/custom-tracker-1.2.0.zip",
+        "sha256": "e54f7faea45a985bc37e0f8e44f92a20aca3577b7d182518ab263ad2defbcc8a",
+        "bytes": 1693
       },
       "documentationUrl": "https://github.com/Pasta-Devs/Marinara-Engine/blob/staging/docs/agents/built-in-agents.md#custom-tracker"
     },
@@ -1306,7 +1413,7 @@
         },
         "id": "gacha-forge",
         "name": "Gacha Forge",
-        "version": "1.27.7",
+        "version": "1.27.8",
         "description": "A complete gacha game mode. Describe a world and Gacha Forge builds the rest: banners to pull on, a cast the model writes and paints for you, story chapters told by a visual-novel narrator, and the battles, gear and events that grow around them. Install it, restart Marinara Engine when prompted, then open Home → Gacha Forge.",
         "engine": {
           "min": "2.5.1",
@@ -1595,8 +1702,8 @@
           },
           {
             "path": "client.js",
-            "sha256": "56dd4dc71a4a8500957b8d9749bce6c7734a4db2a9ab9d908ad327ce9aa5739b",
-            "bytes": 1922146
+            "sha256": "677144903cf093d32484cf08a7c7d3a085288128e3917f975a6d4b284774b063",
+            "bytes": 1926317
           },
           {
             "path": "farm-asc.webp",
@@ -2923,9 +3030,9 @@
       "category": "misc",
       "iconUrl": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artwork/agent-covers/gacha-forge.png",
       "artifact": {
-        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/gacha-forge-1.27.7.zip",
-        "sha256": "082507153e894529721e663813fe4dc885495fae79f64e530134159d70b30b2f",
-        "bytes": 9195179
+        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/gacha-forge-1.27.8.zip",
+        "sha256": "e6a2c1ca8de99b867e3741ae3607bae4c1ac92232626ed4d233c7183327beb18",
+        "bytes": 9199350
       },
       "documentationUrl": "https://github.com/Pasta-Devs/Marinara-Agents/blob/main/packages/gacha-forge/README.md"
     },
@@ -3057,13 +3164,13 @@
     },
     {
       "manifest": {
-        "schemaVersion": 1,
+        "schemaVersion": 2,
         "id": "inventory-tracker",
         "name": "Inventory Tracker",
-        "version": "1.2.2",
+        "version": "1.3.0",
         "description": "Keeps track of your money, gear, and what you're carrying. Add the Agent in Chat Settings → Agents → Tracker Agents for Roleplay mode.",
         "engine": {
-          "min": "2.4.3",
+          "min": "2.5.3",
           "maxExclusive": "4.0.0"
         },
         "kind": [
@@ -3075,8 +3182,8 @@
         "files": [
           {
             "path": "agents.json",
-            "sha256": "930bba3eae1b5b4c403a777ca10ee894fe5c43044bf5e72e3dac428667975c21",
-            "bytes": 3240
+            "sha256": "8afd26a62bca77d6953217e6b8799658881c929e11a08f3f44eeee2449b8614e",
+            "bytes": 3064
           }
         ],
         "permissions": [
@@ -3086,14 +3193,22 @@
           "storage",
           "ui"
         ],
-        "restartRequired": false
+        "restartRequired": false,
+        "capabilityApi": {
+          "major": 1,
+          "minor": 852
+        },
+        "builtAgainst": {
+          "engineVersion": "2.5.3",
+          "engineCommit": "32653f6a76bba0d1877d52d6f227d34c10e3d807"
+        }
       },
       "category": "tracker",
       "iconUrl": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artwork/agent-covers/inventory-tracker.png",
       "artifact": {
-        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/inventory-tracker-1.2.2.zip",
-        "sha256": "b9682cb9adb9a383d0caaa63e2ace4919e66382df4780c5831370e405dff48b9",
-        "bytes": 2109
+        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/inventory-tracker-1.3.0.zip",
+        "sha256": "158ca8229458e6ab5d9d5c7de819d329c1aa8fae10631d12b1d29f204dbb66f4",
+        "bytes": 2042
       },
       "documentationUrl": "https://github.com/Pasta-Devs/Marinara-Engine/blob/staging/docs/agents/built-in-agents.md#inventory-tracker"
     },
@@ -3194,7 +3309,7 @@
         },
         "id": "long-term-memory",
         "name": "Long-Term Memory",
-        "version": "1.6.20",
+        "version": "1.6.22",
         "description": "Remembers important things from your chats, characters, and lorebooks, and brings them back when they matter. Enable it per chat from Chat Settings → Agents → Long-Term Memory. In Roleplay and Game, you can also add it from Chat Settings → Agents → Misc Agents.",
         "engine": {
           "min": "2.5.2",
@@ -3261,13 +3376,13 @@
           },
           {
             "path": "server.mjs",
-            "sha256": "aaae3f98fa1f4c70767044f248671273aa7a44b1579d8b35869eeb7220d32db4",
-            "bytes": 606986
+            "sha256": "a5531ab568d6ad97e0c09ece2e412e4e45b2cda09d51b0ec5a70debbce74d313",
+            "bytes": 607075
           },
           {
             "path": "client.js",
-            "sha256": "abf87c9ab0bc658413c2d49517d84fca23ebd5707988231760cf145aaa8db7bd",
-            "bytes": 1188902
+            "sha256": "3a064de29175fa9f67c135c30bc23f13b614fcbf3a20627fbcca3aacbd1a7e4a",
+            "bytes": 1189196
           },
           {
             "path": "assets/onboarding/activity-log-small.webp",
@@ -3423,9 +3538,9 @@
       "category": "misc",
       "iconUrl": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artwork/agent-covers/long-term-memory.png",
       "artifact": {
-        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/long-term-memory-1.6.20.zip",
-        "sha256": "188177e74c6b81768c0cd2d91e571b6d15302011ebd4647063071c24f88b165d",
-        "bytes": 3683128
+        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/long-term-memory-1.6.22.zip",
+        "sha256": "5966c24798e7f290673c150ced5058ea7b93835fe8d3b115d96b4d1760179b44",
+        "bytes": 3683511
       },
       "documentationUrl": "https://github.com/Pasta-Devs/Marinara-Agents#long-term-memory"
     },
@@ -3484,7 +3599,7 @@
         },
         "id": "memory-nag",
         "name": "Memory Nag",
-        "version": "1.2.1",
+        "version": "1.2.2",
         "description": "Remembers loose ends from your roleplay, like promises and open questions, and reminds the AI when they matter. Add the Agent in Chat Settings → Agents → Tracker Agents for Roleplay mode. Once active, configure it in its standalone Memory Nag section.",
         "engine": {
           "min": "2.4.4",
@@ -3518,8 +3633,8 @@
           },
           {
             "path": "client.js",
-            "sha256": "e2c08f6a23476667ba4882f84590f4246b96aea71ce72dd8d54e2dcd8042c72c",
-            "bytes": 144056
+            "sha256": "4d86fd7b8dcc62ab2fe746e90460573f3d30ed5acdf112e0c29b7cdab9b397fc",
+            "bytes": 148564
           }
         ],
         "permissions": [
@@ -3535,9 +3650,9 @@
       "category": "tracker",
       "iconUrl": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artwork/agent-covers/memory-nag.png",
       "artifact": {
-        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/memory-nag-1.2.1.zip",
-        "sha256": "1b26fe893e2d6d8caadd4f3f7c31c73b6e526f2b0cf8f0d42e0102dd4f245c8e",
-        "bytes": 171368
+        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/memory-nag-1.2.2.zip",
+        "sha256": "e9bf3bc5bcb0be39b7168eb0effa1fe1645416ee54ce39ce82418693dd5fbca4",
+        "bytes": 175876
       },
       "documentationUrl": "https://github.com/Pasta-Devs/Marinara-Agents#memory-nag"
     },
@@ -3964,7 +4079,7 @@
         },
         "id": "otome-forge",
         "name": "Otome Hearth",
-        "version": "0.60.0",
+        "version": "0.73.1",
         "description": "An otome game in its own Home tab, made from your own characters: love interests who remember what you chose, their messages to you, dates and mini-games, and wishes for outfits and memories paid for only with Starlight you earn. Install it, restart Marinara Engine when prompted, then open Home → Otome Hearth.",
         "engine": {
           "min": "2.5.1",
@@ -4022,13 +4137,13 @@
           },
           {
             "path": "server.mjs",
-            "sha256": "f6bfbc71e8a9e147b30872674eb9117663a573a010964aa0cb6c712db6a79d40",
-            "bytes": 954921
+            "sha256": "e9cd194cdfb46ea7125ff09fb64616ba013b1d70c36a9f5560cd6e777ec7dbe2",
+            "bytes": 1004481
           },
           {
             "path": "client.js",
-            "sha256": "bc8c7d711b269f808e94f1a45a32ca5b41fc46d7875c9ee35e88e026b2246ca5",
-            "bytes": 1721635
+            "sha256": "20c07e554344d3e92c8d7218f2a0f8b65918bdb592943d850327c44c0cce61ca",
+            "bytes": 1785346
           },
           {
             "path": "otome-hearth-icon.png",
@@ -4157,21 +4272,21 @@
       "category": "misc",
       "iconUrl": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artwork/agent-covers/otome-forge.png",
       "artifact": {
-        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/otome-forge-0.60.0.zip",
-        "sha256": "c9b894e72f744135cddff9140587e8cb5fa6430efe86734de8dfc0191317c34b",
-        "bytes": 3748804
+        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/otome-forge-0.73.1.zip",
+        "sha256": "c708078a6766cec81da1ff53b2dbe00a9c83674fc3a590be47094118dd3688c7",
+        "bytes": 3862076
       },
       "documentationUrl": "https://github.com/Pasta-Devs/Marinara-Agents/blob/main/packages/otome-forge/README.md"
     },
     {
       "manifest": {
-        "schemaVersion": 1,
+        "schemaVersion": 2,
         "id": "persona-stats",
         "name": "Persona Stats",
-        "version": "1.0.3",
-        "description": "Tracks your persona's needs, like hunger, energy, and hygiene, as the story goes on. Add the Agent in Chat Settings → Agents → Tracker Agents for Roleplay mode.",
+        "version": "1.2.0",
+        "description": "Tracks your persona's status bars and current condition, and optionally RPG pools, outfit and custom fields, as the story goes on. Add the Agent in Chat Settings → Agents → Tracker Agents for Roleplay mode.",
         "engine": {
-          "min": "2.3.0",
+          "min": "2.5.3",
           "maxExclusive": "4.0.0"
         },
         "kind": [
@@ -4183,8 +4298,8 @@
         "files": [
           {
             "path": "agents.json",
-            "sha256": "d2714d08842e01cb52316d1e22691c2d878afaf0b06872829dffa94c5cf94e63",
-            "bytes": 1757
+            "sha256": "e0ed1e18bdd9f1f229f827711e198a4be20ad3baba7200b79fc7e34427fed737",
+            "bytes": 2855
           }
         ],
         "permissions": [
@@ -4194,14 +4309,22 @@
           "storage",
           "ui"
         ],
-        "restartRequired": false
+        "restartRequired": false,
+        "capabilityApi": {
+          "major": 1,
+          "minor": 854
+        },
+        "builtAgainst": {
+          "engineVersion": "2.5.3",
+          "engineCommit": "5a3cd85b218b88ab8bffd2bb2d0c2fbdc10ebc31"
+        }
       },
       "category": "tracker",
       "iconUrl": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artwork/agent-covers/persona-stats.png",
       "artifact": {
-        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/persona-stats-1.0.3.zip",
-        "sha256": "cfa8cdc7e69103c1c027daf9938a980cec6dc60e66c5fa1a9dcb55f1472fa07d",
-        "bytes": 1603
+        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/persona-stats-1.2.0.zip",
+        "sha256": "70f7795a1a15c4ccc258e8e1d330a5126411458d8185b8343a395b6da3b04682",
+        "bytes": 2144
       },
       "documentationUrl": "https://github.com/Pasta-Devs/Marinara-Engine/blob/staging/docs/agents/built-in-agents.md#persona-stats"
     },
@@ -5852,13 +5975,13 @@
     },
     {
       "manifest": {
-        "schemaVersion": 1,
+        "schemaVersion": 2,
         "id": "world-state",
         "name": "World State",
-        "version": "1.1.0",
+        "version": "1.2.0",
         "description": "Tracks date, time, weather, location, temperature, and custom world details automatically. Add the Agent in Chat Settings → Agents → Tracker Agents for Roleplay mode.",
         "engine": {
-          "min": "2.3.0",
+          "min": "2.5.3",
           "maxExclusive": "4.0.0"
         },
         "kind": [
@@ -5870,8 +5993,8 @@
         "files": [
           {
             "path": "agents.json",
-            "sha256": "45e832101a2f1573e00f8b4f0619a67e798e5ff1503a4d1c3356af83f13ed0bb",
-            "bytes": 2866
+            "sha256": "0b9ba2d5789541cd5b2a1f703d2260ec9615bcb72ac954e46d75c74e6e7e49ae",
+            "bytes": 2610
           }
         ],
         "permissions": [
@@ -5881,14 +6004,22 @@
           "storage",
           "ui"
         ],
-        "restartRequired": false
+        "restartRequired": false,
+        "capabilityApi": {
+          "major": 1,
+          "minor": 852
+        },
+        "builtAgainst": {
+          "engineVersion": "2.5.3",
+          "engineCommit": "32653f6a76bba0d1877d52d6f227d34c10e3d807"
+        }
       },
       "category": "tracker",
       "iconUrl": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artwork/agent-covers/world-state.png",
       "artifact": {
-        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/world-state-1.1.0.zip",
-        "sha256": "bedf93879675900da43eedf85320898788fd54920342070ba8dba6b24e339f49",
-        "bytes": 2004
+        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/world-state-1.2.0.zip",
+        "sha256": "281336457050e89aeb2ae9f8f5446618427b38f347d040827401f9de984df1be",
+        "bytes": 1952
       },
       "documentationUrl": "https://github.com/Pasta-Devs/Marinara-Engine/blob/staging/docs/agents/built-in-agents.md#world-state"
     }
