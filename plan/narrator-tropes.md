@@ -39,6 +39,23 @@ Examples from play:
 
 A banned-word list invites substitution: forbid "chip" and the plate gets a hairline crack. Measure and target the *move* (a stock flaw detail, a significance claim), not only the word. Re-run the measurement after each change to catch the replacement tic.
 
+## 4a. Approach (Ben, 2026-12-12): code picks the device, the model writes it
+
+Models are lazy. Left to choose, they take the first device they think of and keep it for many turns. So instead of only banning tropes, code picks the tic, detail or narrative device for each turn from a pool and hands it to the narrator. The model executes the choice; it doesn't make it.
+
+Prototype with existing Engine features, no fork code:
+
+- A short prompt block per turn using upstream's `{{random::A::B::C}}` or weighted `{{random::A@2::B@0.5}}` macro (`packages/shared/src/utils/macro-engine.ts`), drawing from authored pools, e.g. "this scene's telling detail", "how this beat ends", "sentence rhythm".
+- The block goes **after** the cache breakpoint (depth 0 / tail). A per-turn random value in the prefix would break caching every turn.
+- Pools in shared presets stay generic. Story-flavoured pools go in the per-chat layer.
+- Upstream's Push Story "Randomly" is related but different: manual, one reply, and the LLM picks the surprise.
+
+`ponytail:` known ceilings of the macro route, and the upgrade path for each:
+
+- No memory, so the same pick can repeat on consecutive turns. A cooldown via `setvar`/`getvar` may cover it; otherwise it becomes a small Engine-side picker.
+- A swipe re-rolls the pick. That's probably fine and may even help.
+- The narrator may use the injected device *and* its default. Measure for that (§ 5 step 2), don't assume.
+
 ## 5. Plan shape
 
 1. Prototype on Ben's Liege chat.
