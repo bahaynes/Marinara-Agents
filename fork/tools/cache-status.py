@@ -65,6 +65,7 @@ def rewake(info):
     """Stop hook (asyncRewake): shortly before the cache expires on an idle session, wake the model once to
     write a handoff note. One sleeper per session; fires at most once per real user prompt."""
     import signal, time
+    signal.signal(signal.SIGTERM, lambda *_: os._exit(0))  # superseded by a newer sleeper: exit cleanly, not "hook failed"
     pidf = state(info, "rewake-pid")
     try:
         old = int(open(pidf).read())
