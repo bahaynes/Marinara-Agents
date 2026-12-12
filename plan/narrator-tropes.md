@@ -64,6 +64,45 @@ Prototype with existing Engine features, no fork code:
 4. Re-measure on the same chat.
 5. If it works, offer it to Erin. Nothing changes on her instance until she wants it.
 
+## 5a. Benchmark: constraint rolls (draft 2026-12-12)
+
+Question: does a per-turn constraint roll cut stock tropes without making the prose worse, and does it beat simply telling the model to avoid clichés?
+
+### Arms
+
+| Arm | Prompt tail |
+| --- | --- |
+| A, baseline | Current Liege preset, unchanged. |
+| B, roll | A plus a constraint block, e.g. "Include one telling detail: a **sound**, from something the character **repaired**, that **contradicts** their mood." Axes are sense × source × relation to mood, each rolled by code. |
+| C, instruction control | A plus a plain "avoid stock details and clichés; vary your details" line. Without C, a win for B could just mean "any reminder helps". |
+
+All three arms put their change after the cache breakpoint, so the arms at one turn point share the prompt prefix and its cache.
+
+### Inputs
+
+- **Turn points:** N points spread evenly through Ben's Liege roleplay chat (default N = 20).
+- **Prompt at a point:** the newest stored prompt (`data/prompt-cache/<chatId>/`), with history cut back to end at that point. Only 9 stored prompts survive for the chat, so older turns can't be replayed exactly. Known skew: lorebook and tracker state is current, not historical. It's the same for every arm, so it doesn't bias the comparison.
+- **Samples:** k replies per arm per point (default k = 3), on the model the chat uses. In B, every sample at a point uses the same logged roll.
+- **Cost at defaults:** 20 × 3 × 3 = 180 narrator calls. N and k are configurable; Ben sets them against quota.
+
+### Metrics (code first, LLM only where code can't)
+
+| # | Metric | How |
+| --- | --- | --- |
+| M1 | Trope rate per 1,000 words (**primary**) | Regex catalogue: the Wikipedia subset (§ 3), Ben's examples (bad knee, chipped plate, "means something", "matters"), and phrases the measurement finds overrepresented in Ben's narrator output relative to his typed turns. |
+| M2 | Sameness across swipes | Mean pairwise 4-gram overlap among the k samples at one point. Measures how strongly the model collapses to one answer. |
+| M3 | Recurrence across scenes | Concrete detail phrases (extracted by local Gemma) that recur at 3 or more of the N points within one arm. This is the "every old man has a bad knee" effect. |
+| M4 | Compliance (B only) | Local Gemma answers yes/no: does the reply contain the rolled detail? Validate the judge first against 20 replies Ben labels. |
+| M5 | Quality guard | Ben compares blind pairs (A vs B, B vs C, sides randomised) at 10 points. Also report length per arm. |
+
+Also check for the "lazy compliance" risk: B's extracted details are fed into M3. If they collapse to a new stock detail (e.g. "rings clicking"), the roll only moved the cliché.
+
+### Before running
+
+1. Build the M1 catalogue and have Ben review it. He can add tropes he's seen.
+2. Ben sets N, k and the success thresholds. Proposed shape: B lowers M1 and M3 compared with both A and C, without losing on M5.
+3. The harness is a script, not a `.test.ts`. Its location is still to decide.
+
 ## 6. Open questions
 
 - Where player-voice examples go. In the narrator prompt they may make the narrator sound like the player's character. In the impersonate prompt they suit Erin but can't be tested on Liege, where Ben types his turns.
