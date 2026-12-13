@@ -90,7 +90,7 @@ Source: memory/lorebook_keeper_config.md
 ## D-012 · 2026-10-15 · story-app · Stop tuning RP per chat; build the cache-first scene app
 Decision: Stop tuning RP/Game mode chat by chat. Build a self-contained cache-first, scene-based story app package in marinara-agents (Call Sheet). Steer future cache, memory and tracker work toward it. A second goal is to shrink the custom-mods fork.
 Why: RP chats used 7 memory combinations and cached poorly; trackers re-guessed facts the Engine should own.
-Status: active
+Status: superseded by D-127
 Source: memory/story_app_direction.md
 
 ## D-013 · 2026-10-15 · call-sheet · Scenes end manually
@@ -206,7 +206,7 @@ Source: memory/lore_graph_decisions.md
 ## D-031 · 2026-10-30 · lore-graph · The graph lives in lorebooks; Call Sheet must prove parity first
 Decision: The graph lives in lorebooks (Marinara primitives by default). Call Sheet must prove 1:1 feature parity with RP or Game mode before he switches to it.
 Why: Stay on primitives he already has until a replacement is proven.
-Status: active
+Status: superseded by D-131
 Source: memory/lore_graph_decisions.md
 
 ## D-032 · 2026-10-30 · lore-graph · Contradictions of established rules rebound
@@ -375,7 +375,7 @@ Source: memory/regenerate_before_portrait_surgery.md
 ## D-059 · 2026-11-13 · npc-registry · NPC Registry widened to body looks
 Decision: NPC Registry also records body looks (never clothing; the tracker owns outfits) so the Illustrator can draw card-less NPCs; the engine draws a just-in-time portrait. Multi-character cards keep using the card's ensemble Appearance.
 Why: Card-less NPCs need portraits.
-Status: active
+Status: superseded by D-132
 Supersedes: D-016 (scope widened from names-only to names plus looks)
 Source: memory/npc_registry_state.md
 
@@ -521,13 +521,13 @@ Source: handoffs/marinara-engine-e3f3e7a5.md
 ## D-083 · 2026-11-22 · codex · Living codex runs from a button, about once a day
 Decision: The in-Engine living-codex package is triggered by a button, about once a day. Chapters are about 14 messages. A helper connection is fine; also test on local Gemma. Whether it replaces Advanced Memory summaries waits for scores.
 Why: Matches Erin's rhythm and gives a visible effect.
-Status: active
+Status: superseded by D-129
 Source: memory/codex_package_plan.md
 
 ## D-084 · 2026-11-22 · codex · Codex is evaluated on two separate chats
 Decision: Evaluate the codex on Erin's Dartalia Two chat (ChatGPT v7 baseline) and one of Ben's chats whose baseline he generates in ChatGPT web.
 Why: Two chats so one story does not decide it.
-Status: active
+Status: superseded by D-129
 Source: memory/codex_package_plan.md
 
 ## D-085 · 2026-11-22 · evaluation · GLM approved as judge, one judge per comparison
@@ -575,7 +575,7 @@ Source: handoffs/marinara-engine-c4d25098.md
 ## D-092 · 2026-11-22 · relationship-tracker · Relationship tracker: NPC-to-NPC stays, "not yet" ceiling is brilliant
 Decision: Relationships between NPCs stay in (maybe lower frequency). The narrator's "not yet" ceiling is "brilliant" and must come with gates from the character card. Finish the living codex spike before starting this one.
 Why: The current tracker records almost nothing.
-Status: active
+Status: superseded by D-129
 Source: memory/relationship_tracker_redesign.md
 
 ## D-093 · 2026-11-22 · continuity · Continuity Ledger is priority one; it replaces the story-threads plan
@@ -619,7 +619,7 @@ Source: plan/continuity-ledger/ff-agents.md
 ## D-099 · 2026-11-27 · evaluation · Success is fewer player fixes per reply
 Decision: The success measure for memory work is fewer hand edits, personal notes and swipes per reply, from storage, with no hand supervision. The 11-22 fact-list corpus is retired as gold.
 Why: Review found composite facts, trivia over ask-and-answer, and out-of-story notes counted as state.
-Status: active
+Status: superseded by D-128
 Source: memory/codex_package_plan.md; plan/continuity-ledger/README.md
 
 ## D-100 · 2026-11-28 · agent-selection · Agents earn their place by in-chat Bayesian scores
@@ -750,7 +750,7 @@ Source: memory/claude_subscription_no_tools.md
 ## D-120 · 2026-12-06 · graveyard-study · Loss function comes from abandoned chats, not swipes
 Decision: The loss for tuning prompts and presets comes from chat death (abandonment) and Ben's recalled causes. Swipe and edit counts are a weak signal. Impersonated turns count as model output.
 Why: He wants better rating tools before any textgrad loop; an Opus judge alone would optimise to Opus's taste.
-Status: active
+Status: superseded by D-128
 Source: memory/graveyard_loss_study.md
 
 ## D-121 · 2026-12-06 · graveyard-study · Ben labels each graveyard chat from memory; no fishing for metrics
@@ -789,3 +789,44 @@ Decision: To stop stock tropes, code picks the tic or device per turn and the mo
 Why: Models take their first idea and keep it for many turns; reading tropes is tiring.
 Status: active
 Source: plan/narrator-tropes.md section 4a; handoffs/marinara-agents-41ad2405.md
+
+## D-127 · 2026-12-12 · story-app · Call Sheet parked; RP chats are the platform
+Decision: RP chats are the platform. Call Sheet is parked until Ben brings it back; if it is revived, the D-031 rule that it must reach 1:1 parity with RP or Game mode first still applies. Cache-first design and shrinking the fork remain general aims.
+Why: Every decision since (quest board, Game Mode tools in RP, Continuity Ledger) builds on RP chats.
+Status: active
+Supersedes: D-012 (the "stop tuning RP, build Call Sheet" direction is dropped)
+Source: handoffs/marinara-engine-bc5f6b21.md (questions answered 2026-12-12)
+
+## D-128 · 2026-12-12 · evaluation · Fixes and abandonment are both weak signals; each benchmark sets its own metric
+Decision: Hand edits, notes and swipes per reply, and chat abandonment, are both weak signals. Each future benchmark determines its own metrics. Impersonated turns still count as model output.
+Why: Neither signal has been shown to track quality on its own.
+Status: active
+Supersedes: D-099 (fixes-per-reply as the success measure), D-120 (abandonment as the loss)
+Source: handoffs/marinara-engine-bc5f6b21.md (questions answered 2026-12-12)
+
+## D-129 · 2026-12-12 · continuity · Living codex and relationship tracker redesign are dead; ideas fold into current work
+Decision: The living-codex package and the separate relationship tracker redesign are both dropped. Their ideas (NPC-to-NPC relationships, the narrator's "not yet" ceiling gated from the card) are rolled into current work (Continuity Ledger, bonds package) instead of built on their own.
+Why: The codex scores were retired and the Ledger is priority one.
+Status: active
+Supersedes: D-083, D-084 (codex), D-092 (relationship tracker parked behind codex)
+Source: handoffs/marinara-engine-bc5f6b21.md (questions answered 2026-12-12)
+
+## D-130 · 2026-12-12 · fork-design · Rules are Engine tools, story state is packages
+Decision: Rules mechanics (dice, sheets, skill checks, attacks, inventory) are Engine-checked tools ported from Game Mode (D-088). Narrative state (NPC agendas, GM notebook, bonds) lives in agent packages (D-097). Both entries stay active under this split.
+Why: Resolves the apparent conflict between "tools, not tracker agents" and the three new packages.
+Status: active
+Source: handoffs/marinara-engine-bc5f6b21.md (questions answered 2026-12-12)
+
+## D-131 · 2026-12-12 · lore-graph · World facts in lorebooks, story state in the Ledger
+Decision: Static world lore stays in lorebooks. Facts that change during play (what happened, who knows what) live in the Continuity Ledger's append-only log anchored to messages.
+Why: Keyword-gated lorebooks dropped facts in the 10-31 test; the Ledger spec (P8) already stores play state as an assertion log.
+Status: active
+Supersedes: D-031 (the graph is no longer lorebooks only; its Call Sheet parity half carries into D-127)
+Source: handoffs/marinara-engine-bc5f6b21.md (questions answered 2026-12-12)
+
+## D-132 · 2026-12-12 · npc-registry · Registry rolls NPC traits at creation
+Decision: The NPC Registry (npc_registry_lookup / name_new) rolls traits for each new NPC from an archetype profile and shows them to the narrator each turn: physical traits and ailments, habits, and speech tics. Profiles and odds are package config with a per-world override. New NPCs only; existing NPCs keep what the prose established. Prose and object tropes stay with D-126's per-turn rolls.
+Why: Stock tropes come from the same detail attaching to every character of an archetype; code-rolled traits break that.
+Status: active
+Supersedes: D-059 (scope widened from names and looks to rolled traits)
+Source: handoffs/marinara-engine-bc5f6b21.md (questions answered 2026-12-12)
