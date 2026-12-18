@@ -840,7 +840,7 @@ Source: Ben, session marinara-engine (2026-12-17), reviewing Cinder's 2.5D head 
 ## D-134 · 2026-12-17 · avatars · Every avatar step is gated by code before the next is built
 Decision: Each step of the homeserver avatar pipeline ends in a code-made gate (mesh-avatar-studio homeserver/PIPELINE.md): numeric checks first (hard ones block the next stage), images only of what they flag, on magenta, in one shared format. No new step is built until the steps before it have gates that run. Cheap runs through every gate come before long runs; three failed fix rounds stop the work for a report.
 Why: The 2.5D head was built as a chain judged by its own numbers and found broken only in final renders, after long runs; the upstream agent guide's per-step checks were bypassed.
-Status: active
+Status: superseded by D-137
 Source: Ben, session marinara-engine (2026-12-17)
 
 ## D-135 · 2026-12-18 · avatars · Pipeline changes never add holes; an existing hole does not block release
@@ -855,3 +855,10 @@ Decision: The goal for the avatar pipeline is a set of code that works without a
 Why: The repo has become dependent on Claude, and Ben can't run it without Claude at the moment.
 Status: active
 Source: Ben, session marinara-engine (2026-12-18); handoffs/marinara-engine-93fe5665.md
+
+## D-137 · 2026-12-18 · avatars · Every avatar step is code-verifiable or a clear vision task
+Decision: Gates are how the pipeline is built, not a check on one character. Every step is either verifiable by code or a clear vision task, and the scripts produce a step-by-step guide for the model.
+Why: It is the only reason mavatar works.
+Status: active
+Supersedes: D-134 (same method; its order-of-work and three-round limits were agent wording, and "no new feature until Cinder passes" in PIPELINE.md was never a decision: Ben meant to stop hunting for new methods until one had been tried)
+Source: Ben, session marinara-engine (2026-12-18)
