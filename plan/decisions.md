@@ -834,7 +834,7 @@ Source: handoffs/marinara-engine-bc5f6b21.md (questions answered 2026-12-12)
 ## D-133 · 2026-12-17 · avatars · Golden rule: animated art is never clipped or holed
 Decision: An animated avatar is built from layers with the character drawn behind every moving part, so a misaligned or turned part shows more of the character, never background. The art must stay continuous at every pose, expression and combination the runtime plays; a hole, seam or clipped part blocks release. How the art moves (turn range, depth, jaw, lip sync) is improvement work that never trades against this rule.
 Why: Any visible glitch breaks the illusion of a 2D picture brought to life. The 2.5D head export cut the head out of the base and left it transparent, so turning Cinder opened holes onto the background.
-Status: active
+Status: superseded by D-135
 Source: Ben, session marinara-engine (2026-12-17), reviewing Cinder's 2.5D head renders
 
 ## D-134 · 2026-12-17 · avatars · Every avatar step is gated by code before the next is built
@@ -842,3 +842,16 @@ Decision: Each step of the homeserver avatar pipeline ends in a code-made gate (
 Why: The 2.5D head was built as a chain judged by its own numbers and found broken only in final renders, after long runs; the upstream agent guide's per-step checks were bypassed.
 Status: active
 Source: Ben, session marinara-engine (2026-12-17)
+
+## D-135 · 2026-12-18 · avatars · Pipeline changes never add holes; an existing hole does not block release
+Decision: A change to the avatar pipeline must never add holes. A hole that is already there does not block a release.
+Why: Reading D-133 as "any hole blocks release" spent large amounts of quota on glitches that are hard to see against a busy background.
+Status: active
+Supersedes: D-133 (a hole no longer blocks release; building from layers with the character drawn behind moving parts stays the method)
+Source: Ben, session marinara-engine (2026-12-18); gate in mesh-avatar-studio homeserver/check-poses.py
+
+## D-136 · 2026-12-18 · avatars · The avatar pipeline must run without a frontier model
+Decision: The goal for the avatar pipeline is a set of code that works without a frontier model babysitting it. Prove it on more characters: Hera and Aluco, plus a third.
+Why: The repo has become dependent on Claude, and Ben can't run it without Claude at the moment.
+Status: active
+Source: Ben, session marinara-engine (2026-12-18); handoffs/marinara-engine-93fe5665.md
