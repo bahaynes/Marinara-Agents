@@ -830,3 +830,9 @@ Why: Stock tropes come from the same detail attaching to every character of an a
 Status: active
 Supersedes: D-059 (scope widened from names and looks to rolled traits)
 Source: handoffs/marinara-engine-bc5f6b21.md (questions answered 2026-12-12)
+
+## D-133 · 2026-12-17 · avatars · Golden rule: animated art is never clipped or holed
+Decision: An animated avatar is built from layers with the character drawn behind every moving part, so a misaligned or turned part shows more of the character, never background. The art must stay continuous at every pose, expression and combination the runtime plays; a hole, seam or clipped part blocks release. How the art moves (turn range, depth, jaw, lip sync) is improvement work that never trades against this rule.
+Why: Any visible glitch breaks the illusion of a 2D picture brought to life. The 2.5D head export cut the head out of the base and left it transparent, so turning Cinder opened holes onto the background.
+Status: active
+Source: Ben, session marinara-engine (2026-12-17), reviewing Cinder's 2.5D head renders
