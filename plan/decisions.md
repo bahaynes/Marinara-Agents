@@ -836,3 +836,9 @@ Decision: An animated avatar is built from layers with the character drawn behin
 Why: Any visible glitch breaks the illusion of a 2D picture brought to life. The 2.5D head export cut the head out of the base and left it transparent, so turning Cinder opened holes onto the background.
 Status: active
 Source: Ben, session marinara-engine (2026-12-17), reviewing Cinder's 2.5D head renders
+
+## D-134 · 2026-12-17 · avatars · Every avatar step is gated by code before the next is built
+Decision: Each step of the homeserver avatar pipeline ends in a code-made gate (mesh-avatar-studio homeserver/PIPELINE.md): numeric checks first (hard ones block the next stage), images only of what they flag, on magenta, in one shared format. No new step is built until the steps before it have gates that run. Cheap runs through every gate come before long runs; three failed fix rounds stop the work for a report.
+Why: The 2.5D head was built as a chain judged by its own numbers and found broken only in final renders, after long runs; the upstream agent guide's per-step checks were bypassed.
+Status: active
+Source: Ben, session marinara-engine (2026-12-17)
