@@ -10,7 +10,7 @@
   },
   "id": "ruleset-5e-2024",
   "name": "5e (2024 Edition)",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "Play Game Mode by the 2024 revised 5e rules: updated character progression, 13 classes including Artificer, Level-1 half-caster spell progression, 2024 species and backgrounds with Origin Feats, 2024 Weapon Masteries, updated Exhaustion, bonus-action potions, and extensive monster bestiaries built from your owned 5etools library. After installing, choose it under Rules in the Game Mode setup wizard when you create a new game.",
   "engine": {
     "min": "2.5.1",
@@ -44,8 +44,8 @@
   "files": [
     {
       "path": "ruleset.json",
-      "sha256": "edbe4e9c169c1a20a415adaa5f4adf5da6ae8836604cdbbf8cbce614ca882616",
-      "bytes": 392712
+      "sha256": "361e8aa5b78a48ed7736cb37188c92589751d74f3bbfef1ec723ebe62cf3c4c1",
+      "bytes": 392216
     },
     {
       "path": "catalogs/spells.json",

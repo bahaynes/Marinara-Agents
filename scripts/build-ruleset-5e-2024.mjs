@@ -19,6 +19,14 @@ const repoRoot = resolve(__dirname, "..");
 const templatePath = join(repoRoot, "packages/ruleset-5e-2014/ruleset.json");
 const outputPath = join(repoRoot, "packages/ruleset-5e-2024/ruleset.json");
 
+/** Takes the spells the catalog does not hold out of what a condition forbids: validate-catalog.mjs refuses such names. */
+function dropMissingForbiddenSpells(doc, spellIds) {
+  for (const { forbids } of doc.combat?.conditions ?? []) {
+    if (!forbids?.entries) continue;
+    forbids.entries = forbids.entries.filter((ref) => !ref.startsWith("spells/") || spellIds.has(ref.slice(7)));
+  }
+}
+
 async function main() {
   console.log("Reading template from", templatePath);
   const raw = await readFile(templatePath, "utf8");
@@ -283,6 +291,10 @@ async function main() {
       }
     }
   }
+
+  // The 2014 conditions also forbid spell variants (wish-heal and the like) the 2024 spell catalog does not have.
+  const spells = JSON.parse(await readFile(join(dirname(outputPath), "catalogs/spells.json"), "utf8"));
+  dropMissingForbiddenSpells(doc, new Set(spells.entries.map((entry) => entry.id)));
 
   // 10. Update Starting Gear for 2024 equipment
   doc.items.startingGear = [
