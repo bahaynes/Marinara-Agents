@@ -1,5 +1,9 @@
 # 5e (2024 Edition)
 
+## 1.2.1 - 2026-12-22
+
+- The "Wish is lost" and Plane Shift conditions no longer name 16 spell variants that only the 2014 spell list has. Play is unchanged.
+
 ## 1.2.0 - 2026-12-04
 
 Needs a custom-mods Engine with item use `text` and `showsSummary`.
