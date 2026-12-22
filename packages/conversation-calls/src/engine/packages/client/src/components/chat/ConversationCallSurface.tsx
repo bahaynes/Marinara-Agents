@@ -1528,7 +1528,7 @@ export function ConversationCallSurface({
       try {
         const current = speechRecognitionRef.current;
         speechRecognitionRef.current = null;
-    setCallAudioSession("playback");
+        setCallAudioSession("playback");
         if (current) {
           myCaptions.show(current.captionTurn, null);
           current.recognition.abort();
