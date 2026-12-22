@@ -57,6 +57,7 @@ import {
   CALL_MIC_VAD_INTERVAL_MS,
   createCallMicSegmenter,
 } from "../../lib/call-mic-segmenter";
+import { holdCallAudioSession, setCallAudioSession } from "../../lib/call-audio-session";
 import { createCallSpeechQueue } from "../../lib/call-speech-queue";
 import {
   createCallCaptions,
@@ -1005,8 +1006,9 @@ function ParticipantTile({
       { characterId, clipKinds: missingBasicClipKinds, clipCount: missingBasicClipKinds.length },
       {
         onError: (error) => {
+          // Leave the request marked as made: the failed mutation re-renders this tile, so clearing it here
+          // retried at once, forever, until the Engine's rate limit refused the call's own requests too.
           console.warn("[conversation-call] Failed to start character video generation", error);
-          requestedGenerationRef.current = false;
         },
       },
     );
@@ -1526,6 +1528,7 @@ export function ConversationCallSurface({
       try {
         const current = speechRecognitionRef.current;
         speechRecognitionRef.current = null;
+    setCallAudioSession("playback");
         if (current) {
           myCaptions.show(current.captionTurn, null);
           current.recognition.abort();
@@ -1582,6 +1585,10 @@ export function ConversationCallSurface({
       // Settings still apply to this call.
     }
   };
+
+  useEffect(() => {
+    if (session.status === "active") return holdCallAudioSession();
+  }, [session.id, session.status]);
 
   const playEndSoundOnce = useCallback(() => {
     if (playedEndSoundForRef.current === session.id) return;
@@ -2598,6 +2605,7 @@ export function ConversationCallSurface({
     recognition.onend = () => {
       if (speechRecognitionRef.current?.recognition !== recognition || callCancelledRef.current) return;
       speechRecognitionRef.current = null;
+      setCallAudioSession("playback");
       setRecording(false);
       const text = finalTranscript.trim();
       // The caption becomes the line the model is sent, at once, or goes when nothing is sent.
@@ -2679,6 +2687,7 @@ export function ConversationCallSurface({
     }
     if (callCancelledRef.current || (mic.pause && Date.now() < micPausedUntil.current)) return;
     markUserActivity();
+    setCallAudioSession("play-and-record");
     if (browserSpeechInputMode && browserSpeechSupported) {
       startBrowserSpeechRecognition();
       return;

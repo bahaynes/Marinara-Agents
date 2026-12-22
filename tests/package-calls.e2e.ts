@@ -61,6 +61,7 @@ test("installed Calls package stays responsive when browser blocks voice playbac
   let ended = false;
   let sent = false;
   let inputMode = "local_whisper";
+  let clipRequests = 0;
   try {
     await request.patch(`/api/chats/${chat.id}/metadata`, { data: { conversationCallsEnabled: true } });
     await page.route("**/api/conversation-calls/chat/*/status", (route) =>
@@ -103,9 +104,15 @@ test("installed Calls package stays responsive when browser blocks voice playbac
           progressivePlayback: false,
           callAudioEnabled: true,
           callAudioInputMode: inputMode,
+          callCharacterVideoEnabled: true,
+          callAutomaticVideoClipsEnabled: true,
         },
       }),
     );
+    await page.route("**/api/conversation-calls/character-videos/*/generate", (route) => {
+      clipRequests++;
+      return route.fulfill({ status: 400, json: { error: "No Default for Videos connection is configured." } });
+    });
     await page.route("**/api/tts/speak", (route) =>
       route.fulfill({ contentType: "audio/wav", body: Buffer.from("RIFF playback fixture") }),
     );
@@ -154,6 +161,11 @@ test("installed Calls package stays responsive when browser blocks voice playbac
     const before = await readProof();
     await expect.poll(async () => (await readProof()).ticks).toBeGreaterThan(before.ticks + 10);
     expect((await readProof()).plays).toBe(before.plays);
+    // A refused clip request is not retried; it used to repeat until the Engine rate-limited the call itself.
+    await expect.poll(() => clipRequests).toBeGreaterThan(0);
+    const settled = (await readProof()).ticks;
+    await expect.poll(async () => (await readProof()).ticks).toBeGreaterThan(settled + 25);
+    expect(clipRequests).toBe(1);
     await page.screenshot({ path: info.outputPath("calls-blocked-playback-responsive.png") });
     if (isMobile) await page.getByRole("button", { name: "Close call chat", exact: true }).click();
     // Use a silent Web Audio track so the installed package exercises capture without a real microphone.
