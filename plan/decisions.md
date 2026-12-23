@@ -862,3 +862,9 @@ Why: It is the only reason mavatar works.
 Status: active
 Supersedes: D-134 (same method; its order-of-work and three-round limits were agent wording, and "no new feature until Cinder passes" in PIPELINE.md was never a decision: Ben meant to stop hunting for new methods until one had been tried)
 Source: Ben, session marinara-engine (2026-12-18)
+
+## D-138 · 2026-12-22 · git · Keep the full pre-push gate and make the suite faster
+Decision: Every push still runs `pnpm check` plus the full regression suite. To make it faster: regressions share processes in every folder (exceptions in `scripts/regressions-alone.txt`), `pnpm check` runs two lanes, one suite runs at a time on the machine, and the nightly runs each regression in its own process.
+Why: Pushes took too long because of the regression suites. Ben turned down a rebase-and-push queue.
+Status: active
+Source: Ben, sessions marinara-engine (2026-12-22); handoffs/marinara-engine-d2190334.md
