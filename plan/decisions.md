@@ -868,3 +868,9 @@ Decision: Every push still runs `pnpm check` plus the full regression suite. To 
 Why: Pushes took too long because of the regression suites. Ben turned down a rebase-and-push queue.
 Status: active
 Source: Ben, sessions marinara-engine (2026-12-22); handoffs/marinara-engine-d2190334.md
+
+## D-139 · 2026-12-23 · nightly · A fork edit inside code upstream rewrote no longer blocks the nightly
+Decision: The nightly rebase stops refusing every answer for such a conflict: GLM resolves it, the remaining checks and the suite judge it, and the report marks it CHECK THIS MERGE. A test repair step (GLM fixes a few failing regressions, then the whole gate reruns) was to be trialled on the 2026-12-23 failure.
+Why: On 2026-12-23 the rule threw away four correct merges, and no model was asked about the failing test.
+Status: active; running test repair unattended is not decided
+Source: Ben, session marinara-engine (2026-12-23); handoffs/marinara-engine-9931c3f4.md
