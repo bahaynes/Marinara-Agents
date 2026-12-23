@@ -881,3 +881,9 @@ Why: Coding is the one way to burn through the weekly GLM quota; three test repa
 Status: active; running test repair unattended is still not decided
 Supersedes: D-139 (only its use of GLM)
 Source: Ben, session marinara-engine (2026-12-23)
+
+## D-141 · 2026-12-23 · nightly · Upstream's tests run with upstream's defaults; failures are compared with plain upstream
+Decision: The regression runner turns the fork's new-chat defaults off for upstream's tests (the fork's own tests of them turn them back on), and when a few regressions fail the nightly reruns them on plain upstream to say whether the fork, upstream or a flaky test is behind each. No model updates tests ahead of a run.
+Why: Ben asked for test updates to come before verification, because the tests are what verify the rebase. The 2026-12-23 failure was only a changed default, and a model told to make it pass loosened the test.
+Status: active; test repair by a model stays off
+Source: Ben, session marinara-engine (2026-12-23)
