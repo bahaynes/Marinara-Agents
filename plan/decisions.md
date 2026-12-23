@@ -874,3 +874,10 @@ Decision: The nightly rebase stops refusing every answer for such a conflict: GL
 Why: On 2026-12-23 the rule threw away four correct merges, and no model was asked about the failing test.
 Status: active; running test repair unattended is not decided
 Source: Ben, session marinara-engine (2026-12-23); handoffs/marinara-engine-9931c3f4.md
+
+## D-140 · 2026-12-23 · nightly · No GLM for coding: local model first, then Claude
+Decision: Coding work in the nightly (conflicts, type errors, test repair) does not use NanoGPT GLM. The local model goes first and real Claude is the fallback (`MARINARA_REBASE_FALLBACK_MODEL`, default `sonnet`, picked by the agent).
+Why: Coding is the one way to burn through the weekly GLM quota; three test repair trials used 4.6M tokens.
+Status: active; running test repair unattended is still not decided
+Supersedes: D-139 (only its use of GLM)
+Source: Ben, session marinara-engine (2026-12-23)
