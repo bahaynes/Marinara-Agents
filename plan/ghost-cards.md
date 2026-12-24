@@ -67,7 +67,12 @@ The prompt is the first thing to fix, not the model:
 - **No gender or pronouns** are sent, and men with long hair came out looking like women.
 - **"Head and shoulders" comes last**, after all of that.
 
-The model is also old: `qwen-image` is listed as the September 2025 release and takes at most 3,000 characters, and seven image requests in 14 days had to be cut and resent. NanoGPT lists `qwen-image-2.1/text-to-image` at the same $0.02 (no reference pictures) and `qwen-image-2.1-turbo` at $0.0272 (up to three references, which illustrations use). `qwen-image-3` takes only 800 characters. None of these has been compared on our prompts.
+**Tested the same day** with made-up characters on the four image models in Erin's NanoGPT subscription (100 pictures a day at no extra cost; other models bill the balance):
+- Portraits: the old prompt reproduced the faults, a second person included. With the frame first and the outfit left out, all four models gave one clear face. With a scene-like outfit left in, Qwen still drew full figures, so *include outfit* has to be off.
+- Scenes: Qwen lost most of the written detail in all six pictures made with reference pictures attached, and kept it in all four made without. Without them faces vary more between pictures.
+- Models: stay on `qwen-image`. Z Image Turbo is a good second but takes 1,200 characters and no references. HiDream left a person out of the scene; Chroma drew two of the people twice.
+
+Engine changes: `c5627fb467` (portrait prompt), `b018ec1516` (a prompt over the model's limit loses card text and old outfits first), `3854e35a9e` (Chroma's new refusal wording). Pronouns come from the tracker, the registry or the looks text; members of an ensemble card often have none in any of them.
 
 ## Order of work
 
