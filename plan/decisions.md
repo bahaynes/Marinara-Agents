@@ -887,3 +887,9 @@ Decision: The regression runner turns the fork's new-chat defaults off for upstr
 Why: Ben asked for test updates to come before verification, because the tests are what verify the rebase. The 2026-12-23 failure was only a changed default, and a model told to make it pass loosened the test.
 Status: active; test repair by a model stays off
 Source: Ben, session marinara-engine (2026-12-23)
+
+## D-142 · 2026-12-24 · npc-registry · Ghost cards: both on wide screens, describe before drawing, traits are the player's choice
+Decision: On wide screens the stage shows the persona and the other speaker, fading between speakers. An NPC who appears regularly without recorded looks is brought to the narrator's attention for a description, and the portrait is made once there is an appearance. Whether D-132's rolled traits are used and shown is up to the player.
+Why: Two people on stage is closer to a visual novel; a portrait without a described appearance is a guess; hidden rolled traits worried Ben.
+Status: active; D-132 stands otherwise. Line limit, per-chat portrait limit and the traits' starting value are not decided.
+Source: Ben, session mesh-avatar-studio (2026-12-24); plan/ghost-cards.md
