@@ -899,3 +899,10 @@ Decision: `bah` does not go back in the docker group. A small root-owned helper 
 Why: Docker access is root, and a compose file that sessions can edit would give root back.
 Status: active; whether to cover connections, packages and embedding rebuilds, and moving the nightly's deploy onto the helper, are not decided
 Source: Ben, session marinara-engine (2026-12-24); bah-nixos !122, !123
+
+## D-144 · 2026-12-25 · ops · marinara-ops also covers three MCP tools and the nightly
+Decision: The helper also serves the marinara MCP's connection, package and embedding tools, limited to the Engine routes they call. The nightly's idle check and deploy go through it, so its units lose Docker access.
+Why: Those tools stopped working without Docker access, and a nightly script that sessions can edit was a way to root.
+Status: active; whether the nightly should still upgrade `marinara-wife` on version bumps is not decided (the helper leaves her instance alone, so for now it only reports)
+Supersedes: D-143 (only its three-job limit and the nightly's place)
+Source: Ben, session marinara-engine (2026-12-25); bah-nixos !124
