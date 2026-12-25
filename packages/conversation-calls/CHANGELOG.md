@@ -1,5 +1,10 @@
 # Calls release notes
 
+## 1.6.2 — 2026-12-25
+
+- Fixed: the microphone opens on iPhone and iPad. Before, a call there failed with "AudioSession category is not compatible with audio capture". Character voices in a call now also play when the phone is on silent.
+- Fixed: with **Automatic video clips generation** on, a call no longer breaks with "Too many requests" when clips can't be made, for example when no video connection is the default. A failed clip request is now tried once instead of nonstop.
+
 ## 1.6.1 — 2026-12-24
 
 - Fixed: the microphone in calls on an iPhone or iPad. The mic button turned off again, or speech-to-text heard nothing, because Marinara's page used a sound mode that leaves another app's music playing, and an iPhone or iPad gives no microphone in that mode. A call now leaves that mode when you turn the mic on and goes back to it when the call ends. Music from another app may pause in between. (#3097)
