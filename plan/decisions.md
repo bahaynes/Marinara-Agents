@@ -893,3 +893,9 @@ Decision: On wide screens the stage shows the persona and the other speaker, fad
 Why: Two people on stage is closer to a visual novel; a portrait without a described appearance is a guess; hidden rolled traits worried Ben.
 Status: active; D-132 stands otherwise. Line limit, per-chat portrait limit and the traits' starting value are not decided.
 Source: Ben, session mesh-avatar-studio (2026-12-24); plan/ghost-cards.md
+
+## D-143 · 2026-12-24 · ops · Sessions stay out of the docker group and use a root-owned helper
+Decision: `bah` does not go back in the docker group. A small root-owned helper (`marinara-ops`, in bah-nixos) does only three jobs: run mari in `marinara` with `marinara-wife` read-only, report whether the instances are idle, and deploy a commit that passed the checks from a root-owned compose file.
+Why: Docker access is root, and a compose file that sessions can edit would give root back.
+Status: active; whether to cover connections, packages and embedding rebuilds, and moving the nightly's deploy onto the helper, are not decided
+Source: Ben, session marinara-engine (2026-12-24); bah-nixos !122, !123
