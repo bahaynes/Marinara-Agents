@@ -906,3 +906,10 @@ Why: Those tools stopped working without Docker access, and a nightly script tha
 Status: active; whether the nightly should still upgrade `marinara-wife` on version bumps is not decided (the helper leaves her instance alone, so for now it only reports)
 Supersedes: D-143 (only its three-job limit and the nightly's place)
 Source: Ben, session marinara-engine (2026-12-25); bah-nixos !124
+
+## D-145 · 2026-12-25 · ops · Erin's upgrades stay automatic, from a root timer
+Decision: `marinara-wife` keeps upgrading on version bumps without anybody running a command. A root timer (05:10, bah-nixos `marinara-wife-upgrade`) puts her on the image `marinara` is healthy on; failures reach Discord. Sessions can't start it.
+Why: A recurring manual step would not get done.
+Status: active; the 05:10 time and 10 minute wait were picked by Claude
+Supersedes: D-144 (only its open question)
+Source: Ben, session marinara-engine (2026-12-25); bah-nixos !124
