@@ -913,3 +913,9 @@ Why: A recurring manual step would not get done.
 Status: active; the 05:10 time and 10 minute wait were picked by Claude
 Supersedes: D-144 (only its open question)
 Source: Ben, session marinara-engine (2026-12-25); bah-nixos !124
+
+## D-146 · 2026-12-25 · mari · Professor Mari gets zip attachments and web search
+Decision: Mari opens an attached zip as a tick list of its files, and has the `web_search` and `web_fetch` tools. The prompt-injection risk that would matter upstream is accepted here, because the instances have two trusted users.
+Why: Erin builds lore in ChatGPT web and copies it into Marinara by hand; Mari should be able to do the whole job.
+Status: active on `marinara`; not yet offered to Erin. The 200 KB cutoff for unticked files was Claude's suggestion and can be changed in the list.
+Source: Ben, session marinara-engine (2026-12-25); marinara-engine a039ea47c8, c0b3e6a169
