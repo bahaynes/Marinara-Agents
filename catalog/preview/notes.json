@@ -68,6 +68,12 @@
     "ruleset-5e-2014": {
       "versions": [
         {
+          "version": "1.1.2",
+          "date": "2026-12-30",
+          "notes": "- Feature, invocation and pact boon descriptions hold up to 4000 characters, up from 800, so a whole feat pasted from D&D Beyond fits.",
+          "highlight": false
+        },
+        {
           "version": "1.1.1",
           "date": "2026-12-30",
           "notes": "- The names of the three new budget steps, Severe, Deadly and Last stand, are translated in all 11 language packs.",
@@ -180,17 +186,29 @@
           "date": "2026-10-26",
           "notes": "- A carried weapon is drawn when it is used: the items block names weapons as drawn on use (Capability API 1.808), so a ranger's spare Longbow, a barbarian's javelins or a rogue's dagger can be attacked with without first being equipped, other drawn weapons put away. Only a character with Ritual Casting (a bard, cleric, druid or wizard, or a warlock with the Book of Ancient Secrets) casts rituals: the spells list names those features as what a ritual needs (Capability API 1.809). It declares 1.809.",
           "highlight": true
-        },
-        {
-          "version": "0.439.0",
-          "date": "2026-10-26",
-          "notes": "- Translations for 11 languages (Arabic, German, Spanish, French, Hindi, Japanese, Korean, Polish, Brazilian Portuguese, Russian and Simplified Chinese) ship in the ruleset file: every name, label and rules text, plus the package name and description. The license attribution stays in English.",
-          "highlight": true
         }
       ]
     },
     "ruleset-5e-2024": {
       "versions": [
+        {
+          "version": "1.2.1",
+          "date": "2026-12-22",
+          "notes": "- The \"Wish is lost\" and Plane Shift conditions no longer name 16 spell variants that only the 2014 spell list has. Play is unchanged.",
+          "highlight": false
+        },
+        {
+          "version": "1.2.0",
+          "date": "2026-12-04",
+          "notes": "Needs a custom-mods Engine with item use `text` and `showsSummary`.\n\n- Magic items carry rules the Engine runs: attunement (class-restricted too), charges and recharge, AC, save and spell bonuses, resistances, condition immunities, set ability scores, and spells cast from an item with their save DCs.\n- Each item use carries its own words for the narrator, such as the Pearl of Power's \"regain one expended spell slot of level 3 or lower\", and further uses reach the narrator too. The summary keeps what the uses leave out.\n- Item families (Armor of Resistance, the tattoos, grenades) show their text instead of a raw `{#itemEntry}` tag, and named list entries such as the Decanter's Splash, Fountain and Geyser are no longer blank.\n- 191 items use the 5e 2014 package's rules, which 2024 changed for some. These and over-long words are listed in `fork/reports/5e-2024-magic-items.json` for review.",
+          "highlight": true
+        },
+        {
+          "version": "1.1.8",
+          "date": "2026-12-02",
+          "notes": "- Feature, invocation and pact boon descriptions hold up to 4000 characters, up from 800, so a whole feat pasted from D&D Beyond fits.\n- Magic items are back to the 1.1.6 catalog. 1.1.7's whole-text summaries run past the Engine's 300-character, one-line limit for a catalog summary, so 1.1.7 could not be installed.",
+          "highlight": false
+        },
         {
           "version": "1.1.7",
           "date": "2026-12-01",
