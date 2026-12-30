@@ -919,3 +919,9 @@ Decision: Mari opens an attached zip as a tick list of its files, and has the `w
 Why: Erin builds lore in ChatGPT web and copies it into Marinara by hand; Mari should be able to do the whole job.
 Status: active on `marinara`; not yet offered to Erin. The 200 KB cutoff for unticked files was Claude's suggestion and can be changed in the list.
 Source: Ben, session marinara-engine (2026-12-25); marinara-engine a039ea47c8, c0b3e6a169
+
+## D-147 · 2026-12-30 · ops · The fork no longer changes ruleset-5e-2014
+Decision: `ruleset-5e-2014` is upstream's package unchanged. Fork work on 5e goes into `ruleset-5e-2024`; the 4000-character descriptions are set in its builder, because that builder starts from the 2014 sheet.
+Why: Ben's fork changes have all moved to 2024, and a fork 2014 version clashed with upstream's version numbers in the nightly rebase.
+Status: active
+Source: Ben, session marinara-engine (2026-12-30)

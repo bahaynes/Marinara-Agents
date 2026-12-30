@@ -68,12 +68,6 @@
     "ruleset-5e-2014": {
       "versions": [
         {
-          "version": "1.1.2",
-          "date": "2026-12-30",
-          "notes": "- Feature, invocation and pact boon descriptions hold up to 4000 characters, up from 800, so a whole feat pasted from D&D Beyond fits.",
-          "highlight": false
-        },
-        {
           "version": "1.1.1",
           "date": "2026-12-30",
           "notes": "- The names of the three new budget steps, Severe, Deadly and Last stand, are translated in all 11 language packs.",
@@ -185,6 +179,12 @@
           "version": "0.440.0",
           "date": "2026-10-26",
           "notes": "- A carried weapon is drawn when it is used: the items block names weapons as drawn on use (Capability API 1.808), so a ranger's spare Longbow, a barbarian's javelins or a rogue's dagger can be attacked with without first being equipped, other drawn weapons put away. Only a character with Ritual Casting (a bard, cleric, druid or wizard, or a warlock with the Book of Ancient Secrets) casts rituals: the spells list names those features as what a ritual needs (Capability API 1.809). It declares 1.809.",
+          "highlight": true
+        },
+        {
+          "version": "0.439.0",
+          "date": "2026-10-26",
+          "notes": "- Translations for 11 languages (Arabic, German, Spanish, French, Hindi, Japanese, Korean, Polish, Brazilian Portuguese, Russian and Simplified Chinese) ship in the ruleset file: every name, label and rules text, plus the package name and description. The license attribution stays in English.",
           "highlight": true
         }
       ]

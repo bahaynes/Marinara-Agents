@@ -66,6 +66,11 @@ async function main() {
   }
   delete doc.sheet.lists.find((l) => l.id === "spells").ritualNeeds;
 
+  // Room for a whole feat pasted from D&D Beyond; the 2014 template stops at 800.
+  for (const id of ["features", "eldritch", "pact"]) {
+    doc.sheet.lists.find((list) => list.id === id).columns.find((column) => column.id === "text").maxLength = 4000;
+  }
+
   // 5. Update Caster Level & Multiclassing
   // 2024 Half Casters (Paladin, Ranger, Artificer) gain spellcasting at L1 and round UP:
   // Step table: [[1, 1], [3, 2], [5, 3], [7, 4], [9, 5], [11, 6], [13, 7], [15, 8], [17, 9], [19, 10]]
