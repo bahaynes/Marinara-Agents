@@ -15,8 +15,8 @@
         },
         "id": "2d-avatars",
         "name": "2D Avatars",
-        "version": "0.1.2",
-        "description": "Shows your characters and personas as animated 2D avatars that blink, talk, and change faces with each reply. Uses your sprites or a mesh avatar file. Set up each avatar on the agent's page in Agents, then add the Agent in Chat Settings → Agents → Misc Agents for Roleplay and Game modes.",
+        "version": "0.1.3",
+        "description": "Shows your characters and personas as animated 2D avatars that blink, talk, and change faces with each reply. Uses your sprites or a mesh avatar file. Set up each avatar on the agent's page in Agents, then add the agent in Chat settings → Agents → Misc agents for Roleplay and Game modes.",
         "engine": {
           "min": "2.5.0",
           "maxExclusive": "4.0.0"
@@ -30,7 +30,7 @@
         "files": [
           {
             "path": "agents.json",
-            "sha256": "e561462342f6e9f2cb5b41ef90d6ddbf480bb3445d7e7cd6ea5e5165febff947",
+            "sha256": "e773160fd5af44e3adf0fef480cc8e90987f470554752df0590155827adc8000",
             "bytes": 3678
           }
         ],
@@ -45,9 +45,9 @@
       "category": "misc",
       "iconUrl": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artwork/agent-covers/2d-avatars.png",
       "artifact": {
-        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/2d-avatars-0.1.2.zip",
-        "sha256": "d643d1f6f2a86a6815192580fdb3dce746bd8d7e98d2b260f6477ad167ab0e46",
-        "bytes": 2166
+        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/2d-avatars-0.1.3.zip",
+        "sha256": "dd553750d9db4afc256e7f9406522d4780f6be406d1352e3fb8a4bc81e3cce57",
+        "bytes": 2160
       },
       "documentationUrl": "https://github.com/Pasta-Devs/Marinara-Engine/blob/staging/docs/agents/built-in-agents.md#2d-avatars"
     },
@@ -64,8 +64,8 @@
         },
         "id": "ruleset-2e-remaster-orc",
         "name": "2e Remaster (ORC)",
-        "version": "0.9.0",
-        "description": "Play Game Mode by a first slice of the 2e Remaster rules: d20 checks with proficiency ranks against a DC, read as four degrees of success; a character sheet with saves, Perception, the sixteen skills, class and spell DCs, hit, hero and focus points, spell slots and the dying track; the 8-hour rest and Refocus; the core book's ancestries, heritages, backgrounds and classes, with its ancestry, general, skill and class feats and its spells, focus spells and rituals; its weapons, armor, shields and gear with Armor Class and class kits; a guided builder that makes a character at any level from 1 to 20; and fights by the 2e rules: three actions and a reaction a turn, every weapon a Strike against Armor Class with the multiple attack penalty, conditions with values, and Grapple, Shove, Trip, Escape and Demoralize, with shields, class features such as Reactive Strike and Hunt Prey, 61 spells of ranks up to 5 cast from the spells a character ticks as prepared, and dying with recovery checks, First Aid and hero points. This product is licensed under the ORC License located at the Library of Congress at TX 9-307-067 and available online at various locations. All warranties are disclaimed as set forth therein. This product is based on the following Licensed Material: Pathfinder Player Core, © 2023 Paizo Inc., Designed by Logan Bonner, Jason Bulmahn, Stephen Radney-MacFarland, and Mark Seifter; Pathfinder GM Core, © 2023 Paizo Inc., Designed by Logan Bonner and Mark Seifter. Not affiliated with or endorsed by Paizo Inc. After installing, choose it under Rules in the Game Mode setup wizard when you create a new game.",
+        "version": "0.9.1",
+        "description": "Play Game mode by a first slice of the 2e Remaster rules: d20 checks with proficiency ranks against a DC, read as four degrees of success; a character sheet with saves, Perception, the sixteen skills, class and spell DCs, hit, hero and focus points, spell slots and the dying track; the 8-hour rest and Refocus; the core book's ancestries, heritages, backgrounds and classes, with its ancestry, general, skill and class feats and its spells, focus spells and rituals; its weapons, armor, shields and gear with Armor Class and class kits; a guided builder that makes a character at any level from 1 to 20; and fights by the 2e rules: three actions and a reaction a turn, every weapon a Strike against Armor Class with the multiple attack penalty, conditions with values, and Grapple, Shove, Trip, Escape and Demoralize, with shields, class features such as Reactive Strike and Hunt Prey, 61 spells of ranks up to 5 cast from the spells a character ticks as prepared, and dying with recovery checks, First Aid and hero points. This product is licensed under the ORC License located at the Library of Congress at TX 9-307-067 and available online at various locations. All warranties are disclaimed as set forth therein. This product is based on the following Licensed Material: Pathfinder Player Core, © 2023 Paizo Inc., Designed by Logan Bonner, Jason Bulmahn, Stephen Radney-MacFarland, and Mark Seifter; Pathfinder GM Core, © 2023 Paizo Inc., Designed by Logan Bonner and Mark Seifter. Not affiliated with or endorsed by Paizo Inc. After installing, choose it under Rules in the Game mode setup wizard when you create a new game.",
         "engine": {
           "min": "2.5.2",
           "maxExclusive": "4.0.0"
@@ -154,8 +154,8 @@
       "category": "misc",
       "iconUrl": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artwork/agent-covers/ruleset-2e-remaster-orc.png",
       "artifact": {
-        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/ruleset-2e-remaster-orc-0.9.0.ruleset.json",
-        "sha256": "0723d5c354cb013f602753f94d326166e8491ac4687aba7e2033a418ec78e3da",
+        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/ruleset-2e-remaster-orc-0.9.1.ruleset.json",
+        "sha256": "809a36ff455dc588010b228669b3f162a056b53c3a272dbd8f3f3999c067ddf8",
         "bytes": 3504444
       },
       "documentationUrl": "https://github.com/Pasta-Devs/Marinara-Engine/blob/staging/docs/game/getting-started.md#choosing-rules"
@@ -173,8 +173,8 @@
         },
         "id": "3d-avatars",
         "name": "3D Avatars",
-        "version": "0.1.2",
-        "description": "Shows your characters and personas as animated 3D models that blink, talk, and change faces with each reply. Uses VRM model files; Marinara Engine versions after 2.5.1 also take MMD PMX models and rigged GLB and FBX models. Set up each avatar on the agent's page in Agents, then add the Agent in Chat Settings → Agents → Misc Agents for Roleplay and Game modes.",
+        "version": "0.1.3",
+        "description": "Shows your characters and personas as animated 3D models that blink, talk, and change faces with each reply. Uses VRM model files; Marinara Engine versions after 2.5.1 also take MMD PMX models and rigged GLB and FBX models. Set up each avatar on the agent's page in Agents, then add the agent in Chat settings → Agents → Misc agents for Roleplay and Game modes.",
         "engine": {
           "min": "2.5.0",
           "maxExclusive": "4.0.0"
@@ -203,8 +203,8 @@
       "category": "misc",
       "iconUrl": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artwork/agent-covers/3d-avatars.png",
       "artifact": {
-        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/3d-avatars-0.1.2.zip",
-        "sha256": "e6a628cf9722768737db5a992b17bca6476fb576d6dff5e73d7a53a57ef3c72c",
+        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/3d-avatars-0.1.3.zip",
+        "sha256": "a780d1919ea40c56f4197f1d90cfde6571775f4aaf14d90533a3d81c7d36c58a",
         "bytes": 1146
       },
       "documentationUrl": "https://github.com/Pasta-Devs/Marinara-Engine/blob/staging/docs/agents/built-in-agents.md#3d-avatars"
@@ -335,16 +335,16 @@
         "schemaVersion": 2,
         "capabilityApi": {
           "major": 1,
-          "minor": 813
+          "minor": 879
         },
         "builtAgainst": {
-          "engineVersion": "2.5.1",
-          "engineCommit": "05ad846e7615f72709949043d8d519f1f2e37505"
+          "engineVersion": "2.5.4",
+          "engineCommit": "b0ac2ba1cb69af4a5f6d7ddb916db2fff5dea3f2"
         },
         "id": "ruleset-5e-2014",
         "name": "5e (SRD 5.1)",
-        "version": "1.0.4",
-        "description": "Play Game Mode by the 5e rules (SRD 5.1): ability checks, saving throws, a full character sheet with spells and class features, and 5e combat against 323 monsters, on a battle board or without positions. Its Equipment catalog puts the SRD's armor, weapons, gear and tools in your bag, and what you wear sets your Armor Class. Its Magic items catalog holds every SRD magic item and a spell scroll of every spell, and they work as printed: a potion of healing heals, a scroll casts its spell, and a +1 sword hits harder. Every item has a price, and a beaten creature can drop coins and, now and then, a potion, a scroll or a magic item. The Game Master buys and sells for you at the market, from a hamlet's general store to a city's magic dealer. Honest sellers warn before selling a wild chance item, and a town's fence may pass off a fake as the real thing. Its Races catalog has the SRD's nine races and their subraces, with your speed from the race you pick. A guided builder makes a character in steps: race, class, ability scores, background, proficiencies, features, spells and gear. Includes material from the System Reference Document 5.1 and 5.2.1 by Wizards of the Coast LLC (https://www.dndbeyond.com/srd), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/legalcode). Not affiliated with or endorsed by Wizards of the Coast. After installing, choose it under Rules in the Game Mode setup wizard when you create a new game.",
+        "version": "1.1.2",
+        "description": "Play Game mode by the 5e rules (SRD 5.1): ability checks, saving throws, a full character sheet with spells and class features, and 5e combat against 323 monsters, on a battle board or without positions. Its Equipment catalog puts the SRD's armor, weapons, gear and tools in your bag, and what you wear sets your Armor Class. Its Magic items catalog holds every SRD magic item and a spell scroll of every spell, and they work as printed: a potion of healing heals, a scroll casts its spell, and a +1 sword hits harder. Every item has a price, and a beaten creature can drop coins and, now and then, a potion, a scroll or a magic item. The Game Master buys and sells for you at the market, from a hamlet's general store to a city's magic dealer. Honest sellers warn before selling a wild chance item, and a town's fence may pass off a fake as the real thing. Its Races catalog has the SRD's nine races and their subraces, with your speed from the race you pick. A guided builder makes a character in steps: race, class, ability scores, background, proficiencies, features, spells and gear. Includes material from the System Reference Document 5.1 and 5.2.1 by Wizards of the Coast LLC (https://www.dndbeyond.com/srd), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/legalcode). Not affiliated with or endorsed by Wizards of the Coast. After installing, choose it under Rules in the Game mode setup wizard when you create a new game.",
         "engine": {
           "min": "2.5.1",
           "maxExclusive": "4.0.0"
@@ -375,8 +375,8 @@
         "files": [
           {
             "path": "ruleset.json",
-            "sha256": "b36bb748d53a5aefb94c09dd76f38eaaae1ff595401ff472ce9e239b41b54096",
-            "bytes": 406545
+            "sha256": "a7e9acbbbdcc7fdc1d3bd7493d3ae4b0059d7888bbd224c0571d3f37a51aef9f",
+            "bytes": 407263
           },
           {
             "path": "catalogs/spells.json",
@@ -445,85 +445,85 @@
       "category": "misc",
       "iconUrl": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artwork/agent-covers/ruleset-5e-2014.png",
       "artifact": {
-        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/ruleset-5e-2014-1.0.4.ruleset.json",
-        "sha256": "1bf18094cc6ba5a36f5cc53c07ee985a4ac86e7866f9889c4b6f9e90c0286366",
-        "bytes": 6971827
+        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/ruleset-5e-2014-1.1.2.ruleset.json",
+        "sha256": "7e59d92dcd97c7f2a339e455be6fd3ea95a66051758c076663dac4130d79309e",
+        "bytes": 6972787
       },
       "locales": {
         "ar": {
-          "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/ruleset-5e-2014-1.0.4.ar.json",
-          "sha256": "db9b581435fb86e8d1671328972f23dcff6da3ffb5a79441b64c8272ee49abfb",
-          "bytes": 1950316,
+          "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/ruleset-5e-2014-1.1.2.ar.json",
+          "sha256": "13a111f193e30ec9f529b389887b70d148500de8dfd37560b2325c19dce7bafa",
+          "bytes": 1950420,
           "name": "5e (SRD 5.1)",
           "description": "العب في وضع اللعب وفق قواعد 5e (SRD 5.1): اختبارات القدرات، ورميات الإنقاذ، وورقة شخصية كاملة تتضمن التعاويذ وميزات الفئات، وقتال بقواعد 5e ضد 323 وحشًا، على لوحة معركة أو دون تحديد المواقع. يضع كتالوج المعدات الدروع والأسلحة والعتاد والأدوات الواردة في SRD في حقيبتك، ويحدد ما ترتديه فئة درعك. يضم كتالوج العناصر السحرية جميع العناصر السحرية الواردة في SRD ولفافة تعويذة لكل تعويذة، وتعمل كما تنص أوصافها: جرعة الشفاء تشفي، واللفافة تلقي تعويذتها، وسيف +1 يضرب بقوة أكبر. لكل عنصر ثمن، وقد تترك المخلوقات المهزومة عملات، وأحيانًا جرعة أو لفافة أو عنصرًا سحريًا. يتولى سيد اللعبة الشراء والبيع نيابةً عنك في السوق، من متجر قرية صغيرة إلى تاجر سحر في مدينة. يحذرك الباعة الأمناء قبل بيع عنصر ذي تأثيرات عشوائية غير متوقعة، وقد يبيعك تاجر مسروقات في بلدة قطعة مزيفة على أنها أصلية. يضم كتالوج الأعراق الأعراق التسعة الواردة في SRD وأعراقها الفرعية، ويحدد العرق الذي تختاره سرعتك. يساعدك معالج إرشادي على إنشاء شخصية خطوة بخطوة: العرق، والفئة، وقيم القدرات، والخلفية، والإتقان، والميزات، والتعاويذ، والعتاد. يتضمن مواد من الوثيقة المرجعية للنظام 5.1 و5.2.1 الصادرة عن Wizards of the Coast LLC (https://www.dndbeyond.com/srd)، والمرخصة بموجب CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/legalcode). لا تربطه صلة بشركة Wizards of the Coast ولا يحظى بتأييدها. بعد التثبيت، اختر هذه القواعد ضمن «القواعد» في معالج إعداد وضع اللعب عند إنشاء لعبة جديدة."
         },
         "de": {
-          "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/ruleset-5e-2014-1.0.4.de.json",
-          "sha256": "e2b291978f81a1c61a9e56ff6d0ecc6c982cf7a3325d362ca1a9e014ba49e8b7",
-          "bytes": 1703209,
+          "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/ruleset-5e-2014-1.1.2.de.json",
+          "sha256": "3470bcfef09f67f205e7b41934f9df42e9b582c035a905fb5d049205a967ba09",
+          "bytes": 1703301,
           "name": "5e (SRD 5.1)",
           "description": "Spiele im Spielmodus nach den Regeln von 5e (SRD 5.1): Attributswürfe, Rettungswürfe, ein vollständiger Charakterbogen mit Zaubern und Klassenmerkmalen sowie Kämpfe nach 5e gegen 323 Monster, auf einem Schlachtfeld oder ohne Positionen. Der Ausrüstungskatalog legt dir Rüstungen, Waffen, Abenteurerausrüstung und Werkzeuge aus dem SRD in die Tasche, und deine getragene Ausrüstung bestimmt deine Rüstungsklasse. Der Katalog magischer Gegenstände enthält jeden magischen Gegenstand des SRD und für jeden Zauber eine Zauberschriftrolle. Sie funktionieren wie beschrieben: Ein Heiltrank heilt, eine Schriftrolle wirkt ihren Zauber und ein Schwert +1 schlägt kräftiger zu. Jeder Gegenstand hat einen Preis, und besiegte Kreaturen können Münzen und gelegentlich einen Trank, eine Schriftrolle oder einen magischen Gegenstand hinterlassen. Der Spielleiter kauft und verkauft für dich auf dem Markt, vom Gemischtwarenladen eines Weilers bis zum Magiehändler einer Stadt. Ehrliche Händler warnen dich vor dem Kauf eines Gegenstands mit unberechenbaren Zufallseffekten, während ein Hehler in der Stadt dir eine Fälschung als echt andrehen kann. Der Völkerkatalog enthält die neun Völker des SRD und ihre Unterarten. Deine Bewegungsrate ergibt sich aus dem gewählten Volk. Ein Assistent führt dich schrittweise durch die Charaktererschaffung: Volk, Klasse, Attributswerte, Hintergrund, Übung, Merkmale, Zauber und Ausrüstung. Enthält Material aus dem Systemreferenzdokument 5.1 und 5.2.1 von Wizards of the Coast LLC (https://www.dndbeyond.com/srd), lizenziert unter CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/legalcode). Es besteht keine Verbindung zu Wizards of the Coast und keine Unterstützung durch das Unternehmen. Wähle dieses Regelwerk nach der Installation unter „Regeln“ im Einrichtungsassistenten des Spielmodus aus, wenn du ein neues Spiel erstellst."
         },
         "es": {
-          "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/ruleset-5e-2014-1.0.4.es.json",
-          "sha256": "7ddaeba0aad2cd405062710a851ca3578bf388a85e731bd8871f63bb3fec93a0",
-          "bytes": 1676212,
+          "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/ruleset-5e-2014-1.1.2.es.json",
+          "sha256": "8e27b0a656973271e573a7ad56c3206c91265e59e2e46e214833ae76b67ed72c",
+          "bytes": 1676311,
           "name": "5e (SRD 5.1)",
           "description": "Juega en el modo de juego con las reglas de 5e (SRD 5.1): pruebas de característica, tiradas de salvación, una ficha de personaje completa con conjuros y rasgos de clase, y combates de 5e contra 323 monstruos, en un tablero de batalla o sin posiciones. Su catálogo de equipo pone en tu bolsa las armaduras, armas, equipo de aventuras y herramientas del SRD, y lo que llevas puesto determina tu Clase de Armadura. Su catálogo de objetos mágicos contiene todos los objetos mágicos del SRD y un pergamino de conjuro de cada conjuro, y funcionan tal como indican sus descripciones: una poción de curación cura, un pergamino lanza su conjuro y una espada +1 golpea más fuerte. Cada objeto tiene un precio, y una criatura derrotada puede dejar monedas y, de vez en cuando, una poción, un pergamino o un objeto mágico. El director de juego compra y vende por ti en el mercado, desde la tienda de una aldea hasta el mercader de objetos mágicos de una ciudad. Los vendedores honrados te avisan antes de venderte un objeto con efectos aleatorios impredecibles, y un perista de la localidad puede hacer pasar una falsificación por un objeto auténtico. Su catálogo de razas contiene las nueve razas del SRD y sus subrazas, y tu velocidad depende de la raza que elijas. Un asistente te guía paso a paso para crear un personaje: raza, clase, puntuaciones de característica, trasfondo, competencias, rasgos, conjuros y equipo. Incluye material del Documento de Referencia del Sistema 5.1 y 5.2.1 de Wizards of the Coast LLC (https://www.dndbeyond.com/srd), bajo la licencia CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/legalcode). No está afiliado a Wizards of the Coast ni cuenta con su respaldo. Tras instalarlo, selecciónalo en «Reglas» en el asistente de configuración del modo de juego al crear una partida nueva."
         },
         "fr": {
-          "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/ruleset-5e-2014-1.0.4.fr.json",
-          "sha256": "81414020eb41a038248082dcdaa47a3a154aa7a0e15883213a39478ed0c412ad",
-          "bytes": 1713049,
+          "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/ruleset-5e-2014-1.1.2.fr.json",
+          "sha256": "601c97ca735d66c2403e7a68f926ad36563a7f0402cde4149b92db3f4ab7c9f4",
+          "bytes": 1713157,
           "name": "5e (SRD 5.1)",
           "description": "Jouez en mode Jeu selon les règles de 5e (SRD 5.1) : tests de caractéristique, jets de sauvegarde, fiche de personnage complète avec sorts et capacités de classe, et combats de 5e contre 323 monstres, sur un plateau de combat ou sans positions. Son catalogue d’équipement place dans votre sac les armures, armes, matériel d’aventurier et outils du SRD, et ce que vous portez détermine votre classe d’armure. Son catalogue d’objets magiques contient tous les objets magiques du SRD ainsi qu’un parchemin de sort pour chaque sort, et ils fonctionnent conformément à leur description : une potion de soins soigne, un parchemin lance son sort et une épée +1 frappe plus fort. Chaque objet a un prix, et une créature vaincue peut laisser des pièces et, de temps à autre, une potion, un parchemin ou un objet magique. Le maître du jeu achète et vend pour vous au marché, de l’échoppe d’un hameau au marchand d’objets magiques d’une ville. Les vendeurs honnêtes vous avertissent avant de vous vendre un objet aux effets aléatoires imprévisibles, tandis qu’un receleur local peut faire passer une contrefaçon pour un objet authentique. Son catalogue de races contient les neuf races du SRD et leurs sous-races, et votre vitesse dépend de la race choisie. Un assistant vous guide dans la création d’un personnage, étape par étape : race, classe, valeurs de caractéristique, historique, maîtrises, capacités, sorts et équipement. Comprend du contenu du Document de référence du système 5.1 et 5.2.1 de Wizards of the Coast LLC (https://www.dndbeyond.com/srd), sous licence CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/legalcode). Ce produit n’est ni affilié à Wizards of the Coast ni approuvé par cette société. Après l’installation, sélectionnez ce système dans « Règles » dans l’assistant de configuration du mode Jeu lorsque vous créez une nouvelle partie."
         },
         "hi": {
-          "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/ruleset-5e-2014-1.0.4.hi.json",
-          "sha256": "e2cc9db671451acd4436d130e77d1ffca78ed79f8b0d2bdccb4761fafb6788a9",
-          "bytes": 2630581,
+          "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/ruleset-5e-2014-1.1.2.hi.json",
+          "sha256": "7f9aa260ca7909534c6f137ef86183d93ca1befe4c1d4825e686475ea03725e4",
+          "bytes": 2630716,
           "name": "5e (SRD 5.1)",
           "description": "खेल मोड में 5e के नियमों (SRD 5.1) के अनुसार खेलें: क्षमता जाँच, बचाव फेंक, मंत्रों और वर्ग विशेषताओं सहित पूरा चरित्र पत्रक, और 323 राक्षसों के विरुद्ध 5e की युद्ध प्रणाली—युद्ध-पटल पर या बिना स्थान निर्धारित किए। इसकी उपकरण सूची से SRD के कवच, हथियार, साज-सामान और औज़ार आपके थैले में आते हैं, और आप जो पहनते हैं, उससे आपका कवच वर्ग तय होता है। इसकी जादुई वस्तुओं की सूची में SRD की हर जादुई वस्तु और प्रत्येक मंत्र का एक मंत्रपत्र है, और वे अपने विवरण के अनुसार काम करते हैं: उपचार का औषधि-पेय घाव भरता है, मंत्रपत्र अपना मंत्र चलाता है और +1 तलवार अधिक ज़ोर से वार करती है। हर वस्तु की एक कीमत है, और पराजित प्राणी से सिक्के तथा कभी-कभी कोई औषधि-पेय, मंत्रपत्र या जादुई वस्तु मिल सकती है। खेल संचालक बाज़ार में आपके लिए खरीद-बिक्री करता है, चाहे वह छोटे गाँव की परचून की दुकान हो या किसी शहर का जादुई वस्तुओं का व्यापारी। ईमानदार विक्रेता अनिश्चित और अप्रत्याशित प्रभावों वाली वस्तु बेचने से पहले चेतावनी देते हैं, और कस्बे का कोई चोरी का माल बेचने वाला व्यापारी नकली वस्तु को असली बताकर बेच सकता है। इसकी जातियों की सूची में SRD की नौ जातियाँ और उनकी उपजातियाँ हैं, और आपकी गति चुनी गई जाति से तय होती है। एक मार्गदर्शक आपको चरण-दर-चरण चरित्र बनाने में मदद करता है: जाति, वर्ग, क्षमता अंक, पृष्ठभूमि, प्रवीणताएँ, विशेषताएँ, मंत्र और साज-सामान। इसमें Wizards of the Coast LLC के सिस्टम रेफ़रेंस डॉक्यूमेंट 5.1 और 5.2.1 (https://www.dndbeyond.com/srd) की सामग्री शामिल है, जो CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/legalcode) के तहत लाइसेंस प्राप्त है। यह Wizards of the Coast से संबद्ध नहीं है और न ही उसके द्वारा अनुमोदित है। इंस्टॉल करने के बाद, नया खेल बनाते समय खेल मोड के सेटअप विज़ार्ड में «नियम» के अंतर्गत इसे चुनें।"
         },
         "ja": {
-          "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/ruleset-5e-2014-1.0.4.ja.json",
-          "sha256": "ebab19a0e91bdd803fe2ffa9f2b4614e9f9acdbf06f7e835a786104d7f79bab9",
-          "bytes": 1811119,
+          "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/ruleset-5e-2014-1.1.2.ja.json",
+          "sha256": "fa648b91815206b0c062271a27d059bc5edeb26202adabc3f4871b4fa9e895c2",
+          "bytes": 1811204,
           "name": "5e (SRD 5.1)",
           "description": "ゲームモードを5eのルール（SRD 5.1）でプレイできます。能力値判定、セーヴィング・スロー、呪文やクラス特徴を備えた完全なキャラクター・シートに対応し、323体のモンスターを相手に、戦闘ボード上でも位置を使わずにも5eの戦闘を楽しめます。「装備品」カタログからSRDの鎧、武器、冒険用具、道具類をバッグに入れることができ、身に着けた装備によってアーマー・クラスが決まります。「魔法のアイテム」カタログにはSRDのすべての魔法のアイテムと、すべての呪文に対応する呪文の巻物が収録されており、それぞれ記載どおりに機能します。ポーション・オヴ・ヒーリングは回復を行い、巻物はその呪文を発動し、+1の剣はより強い打撃を与えます。どのアイテムにも価格があり、倒したクリーチャーは硬貨を落とすほか、ときにはポーション、巻物、魔法のアイテムを落とすこともあります。小さな村の雑貨屋から都市の魔法の品を扱う商人まで、ゲーム・マスターが市場での売買を代行します。正直な商人は、効果が予測できず運任せとなる品を売る前に警告してくれますが、町の盗品商は偽物を本物と偽って売ることがあります。「種族」カタログにはSRDの九種族とその亜種族が収録され、選んだ種族によって移動速度が決まります。作成ガイドに従い、種族、クラス、能力値、背景、習熟、特徴、呪文、装備の順にキャラクターを作成できます。Wizards of the Coast LLCによるシステム・リファレンス・ドキュメント5.1および5.2.1（https://www.dndbeyond.com/srd）の内容を含み、CC BY 4.0（https://creativecommons.org/licenses/by/4.0/legalcode）に基づいて使用しています。Wizards of the Coastとの提携関係はなく、同社の承認を受けたものではありません。インストール後、新しいゲームを作成する際に、ゲームモードのセットアップ・ウィザードの「ルール」でこのルールセットを選択してください。"
         },
         "ko": {
-          "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/ruleset-5e-2014-1.0.4.ko.json",
-          "sha256": "a0ada2ec8b413a960404d196ac0aa129126d91d021ab9ddbbcc636601eaa4e38",
-          "bytes": 1674405,
+          "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/ruleset-5e-2014-1.1.2.ko.json",
+          "sha256": "c5f94649ae86907134139e0c1795308aeabb5768ee50c8dbb01ca5a2699420f3",
+          "bytes": 1674501,
           "name": "5e (SRD 5.1)",
           "description": "게임 모드에서 5e 규칙(SRD 5.1)으로 플레이하세요. 능력치 판정, 내성 굴림, 주문과 클래스 특성이 포함된 완전한 캐릭터 시트를 제공하며, 전투 보드를 사용하거나 위치 없이 323종의 몬스터와 5e 전투를 벌일 수 있습니다. 장비 목록에서 SRD의 갑옷, 무기, 모험 장비와 도구를 가방에 넣을 수 있으며, 착용한 장비에 따라 방어도가 정해집니다. 마법 아이템 목록에는 SRD의 모든 마법 아이템과 각 주문에 해당하는 주문 두루마리가 들어 있으며, 모두 설명대로 작동합니다. 치유의 물약은 치유하고, 두루마리는 해당 주문을 시전하며, +1 검은 더 강하게 공격합니다. 모든 아이템에는 가격이 있으며, 쓰러뜨린 크리처에게서 동전과 함께 때때로 물약, 두루마리 또는 마법 아이템을 얻을 수 있습니다. 작은 마을의 잡화점부터 도시의 마법 상인까지, 게임 마스터가 시장에서 여러분 대신 물건을 사고팝니다. 정직한 상인은 효과가 종잡을 수 없이 무작위로 나타나는 아이템을 팔기 전에 경고하지만, 마을의 장물아비는 가짜를 진품으로 속여 팔기도 합니다. 종족 목록에는 SRD의 아홉 종족과 그 하위 종족이 포함되어 있으며, 선택한 종족에 따라 이동속도가 정해집니다. 생성 도우미를 따라 종족, 클래스, 능력치, 배경, 숙련, 특성, 주문, 장비를 차례로 선택하여 캐릭터를 만들 수 있습니다. Wizards of the Coast LLC의 시스템 참조 문서 5.1 및 5.2.1(https://www.dndbeyond.com/srd)의 자료를 포함하며, CC BY 4.0(https://creativecommons.org/licenses/by/4.0/legalcode) 라이선스에 따라 사용합니다. Wizards of the Coast와 제휴 관계가 없으며 해당 회사의 보증을 받지 않았습니다. 설치 후 새 게임을 만들 때 게임 모드 설정 마법사의 «규칙»에서 이 규칙 세트를 선택하세요."
         },
         "pl": {
-          "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/ruleset-5e-2014-1.0.4.pl.json",
-          "sha256": "b0ab65a7064b935164ab5d0059cc16d92dd7035742ba47c942a7b172a9eecf6d",
-          "bytes": 1642618,
+          "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/ruleset-5e-2014-1.1.2.pl.json",
+          "sha256": "6fbcf77f7e62f5df1db37f6856c3adf32e5011c32bf2efd1dbbd6e540242f23f",
+          "bytes": 1642710,
           "name": "5e (SRD 5.1)",
           "description": "Graj w trybie gry według zasad 5e (SRD 5.1): testy cech, rzuty obronne, pełna karta postaci z zaklęciami i zdolnościami klasowymi oraz walka według zasad 5e z 323 potworami, na planszy bitewnej lub bez określania pozycji. Katalog wyposażenia pozwala dodawać do torby pancerze, broń, ekwipunek i narzędzia z SRD, a noszone wyposażenie określa twoją Klasę Pancerza. Katalog magicznych przedmiotów zawiera wszystkie magiczne przedmioty z SRD oraz zwój każdego zaklęcia. Działają zgodnie z opisem: mikstura leczenia leczy, zwój rzuca zapisane na nim zaklęcie, a miecz +1 uderza mocniej. Każdy przedmiot ma cenę, a pokonana istota może pozostawić monety, a od czasu do czasu także miksturę, zwój lub magiczny przedmiot. Mistrz Gry kupuje i sprzedaje za ciebie na targu, od wiejskiego sklepu wielobranżowego po miejskiego handlarza magicznymi przedmiotami. Uczciwi sprzedawcy ostrzegają przed zakupem przedmiotów o nieprzewidywalnych, losowych efektach, a miejscowy paser może sprzedać podróbkę jako oryginał. Katalog ras zawiera dziewięć ras z SRD i ich podrasy, a twoja szybkość zależy od wybranej rasy. Kreator prowadzi cię przez kolejne etapy tworzenia postaci: rasę, klasę, wartości cech, pochodzenie, biegłości, zdolności, zaklęcia i wyposażenie. Zawiera materiały z Dokumentu Referencyjnego Systemu 5.1 i 5.2.1 firmy Wizards of the Coast LLC (https://www.dndbeyond.com/srd), udostępnione na licencji CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/legalcode). Nie jest powiązany z Wizards of the Coast ani nie uzyskał aprobaty tej firmy. Po instalacji wybierz ten zestaw w sekcji „Zasady” kreatora konfiguracji trybu gry podczas tworzenia nowej rozgrywki."
         },
         "pt-BR": {
-          "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/ruleset-5e-2014-1.0.4.pt-BR.json",
-          "sha256": "00111038bdeb8575e570e26db20a0077b4a481ef87ea5790b8a487a02f24104f",
-          "bytes": 1664547,
+          "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/ruleset-5e-2014-1.1.2.pt-BR.json",
+          "sha256": "ea7c59ca0c96a1f8a020c5b6165d9321b914b5a7d0999b7dd5fdf15f5a8ef499",
+          "bytes": 1664645,
           "name": "5e (SRD 5.1)",
           "description": "Jogue no Modo de Jogo com as regras de 5e (SRD 5.1): testes de atributo, salvaguardas, uma ficha de personagem completa com magias e características de classe, e combates de 5e contra 323 monstros, em um tabuleiro de batalha ou sem posições. O catálogo de Equipamento coloca na sua bolsa as armaduras, armas, equipamentos de aventura e ferramentas do SRD, e o que você veste determina sua Classe de Armadura. O catálogo de Itens Mágicos contém todos os itens mágicos do SRD e um pergaminho de magia para cada magia, e eles funcionam conforme suas descrições: uma poção de cura cura, um pergaminho conjura sua magia e uma espada +1 golpeia com mais força. Todo item tem um preço, e uma criatura derrotada pode deixar moedas e, de vez em quando, uma poção, um pergaminho ou um item mágico. O Mestre compra e vende para você no mercado, do armazém de um povoado ao comerciante de itens mágicos de uma cidade. Vendedores honestos avisam antes de vender um item com efeitos aleatórios imprevisíveis, e um receptador local pode vender uma falsificação como se fosse autêntica. O catálogo de Raças contém as nove raças do SRD e suas sub-raças, e seu deslocamento depende da raça escolhida. Um assistente orienta a criação do personagem em etapas: raça, classe, valores de atributo, antecedente, proficiências, características, magias e equipamento. Inclui material do Documento de Referência do Sistema 5.1 e 5.2.1 da Wizards of the Coast LLC (https://www.dndbeyond.com/srd), licenciado sob CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/legalcode). Não é afiliado à Wizards of the Coast nem endossado por ela. Após instalar, selecione este conjunto em «Regras» no assistente de configuração do Modo de Jogo ao criar uma nova partida."
         },
         "ru": {
-          "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/ruleset-5e-2014-1.0.4.ru.json",
-          "sha256": "3647a21da5685c0d33ef4fece60600e916ba2e84050c6c5e6229088e3be93789",
-          "bytes": 2265113,
+          "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/ruleset-5e-2014-1.1.2.ru.json",
+          "sha256": "c175e1c07a86885929b2c727a0102b8c6842c1ea18456514ba4459607b780d66",
+          "bytes": 2265236,
           "name": "5e (SRD 5.1)",
           "description": "Играйте в игровом режиме по правилам 5e (SRD 5.1): проверки характеристик, спасброски, полноценный лист персонажа с заклинаниями и классовыми умениями, а также бои по правилам 5e против 323 чудовищ — на поле боя или без учёта позиций. Каталог снаряжения позволяет положить в сумку доспехи, оружие, снаряжение и инструменты из SRD, а надетые предметы определяют ваш Класс Доспеха. Каталог магических предметов содержит все магические предметы из SRD и свиток с каждым заклинанием. Всё работает по описанию: зелье лечения лечит, свиток накладывает своё заклинание, а меч +1 бьёт сильнее. У каждого предмета есть цена, а побеждённое существо может оставить монеты и иногда зелье, свиток или магический предмет. Мастер покупает и продаёт за вас на рынке — от лавки в деревушке до торговца магическими предметами в городе. Честные продавцы предупреждают перед продажей предметов с непредсказуемыми случайными эффектами, а местный скупщик краденого может выдать подделку за подлинник. Каталог рас содержит девять рас из SRD и их подрасы, а ваша скорость зависит от выбранной расы. Пошаговый помощник проведёт вас через создание персонажа: раса, класс, значения характеристик, предыстория, владения, умения, заклинания и снаряжение. Включает материалы Системного справочного документа 5.1 и 5.2.1 компании Wizards of the Coast LLC (https://www.dndbeyond.com/srd), распространяемые по лицензии CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/legalcode). Не связан с Wizards of the Coast и не одобрен этой компанией. После установки выберите этот набор в разделе «Правила» мастера настройки игрового режима при создании новой игры."
         },
         "zh-Hans": {
-          "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/ruleset-5e-2014-1.0.4.zh-Hans.json",
-          "sha256": "d121dd2bb6ae609be0e36ad2f67d0877f620a071eb9dada86954537303969701",
-          "bytes": 1506277,
+          "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/ruleset-5e-2014-1.1.2.zh-Hans.json",
+          "sha256": "feeb7b4d23d2fface47eee538c971f02788d9bfe49114b479253d8ff4f6d58bd",
+          "bytes": 1506359,
           "name": "5e (SRD 5.1)",
           "description": "在游戏模式中按5e规则（SRD 5.1）游玩：进行属性检定和豁免检定，使用包含法术与职业特性的完整角色卡，并按5e规则与323种怪物战斗，既可使用战斗棋盘，也可不使用站位。装备目录可将SRD中的护甲、武器、冒险用品和工具放入你的背包，你的穿戴则决定你的护甲等级。魔法物品目录收录了SRD中的全部魔法物品，以及每个法术对应的法术卷轴，效果均与规则描述一致：治疗药水恢复生命，卷轴施展其记载的法术，+1剑的攻击更强。每件物品都有价格，击败生物后可能获得钱币，偶尔还能获得药水、卷轴或魔法物品。游戏主持人会替你在市场上买卖物品，无论是小村落的杂货店，还是城市里的魔法物品商店。诚实的商人在出售效果随机且难以预测的物品前会提醒你，而镇上的销赃者可能把赝品当真货卖给你。种族目录包含SRD中的九个种族及其亚种，你的速度取决于所选种族。创建向导会引导你逐步创建角色：种族、职业、属性值、背景、熟练项、特性、法术和装备。包含Wizards of the Coast LLC《系统参考文档》5.1和5.2.1（https://www.dndbeyond.com/srd）中的内容，依照CC BY 4.0许可协议（https://creativecommons.org/licenses/by/4.0/legalcode）使用。本规则集与Wizards of the Coast无关联，也未获其认可。安装后，创建新游戏时，请在游戏模式设置向导的“规则”中选择此规则集。"
         }
@@ -543,8 +543,8 @@
         },
         "id": "eightball",
         "name": "8-Ball Pool",
-        "version": "1.0.10",
-        "description": "Play 8-Ball Pool with a Conversation character. Install to use /8ball manually in any Conversation chat. Add under Chat Settings → Agents → Commands only to let characters initiate it.",
+        "version": "1.0.11",
+        "description": "Play 8-Ball Pool with a Conversation character. Install to use /8ball manually in any Conversation chat. Add under Chat settings → Agents → Commands only to let characters initiate it.",
         "engine": {
           "min": "2.3.0",
           "maxExclusive": "4.0.0"
@@ -578,7 +578,7 @@
         "files": [
           {
             "path": "agents.json",
-            "sha256": "f9d660e0e77d174227b4c9583562e848f9b3847169d58424bed3733fe99bb6f7",
+            "sha256": "895fe249f66572da80c677408073dc274d5456fcda0b57a3132913f023ea9037",
             "bytes": 578
           },
           {
@@ -593,8 +593,8 @@
           },
           {
             "path": "client.js",
-            "sha256": "b94c4a58e2b875d33f6a37b143cb87ac3063d34f5bda90ffb263b1d560b06b26",
-            "bytes": 40762
+            "sha256": "9c612d08eb7a41b95d8bfa12240083eb0ef7682805c4f74602c654f7afce4d3e",
+            "bytes": 40787
           }
         ],
         "permissions": [
@@ -609,9 +609,9 @@
       "category": "misc",
       "iconUrl": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artwork/agent-covers/eightball.png",
       "artifact": {
-        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/eightball-1.0.10.zip",
-        "sha256": "027eae80d5e8d8263c558445e9c988732900191f16cc3bf0f86865506b285e1f",
-        "bytes": 560142
+        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/eightball-1.0.11.zip",
+        "sha256": "40c0b3a79405c9b4664b4413fedeaf8ff036b3007c397f15b7deffe2efb070e5",
+        "bytes": 560167
       },
       "documentationUrl": "https://github.com/Pasta-Devs/Marinara-Agents#eightball"
     },
@@ -692,8 +692,8 @@
         "schemaVersion": 1,
         "id": "background",
         "name": "Background",
-        "version": "1.0.4",
-        "description": "Selects the most fitting existing background image for the current scene from your background library. Add the Agent in Chat Settings → Agents → Tracker Agents for Roleplay mode.",
+        "version": "1.0.5",
+        "description": "Selects the most fitting existing background image for the current scene from your background library. Add the agent in Chat settings → Agents → Tracker agents for Roleplay mode.",
         "engine": {
           "min": "2.3.0",
           "maxExclusive": "4.0.0"
@@ -707,7 +707,7 @@
         "files": [
           {
             "path": "agents.json",
-            "sha256": "5e008066760f9e34704b43c49c6826154670ef5eb5aa0cf8be9167c57d08fe0a",
+            "sha256": "827c2b9346094fa67aef7def9f681644be24cc2681826f5710f4fc459ee9d08f",
             "bytes": 2070
           }
         ],
@@ -723,9 +723,9 @@
       "category": "tracker",
       "iconUrl": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artwork/agent-covers/background.png",
       "artifact": {
-        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/background-1.0.4.zip",
-        "sha256": "794069dadbede63a3abb3d93689a703934d35bf25c8b91ed5c835934190ef403",
-        "bytes": 1574
+        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/background-1.0.5.zip",
+        "sha256": "26392e5170ac081fbfd80a9c33967c8507f422cb0536b05f142e6a36ebefc6df",
+        "bytes": 1576
       },
       "documentationUrl": "https://github.com/Pasta-Devs/Marinara-Engine/blob/staging/docs/agents/built-in-agents.md#background"
     },
@@ -734,8 +734,8 @@
         "schemaVersion": 1,
         "id": "beholder",
         "name": "Beholder",
-        "version": "1.4.0",
-        "description": "Keeps track of what each character is wearing and holding, plus any injuries, so the story stays consistent. You can check it on a paper doll from the roleplay toolbar. Works with big online models, or with the free Beholder model that runs privately on your computer. Add the Agent in Chat Settings → Agents → Tracker Agents for Roleplay mode.",
+        "version": "1.4.1",
+        "description": "Keeps track of what each character is wearing and holding, plus any injuries, so the story stays consistent. You can check it on a paper doll from the roleplay toolbar. Works with big online models, or with the free Beholder model that runs privately on your computer. Add the agent in Chat settings → Agents → Tracker agents for Roleplay mode.",
         "engine": {
           "min": "2.4.4",
           "maxExclusive": "4.0.0"
@@ -761,7 +761,7 @@
           },
           {
             "path": "client.js",
-            "sha256": "ecb6bc968b04d6eb0c8e98a65b56aa5bb5ca05bcd3560bff6b3d866aaadd31cf",
+            "sha256": "91d33eac53b98732e77f94e90178d32d6eed36cf0cdc3edb11f779d09e7045c9",
             "bytes": 454365
           }
         ],
@@ -777,8 +777,8 @@
       "category": "tracker",
       "iconUrl": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artwork/agent-covers/beholder.png",
       "artifact": {
-        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/beholder-1.4.0.zip",
-        "sha256": "123fd16080bec298d10a070a1fdca9533be1804d426d0f792ca4ee2bd3e4458e",
+        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/beholder-1.4.1.zip",
+        "sha256": "81843f68b054e1092080a7b864cff575e204bf89d531823084922db183d3e0fe",
         "bytes": 465941
       },
       "documentationUrl": "https://github.com/Pasta-Devs/Marinara-Engine/blob/staging/docs/agents/built-in-agents.md#beholder"
@@ -796,8 +796,8 @@
         },
         "id": "blackjack",
         "name": "Blackjack",
-        "version": "1.0.6",
-        "description": "Play Blackjack against the house with Conversation characters. Install to use /blackjack manually in any Conversation chat, or type a message like \"let's play blackjack\" to open the table setup. Where Chat Settings → Agents → Commands lists Blackjack, characters can start a game while its switch is on.",
+        "version": "1.0.7",
+        "description": "Play Blackjack against the house with Conversation characters. Install to use /blackjack manually in any Conversation chat, or type a message like \"let's play blackjack\" to open the table setup. Where Chat settings → Agents → Commands lists Blackjack, characters can start a game while its switch is on.",
         "engine": {
           "min": "2.3.0",
           "maxExclusive": "4.0.0"
@@ -829,7 +829,7 @@
         "files": [
           {
             "path": "agents.json",
-            "sha256": "db88521aab88b2ad88733f0dbf0fd155be866fb2c3f5863224ba90abc78ee27a",
+            "sha256": "e027f2b88a06987f29fdc598755d5dcc9821b9f7c64b21617313634354a3c68e",
             "bytes": 697
           },
           {
@@ -844,8 +844,8 @@
           },
           {
             "path": "client.js",
-            "sha256": "193e1b1fd3a036b73749829121e88924f9bb42136ae31873e71f30c3d68b9ba8",
-            "bytes": 34670
+            "sha256": "957c0a403bcca9bc02da26563bcef4ef129c0b955a7ab20cc0033215122e3211",
+            "bytes": 34695
           }
         ],
         "permissions": [
@@ -860,9 +860,9 @@
       "category": "misc",
       "iconUrl": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artwork/agent-covers/blackjack.png",
       "artifact": {
-        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/blackjack-1.0.6.zip",
-        "sha256": "9a1b09ca11add1599048c617f2da56495b90507218097d4346f9a058fa8d132b",
-        "bytes": 72288
+        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/blackjack-1.0.7.zip",
+        "sha256": "295507e7fd4b6c307f893eb188355fc9809b291111edfb80f4ca90ce7de30398",
+        "bytes": 72313
       },
       "documentationUrl": "https://github.com/Pasta-Devs/Marinara-Agents#blackjack"
     },
@@ -879,8 +879,8 @@
         },
         "id": "conversation-calls",
         "name": "Calls",
-        "version": "1.6.2",
-        "description": "Adds live audio and video calls with Conversation characters. Add as both a Command and an Agent in Chat Settings → Agents → Commands/Calls for Conversation mode.",
+        "version": "1.6.4",
+        "description": "Adds live audio and video calls with Conversation characters. Add as both a command and an agent in Chat settings → Agents → Commands/Calls for Conversation mode.",
         "engine": {
           "min": "2.5.3",
           "maxExclusive": "4.0.0"
@@ -909,13 +909,13 @@
           },
           {
             "path": "server.mjs",
-            "sha256": "91cc58065debc1e0c8c4d8904ac541a76c1d02c5dfeb986ef1e3f0238f0e4268",
-            "bytes": 396342
+            "sha256": "cb0069b722070cf38646ed7ccff2792835b8cdcba543b3ef6ba5b9ac1b580b1a",
+            "bytes": 396276
           },
           {
             "path": "client.js",
-            "sha256": "c8ab9668cbcc6fa31846b6b7d228597d7c3ecdbb37d1a00129598249d77ed936",
-            "bytes": 181362
+            "sha256": "9586d1a6c5fbff27e05576c9bc3be3cda5f35ee9c9eff8fc8780f11baf488920",
+            "bytes": 181342
           }
         ],
         "permissions": [
@@ -937,9 +937,9 @@
       "category": "misc",
       "iconUrl": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artwork/agent-covers/conversation-calls.png",
       "artifact": {
-        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/conversation-calls-1.6.2.zip",
-        "sha256": "af5e76eef6f08e1710fb136a4512239a5a2d6af23f1cdc67be0bf0d991ca7c49",
-        "bytes": 580129
+        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/conversation-calls-1.6.4.zip",
+        "sha256": "b2a5543a6b2adf041ee78ca21fa72adb1c2f0be1dee09b76b799b1d1279ae55e",
+        "bytes": 580043
       },
       "documentationUrl": "https://github.com/Pasta-Devs/Marinara-Agents#conversation-calls"
     },
@@ -948,8 +948,8 @@
         "schemaVersion": 1,
         "id": "card-evolution-auditor",
         "name": "Card Evolution Auditor",
-        "version": "1.0.4",
-        "description": "Suggests character card updates when the story changes a character, for you to approve. Add the Agent in Chat Settings → Agents → Writer Agents for Roleplay mode.",
+        "version": "1.0.5",
+        "description": "Suggests character card updates when the story changes a character, for you to approve. Add the agent in Chat settings → Agents → Writer agents for Roleplay mode.",
         "engine": {
           "min": "2.3.0",
           "maxExclusive": "4.0.0"
@@ -979,9 +979,9 @@
       "category": "writer",
       "iconUrl": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artwork/agent-covers/card-evolution-auditor.png",
       "artifact": {
-        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/card-evolution-auditor-1.0.4.zip",
-        "sha256": "7f87bbd621c179596302ee77bacc078fdcd5edac10aa80f427e32146b7503e33",
-        "bytes": 1532
+        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/card-evolution-auditor-1.0.5.zip",
+        "sha256": "f906800c8988322ea68deff9296279081d33976778a9192974312e17ac7c364f",
+        "bytes": 1533
       },
       "documentationUrl": "https://github.com/Pasta-Devs/Marinara-Engine/blob/staging/docs/agents/built-in-agents.md#card-evolution-auditor"
     },
@@ -990,8 +990,8 @@
         "schemaVersion": 2,
         "id": "character-tracker",
         "name": "Character Tracker",
-        "version": "1.2.1",
-        "description": "Tracks who is in the scene and how each character looks, feels, and acts, plus stats like HP. Add the Agent in Chat Settings → Agents → Tracker Agents for Roleplay mode.",
+        "version": "1.2.2",
+        "description": "Tracks who is in the scene and how each character looks, feels, and acts, plus stats like HP. Add the agent in Chat settings → Agents → Tracker agents for Roleplay mode.",
         "engine": {
           "min": "2.5.3",
           "maxExclusive": "4.0.0"
@@ -1005,7 +1005,7 @@
         "files": [
           {
             "path": "agents.json",
-            "sha256": "4f41c39ea48638b9e9b1ee7389ad64d0fb03670676b0f7e38a2439d548b6298a",
+            "sha256": "bbe862e8fbaacd416b32bb41fd853b424395f9599357e7b8f7c8ce4f0bb4c874",
             "bytes": 3560
           }
         ],
@@ -1029,9 +1029,9 @@
       "category": "tracker",
       "iconUrl": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artwork/agent-covers/character-tracker.png",
       "artifact": {
-        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/character-tracker-1.2.1.zip",
-        "sha256": "1fd37d7a5606f970ae8f5d4822571a8ef9c567bdec2877c90d8438320ec41ba6",
-        "bytes": 2299
+        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/character-tracker-1.2.2.zip",
+        "sha256": "0d7f47c9e0fddbf2ab37e7f976f47a96364767cff158863683978a199fccb8f4",
+        "bytes": 2302
       },
       "documentationUrl": "https://github.com/Pasta-Devs/Marinara-Engine/blob/staging/docs/agents/built-in-agents.md#character-tracker"
     },
@@ -1048,8 +1048,8 @@
         },
         "id": "chess",
         "name": "Chess",
-        "version": "1.0.10",
-        "description": "Play Chess with a Conversation character. Install to use /chess manually in any Conversation chat. Add under Chat Settings → Agents → Commands only to let characters initiate it.",
+        "version": "1.0.11",
+        "description": "Play Chess with a Conversation character. Install to use /chess manually in any Conversation chat. Add under Chat settings → Agents → Commands only to let characters initiate it.",
         "engine": {
           "min": "2.3.0",
           "maxExclusive": "4.0.0"
@@ -1079,7 +1079,7 @@
         "files": [
           {
             "path": "agents.json",
-            "sha256": "f58f4b748a584938928985f1aeeaf52e24ccc1d0c93aa75582bf068dac950ccf",
+            "sha256": "58b831764a69296a63a86c3ab71895698fadfe5f84c608bd3e99b28a6b979bb1",
             "bytes": 562
           },
           {
@@ -1094,8 +1094,8 @@
           },
           {
             "path": "client.js",
-            "sha256": "a2f59eaa0377805e03eb711e8152fb3d0caa71800d0c9819943443bad3db8cff",
-            "bytes": 32228
+            "sha256": "84758d6374c52e51130b486cf015adef6398fd49c9e10fa0be19565f0ce1cc10",
+            "bytes": 32253
           }
         ],
         "permissions": [
@@ -1110,9 +1110,9 @@
       "category": "misc",
       "iconUrl": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artwork/agent-covers/chess.png",
       "artifact": {
-        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/chess-1.0.10.zip",
-        "sha256": "73013d933aa3724dd02e44cda580107b5ef8069ace160d2cad19829e484a88f7",
-        "bytes": 586466
+        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/chess-1.0.11.zip",
+        "sha256": "709ea53516032dfb2966abd933a2d5a8802194db3f809d4a531333df105a29a5",
+        "bytes": 586491
       },
       "documentationUrl": "https://github.com/Pasta-Devs/Marinara-Agents#chess"
     },
@@ -1121,8 +1121,8 @@
         "schemaVersion": 1,
         "id": "combat",
         "name": "Combat",
-        "version": "1.0.3",
-        "description": "Manages combat encounters, initiative, HP tracking, and turn-based actions. Add as an Agent in Chat Settings → Agents → Misc Agents for Roleplay mode.",
+        "version": "1.0.4",
+        "description": "Manages combat encounters, initiative, HP tracking, and turn-based actions. Add as an agent in Chat settings → Agents → Misc agents for Roleplay mode.",
         "engine": {
           "min": "2.3.0",
           "maxExclusive": "4.0.0"
@@ -1136,7 +1136,7 @@
         "files": [
           {
             "path": "agents.json",
-            "sha256": "5970b4207db7b2723aa5af90eeeff751bff37307d8a316f35559acc827cf1454",
+            "sha256": "3e3fa4b6b292fae1fafeefd77eddefc1d5e7a7edc3d016808db23a4f219141e9",
             "bytes": 2177
           }
         ],
@@ -1152,9 +1152,9 @@
       "category": "misc",
       "iconUrl": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artwork/agent-covers/combat.png",
       "artifact": {
-        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/combat-1.0.3.zip",
-        "sha256": "9da6690edaa65f3f54e3a16489ef9780085c630008482e33592c7b6c748f2e82",
-        "bytes": 1603
+        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/combat-1.0.4.zip",
+        "sha256": "e432a2f3921e1fa5a3bfdeb7c9f14101752b117e2f62d14d2f98c499628b869f",
+        "bytes": 1602
       },
       "documentationUrl": "https://github.com/Pasta-Devs/Marinara-Engine/blob/staging/docs/agents/built-in-agents.md#combat"
     },
@@ -1163,8 +1163,8 @@
         "schemaVersion": 1,
         "id": "continuity",
         "name": "Continuity Checker",
-        "version": "1.0.3",
-        "description": "Fixes mistakes about places, time, and physical details in AI messages without changing the story. Add the Agent in Chat Settings → Agents → Writer Agents for Roleplay mode.",
+        "version": "1.0.4",
+        "description": "Fixes mistakes about places, time, and physical details in AI messages without changing the story. Add the agent in Chat settings → Agents → Writer agents for Roleplay mode.",
         "engine": {
           "min": "2.3.0",
           "maxExclusive": "4.0.0"
@@ -1194,9 +1194,9 @@
       "category": "writer",
       "iconUrl": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artwork/agent-covers/continuity.png",
       "artifact": {
-        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/continuity-1.0.3.zip",
-        "sha256": "6497e660349e9a9a5b18f1d1c0666d0284f71bdfe8ae2e8a34582b7241b6cdae",
-        "bytes": 1555
+        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/continuity-1.0.4.zip",
+        "sha256": "fb2c469d66a72e9f0182cbf01292685a97cb726459711a8dcf7c6d81cd41f37d",
+        "bytes": 1557
       },
       "documentationUrl": "https://github.com/Pasta-Devs/Marinara-Engine/blob/staging/docs/agents/built-in-agents.md#continuity-checker"
     },
@@ -1269,8 +1269,8 @@
         "schemaVersion": 2,
         "id": "custom-tracker",
         "name": "Custom Tracker",
-        "version": "1.2.0",
-        "description": "Tracks anything you want during the roleplay, like money, counters, or flags. Add the Agent in Chat Settings → Agents → Tracker Agents for Roleplay mode.",
+        "version": "1.2.1",
+        "description": "Tracks anything you want during the roleplay, like money, counters, or flags. Add the agent in Chat settings → Agents → Tracker agents for Roleplay mode.",
         "engine": {
           "min": "2.5.3",
           "maxExclusive": "4.0.0"
@@ -1284,7 +1284,7 @@
         "files": [
           {
             "path": "agents.json",
-            "sha256": "b04e9d8855bb33a8f569e4675a2d61ac44394f84e1bd31998168f0fe5be2353b",
+            "sha256": "531771e317a3814cfb8329292fc077b2c0caeb65db4391d4e151068a98bb7047",
             "bytes": 1953
           }
         ],
@@ -1308,9 +1308,9 @@
       "category": "tracker",
       "iconUrl": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artwork/agent-covers/custom-tracker.png",
       "artifact": {
-        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/custom-tracker-1.2.0.zip",
-        "sha256": "e54f7faea45a985bc37e0f8e44f92a20aca3577b7d182518ab263ad2defbcc8a",
-        "bytes": 1693
+        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/custom-tracker-1.2.1.zip",
+        "sha256": "1d1bf0997ca6956c3c4eae0855f65e4f656bf8be942584d3147b167ad170ce4c",
+        "bytes": 1695
       },
       "documentationUrl": "https://github.com/Pasta-Devs/Marinara-Engine/blob/staging/docs/agents/built-in-agents.md#custom-tracker"
     },
@@ -1319,8 +1319,8 @@
         "schemaVersion": 1,
         "id": "cyoa",
         "name": "CYOA Choices",
-        "version": "1.0.4",
-        "description": "Offers a few choices after each AI message, like a Choose Your Own Adventure book. Click one to send it as your reply. Add the Agent in Chat Settings → Agents → Misc Agents for Roleplay mode.",
+        "version": "1.0.5",
+        "description": "Offers a few choices after each AI message, like a Choose Your Own Adventure book. Click one to send it as your reply. Add the agent in Chat settings → Agents → Misc agents for Roleplay mode.",
         "engine": {
           "min": "2.3.0",
           "maxExclusive": "4.0.0"
@@ -1334,7 +1334,7 @@
         "files": [
           {
             "path": "agents.json",
-            "sha256": "2436590ae40f3b0aa1758881b6d206b76ce7d47fb94a1b9d660058465b0141f5",
+            "sha256": "9ef04b5bb204803cedbd9fc7ca91e37fbf5371b547af0487089118d723a8b471",
             "bytes": 1378
           }
         ],
@@ -1350,8 +1350,8 @@
       "category": "misc",
       "iconUrl": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artwork/agent-covers/cyoa.png",
       "artifact": {
-        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/cyoa-1.0.4.zip",
-        "sha256": "36b11d7ecfff9cb9c2266352381e24a909c6b0163cb5ec3aeffa3784a39a2c86",
+        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/cyoa-1.0.5.zip",
+        "sha256": "fa7d0a320dcce7ad1d64b42540fa3e6334a6eac649808bafe79329b70ef4d5da",
         "bytes": 1446
       },
       "documentationUrl": "https://github.com/Pasta-Devs/Marinara-Engine/blob/staging/docs/agents/built-in-agents.md#cyoa-choices"
@@ -1361,8 +1361,8 @@
         "schemaVersion": 1,
         "id": "echo-chamber",
         "name": "Echo Chamber",
-        "version": "1.0.2",
-        "description": "Simulates a live streaming-style chat reacting to your roleplay in real time. Add the Agent in Chat Settings → Agents → Misc Agents for Roleplay mode.",
+        "version": "1.0.3",
+        "description": "Simulates a live streaming-style chat reacting to your roleplay in real time. Add the agent in Chat settings → Agents → Misc agents for Roleplay mode.",
         "engine": {
           "min": "2.3.0",
           "maxExclusive": "4.0.0"
@@ -1376,7 +1376,7 @@
         "files": [
           {
             "path": "agents.json",
-            "sha256": "713297a29c6b42a8159f071fb3f451249eea5d476d19740f1e7d51c36b945774",
+            "sha256": "4da0164709ad41117b96398f337e7fed6995c6242c39df8ec83976986ce9b898",
             "bytes": 7223
           }
         ],
@@ -1392,9 +1392,9 @@
       "category": "misc",
       "iconUrl": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artwork/agent-covers/echo-chamber.png",
       "artifact": {
-        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/echo-chamber-1.0.2.zip",
-        "sha256": "e78f4d13e6da36deae79dd6d0f6f4396e1bad8c75935b4cb41ffee4189a93520",
-        "bytes": 2429
+        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/echo-chamber-1.0.3.zip",
+        "sha256": "0029c0bf8b81a7d8fcd3e15f66abd6d1b16a6417407ae921d8253edbffe7fc34",
+        "bytes": 2431
       },
       "documentationUrl": "https://github.com/Pasta-Devs/Marinara-Engine/blob/staging/docs/agents/built-in-agents.md#echo-chamber"
     },
@@ -1403,8 +1403,8 @@
         "schemaVersion": 1,
         "id": "expression",
         "name": "Expression Engine",
-        "version": "1.0.7",
-        "description": "Changes character sprites to match how they feel. Add the Agent in Chat Settings → Agents → Tracker Agents for Roleplay mode.",
+        "version": "1.0.8",
+        "description": "Changes character sprites to match how they feel. Add the agent in Chat settings → Agents → Tracker agents for Roleplay mode.",
         "engine": {
           "min": "2.3.0",
           "maxExclusive": "4.0.0"
@@ -1418,7 +1418,7 @@
         "files": [
           {
             "path": "agents.json",
-            "sha256": "f447b3789639db7793059fd6f8412c1dd9f28f286ba5e08f347d48c4045848e2",
+            "sha256": "aa99224ba569794e4de5592c4d0b14f46d4836f6ec70bef6a8842f190ede90bf",
             "bytes": 2987
           }
         ],
@@ -1434,9 +1434,9 @@
       "category": "tracker",
       "iconUrl": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artwork/agent-covers/expression.png",
       "artifact": {
-        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/expression-1.0.7.zip",
-        "sha256": "e3217aba48eae4aec39ff5c2b067fec49fed1754a70cddb23539a33e3b43057a",
-        "bytes": 1964
+        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/expression-1.0.8.zip",
+        "sha256": "1f9a3e03ef6e3b8432c7afaf858078b773dfc844b7384503864cf037dd6edd96",
+        "bytes": 1965
       },
       "documentationUrl": "https://github.com/Pasta-Devs/Marinara-Engine/blob/staging/docs/agents/built-in-agents.md#expression-engine"
     },
@@ -1453,8 +1453,8 @@
         },
         "id": "wordle",
         "name": "Five Letters",
-        "version": "1.2.0",
-        "description": "A daily five-letter word race with Conversation characters. Install to use /fiveletters manually in any Conversation chat, or type a message like \"let's play Five Letters\" to open today's game. Where Chat Settings → Agents → Commands lists Five Letters, characters can start today's game while its switch is on.",
+        "version": "1.2.1",
+        "description": "A daily five-letter word race with Conversation characters. Install to use /fiveletters manually in any Conversation chat, or type a message like \"let's play Five Letters\" to open today's game. Where Chat settings → Agents → Commands lists Five Letters, characters can start today's game while its switch is on.",
         "engine": {
           "min": "2.5.1",
           "maxExclusive": "4.0.0"
@@ -1486,7 +1486,7 @@
         "files": [
           {
             "path": "agents.json",
-            "sha256": "300588912aea9c49448181ea730bde6e8b787070be0d5883a5e0d8575afd173a",
+            "sha256": "d4ab17bf5b8096605c725dbae311bddce7a2d71bd57cc9261dee5bec9ceebaa9",
             "bytes": 705
           },
           {
@@ -1518,8 +1518,8 @@
       "category": "misc",
       "iconUrl": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artwork/agent-covers/wordle.png",
       "artifact": {
-        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/wordle-1.2.0.zip",
-        "sha256": "6b1b563f171ba411e055c376ffbbfcbf6ca95369e256310c24a08437f8ab90e4",
+        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/wordle-1.2.1.zip",
+        "sha256": "04dbbc832de9ddd00a8d24551b1534416373d4036956c8db2dbbc82293a7ea53",
         "bytes": 624749
       },
       "documentationUrl": "https://github.com/Pasta-Devs/Marinara-Agents#wordle"
@@ -1537,7 +1537,7 @@
         },
         "id": "gacha-forge",
         "name": "Gacha Forge",
-        "version": "1.29.2",
+        "version": "1.29.4",
         "description": "A complete gacha game mode. Describe a world and Gacha Forge builds the rest: banners to pull on, a cast the model writes and paints for you, story chapters told by a visual-novel narrator, and the battles, gear and events that grow around them. Install it, restart Marinara Engine when prompted, then open Home → Gacha Forge.",
         "engine": {
           "min": "2.5.3",
@@ -1830,8 +1830,8 @@
           },
           {
             "path": "client.js",
-            "sha256": "469f9e94cbcdaa155b4e80f162ef6d5cb1ed23f64d48fe2d9cf5dc57c05b1a61",
-            "bytes": 1927890
+            "sha256": "adec89c3d565fe01f3c75cab184abe8343acd59faf14b10fb42ceaabb02c9dc3",
+            "bytes": 1928624
           },
           {
             "path": "farm-asc.webp",
@@ -2305,13 +2305,13 @@
           },
           {
             "path": "server.mjs",
-            "sha256": "af2d904cc3a4a7ff5959c7bae15d621c38d2d3a1c03b610ed8cf81fea7361103",
-            "bytes": 1035893
+            "sha256": "438d4d960b5355ebfdf5b0b4b2d7805ace18d44b94c3113cd28a656c29e8f55c",
+            "bytes": 1038972
           },
           {
             "path": "phone-server.js",
-            "sha256": "6773374594caa1d48a59fe4cd4b5fd2ae204565be8826c61446145e2cf4110bb",
-            "bytes": 802917
+            "sha256": "2c85411e08f2cb285ba7d8093a146509d2374acea6a459fd151a104248a56279",
+            "bytes": 804746
           },
           {
             "path": "skill-aoe_damage-dark.webp",
@@ -3075,8 +3075,8 @@
           },
           {
             "path": "src/formation-combat-server.mjs",
-            "sha256": "2c679bf29206b90111bb0c54c666ef1caf241e4d833565881838d04092dfc760",
-            "bytes": 24623
+            "sha256": "c3bb6276202e60c9abcf5e3fca2910eaca2ae7d127a249131f86a577caada700",
+            "bytes": 24608
           },
           {
             "path": "src/formation-combat-shared.mjs",
@@ -3095,7 +3095,7 @@
           },
           {
             "path": "src/formation-settings-en.mjs",
-            "sha256": "5335816230eb2a3dc63dab53abeb25231b0b63c1a87dc981ec851e062d8f91cc",
+            "sha256": "0ad8e0283cf8ff0b5c2bb02bc53ad557fe0c5c7019479cf7d98e37366af53b20",
             "bytes": 3723
           },
           {
@@ -3115,12 +3115,12 @@
           },
           {
             "path": "src/combat-voices-server.mjs",
-            "sha256": "91f70db1860794a430226803ca57ce10953d47e241ff69eceb8963ab266c8cc9",
-            "bytes": 16196
+            "sha256": "937d98d411ef28cf672ff17d60f12c833229dc83ff83e0fc6e18c241b6df648e",
+            "bytes": 16181
           },
           {
             "path": "src/proactive-messages-en.mjs",
-            "sha256": "7c2a9d2f8216b780d92a8e26dd1b45f09eb02d471056c58ebdea9af317924328",
+            "sha256": "2fef4b644983e1a8b343da875e1ad4a9ef7162a71f2397adcb5f9e46e765a5eb",
             "bytes": 919
           },
           {
@@ -3130,13 +3130,13 @@
           },
           {
             "path": "src/proactive-messages-server.mjs",
-            "sha256": "189feb34ca7ef671c1b835238b85b0453fa9e5a17c2955736fc0b55f13b50649",
-            "bytes": 14946
+            "sha256": "f5787c2149a7dd54aa4f0430d551fa6d622d1ce755f59f5dfacea1ea70cfe73e",
+            "bytes": 15308
           },
           {
             "path": "src/proactive-messages-adapter.mjs",
-            "sha256": "adb2d3f079a7c8f98fb86d8a918fcc91619ba819cc5d91c7418d887ca19e2d9a",
-            "bytes": 3267
+            "sha256": "63249af3f9e32be6061679225d99a4384f3cd2c80d69aa4eaaae8b9dd0aa49aa",
+            "bytes": 3234
           },
           {
             "path": "src/background-download-client.mjs",
@@ -3163,9 +3163,9 @@
       "category": "misc",
       "iconUrl": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artwork/agent-covers/gacha-forge.png",
       "artifact": {
-        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/gacha-forge-1.29.2.zip",
-        "sha256": "5e7efc4758aefa9ea25f61eb3bf3795f4c270f4107ce759365ad5b0780275c3c",
-        "bytes": 9996431
+        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/gacha-forge-1.29.4.zip",
+        "sha256": "0a93b39524294e9491355b690998ca00098b8cf31ce649ebaadd13cac3232b95",
+        "bytes": 10002372
       },
       "documentationUrl": "https://github.com/Pasta-Devs/Marinara-Agents/blob/main/packages/gacha-forge/README.md"
     },
@@ -3174,8 +3174,8 @@
         "schemaVersion": 1,
         "id": "haptic",
         "name": "Haptic Feedback",
-        "version": "1.0.6",
-        "description": "Controls connected intimate toys to match what happens in the story. Needs Intiface Central running on your computer, with your toy connected there first. Add as both a Command and an Agent in Chat Settings → Agents → Commands/Misc Agents for Conversation, Roleplay, and Game modes.",
+        "version": "1.0.7",
+        "description": "Controls connected intimate toys to match what happens in the story. Needs Intiface Central running on your computer, with your toy connected there first. Add as both a command and an agent in Chat settings → Agents → Commands/Misc agents for Conversation, Roleplay, and Game modes.",
         "engine": {
           "min": "2.4.3",
           "maxExclusive": "4.0.0"
@@ -3205,8 +3205,8 @@
       "category": "misc",
       "iconUrl": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artwork/agent-covers/haptic.png",
       "artifact": {
-        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/haptic-1.0.6.zip",
-        "sha256": "21fa46308714c7beeb3fedfca6f3269c2d7708efd43e0040173b61d0adc0bc61",
+        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/haptic-1.0.7.zip",
+        "sha256": "14723c8cacd29baacaaf33ea16961567cd88d4064f9e508dd9d11f7b219f245e",
         "bytes": 1946
       },
       "documentationUrl": "https://github.com/Pasta-Devs/Marinara-Engine/blob/staging/docs/agents/built-in-agents.md#haptic-feedback"
@@ -3216,8 +3216,8 @@
         "schemaVersion": 1,
         "id": "illustrator",
         "name": "Illustrator",
-        "version": "1.0.4",
-        "description": "Creates images and videos, with optional automatic scene backgrounds for Roleplay location changes. Add as both a Command and an Agent in Chat Settings → Agents → Commands/Misc Agents/Illustrator for Conversation, Roleplay, and Game modes.",
+        "version": "1.0.5",
+        "description": "Creates images and videos, with optional automatic scene backgrounds for Roleplay location changes. Add as both a command and an agent in Chat settings → Agents → Commands/Misc agents/Illustrator for Conversation, Roleplay, and Game modes.",
         "engine": {
           "min": "2.3.3",
           "maxExclusive": "4.0.0"
@@ -3231,7 +3231,7 @@
         "files": [
           {
             "path": "agents.json",
-            "sha256": "080bd63f250ec1c49cd3d698f62eaed240f0dd0cb57f13c3c8bca001be5b4413",
+            "sha256": "bf6794088b0d8eebd4e8669629b454f578580dcf4a856749eb9d63aa8b44d939",
             "bytes": 14845
           }
         ],
@@ -3247,9 +3247,9 @@
       "category": "misc",
       "iconUrl": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artwork/agent-covers/illustrator.png",
       "artifact": {
-        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/illustrator-1.0.4.zip",
-        "sha256": "d9d11c5edc32fb31206b2b43514aaa2c888697f205f1a4a33d19a2facbf3d529",
-        "bytes": 3173
+        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/illustrator-1.0.5.zip",
+        "sha256": "798a0db9452fa4f057a646e9cb7401c234d6bfb38e833c2dbe777d82fc32b8ea",
+        "bytes": 3172
       },
       "documentationUrl": "https://github.com/Pasta-Devs/Marinara-Engine/blob/staging/docs/agents/built-in-agents.md#illustrator"
     },
@@ -3258,8 +3258,8 @@
         "schemaVersion": 1,
         "id": "html",
         "name": "Immersive HTML",
-        "version": "1.0.3",
-        "description": "Adds HTML/CSS/JS visual effects to AI messages. Add the Agent in Chat Settings → Agents → Misc Agents for Roleplay mode.",
+        "version": "1.0.4",
+        "description": "Adds HTML/CSS/JS visual effects to AI messages. Add the agent in Chat settings → Agents → Misc agents for Roleplay mode.",
         "engine": {
           "min": "2.3.0",
           "maxExclusive": "4.0.0"
@@ -3289,9 +3289,9 @@
       "category": "misc",
       "iconUrl": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artwork/agent-covers/html.png",
       "artifact": {
-        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/html-1.0.3.zip",
-        "sha256": "3d4ba384cb25e051525d31f352c32f4bd4fa37d299f2b18c3091b78e5f29fbce",
-        "bytes": 1569
+        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/html-1.0.4.zip",
+        "sha256": "2e2bdbb05954a9d6abb4363fc12db4f598e698a658100d65b03392b974025357",
+        "bytes": 1573
       },
       "documentationUrl": "https://github.com/Pasta-Devs/Marinara-Engine/blob/staging/docs/agents/built-in-agents.md#immersive-html"
     },
@@ -3300,8 +3300,8 @@
         "schemaVersion": 2,
         "id": "inventory-tracker",
         "name": "Inventory Tracker",
-        "version": "1.3.1",
-        "description": "Keeps track of your money, gear, and what you're carrying. Add the Agent in Chat Settings → Agents → Tracker Agents for Roleplay mode.",
+        "version": "1.3.2",
+        "description": "Keeps track of your money, gear, and what you're carrying. Add the agent in Chat settings → Agents → Tracker agents for Roleplay mode.",
         "engine": {
           "min": "2.5.3",
           "maxExclusive": "4.0.0"
@@ -3315,7 +3315,7 @@
         "files": [
           {
             "path": "agents.json",
-            "sha256": "926b89f08ea30cd4939a4e6e7157b163fdff7fc4fc9447f90e42ac2a8edac408",
+            "sha256": "67fb2be1a8e2317e13e3dbf224d327fffbe9316b250f3ee7c02564e8f0113cd0",
             "bytes": 3536
           }
         ],
@@ -3339,9 +3339,9 @@
       "category": "tracker",
       "iconUrl": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artwork/agent-covers/inventory-tracker.png",
       "artifact": {
-        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/inventory-tracker-1.3.1.zip",
-        "sha256": "5815763ce5a5e255582ae6b13ee0361393179aa5fd0c5f6f9fb01c247fc33ab8",
-        "bytes": 2182
+        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/inventory-tracker-1.3.2.zip",
+        "sha256": "6d092be98441d9ab1ebf02236cc791283ce0b79efea02253e10bcd3ebfa5c84e",
+        "bytes": 2188
       },
       "documentationUrl": "https://github.com/Pasta-Devs/Marinara-Engine/blob/staging/docs/agents/built-in-agents.md#inventory-tracker"
     },
@@ -3350,8 +3350,8 @@
         "schemaVersion": 1,
         "id": "knowledge-retrieval",
         "name": "Knowledge Retrieval",
-        "version": "1.0.4",
-        "description": "Finds what matters for the current scene in your lorebooks and gives the AI a short summary of it. Add the Agent in Chat Settings → Agents → Writer Agents for Roleplay mode.",
+        "version": "1.0.5",
+        "description": "Finds what matters for the current scene in your lorebooks and gives the AI a short summary of it. Add the agent in Chat settings → Agents → Writer agents for Roleplay mode.",
         "engine": {
           "min": "2.3.0",
           "maxExclusive": "4.0.0"
@@ -3381,9 +3381,9 @@
       "category": "writer",
       "iconUrl": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artwork/agent-covers/knowledge-retrieval.png",
       "artifact": {
-        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/knowledge-retrieval-1.0.4.zip",
-        "sha256": "e0121d6ed27128ca999504cb0ed31e4e2b7557e2dcff7b9446eaeb73735d9e50",
-        "bytes": 1368
+        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/knowledge-retrieval-1.0.5.zip",
+        "sha256": "482c2acfcd20f783b1b97bc16e071c1ff6d81f14fc1e42b0fa41ffc32146d040",
+        "bytes": 1369
       },
       "documentationUrl": "https://github.com/Pasta-Devs/Marinara-Engine/blob/staging/docs/agents/built-in-agents.md#knowledge-retrieval"
     },
@@ -3392,8 +3392,8 @@
         "schemaVersion": 1,
         "id": "knowledge-router",
         "name": "Knowledge Router",
-        "version": "1.0.4",
-        "description": "A cheaper Knowledge Retrieval: picks the lorebook entries that fit the scene and gives them to the AI as they are. Works best with big lorebooks whose entries have short descriptions. Add the Agent in Chat Settings → Agents → Writer Agents for Roleplay mode.",
+        "version": "1.0.5",
+        "description": "A cheaper Knowledge Retrieval: picks the lorebook entries that fit the scene and gives them to the AI as they are. Works best with big lorebooks whose entries have short descriptions. Add the agent in Chat settings → Agents → Writer agents for Roleplay mode.",
         "engine": {
           "min": "2.3.0",
           "maxExclusive": "4.0.0"
@@ -3423,9 +3423,9 @@
       "category": "writer",
       "iconUrl": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artwork/agent-covers/knowledge-router.png",
       "artifact": {
-        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/knowledge-router-1.0.4.zip",
-        "sha256": "49b41722c402c91dbfe776f3e87ec8022de0a4553ea2b421d7191dde72a08921",
-        "bytes": 1446
+        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/knowledge-router-1.0.5.zip",
+        "sha256": "ba00a9dcfcb4610ddb13350b0d4427d09425c8891e96b89fb300b028b969345f",
+        "bytes": 1447
       },
       "documentationUrl": "https://github.com/Pasta-Devs/Marinara-Engine/blob/staging/docs/agents/built-in-agents.md#knowledge-router"
     },
@@ -3442,8 +3442,8 @@
         },
         "id": "uno",
         "name": "Last Card",
-        "version": "1.1.0",
-        "description": "Play Last Card with Conversation characters: match the color or the number and empty your hand first. Install to use /lastcard manually in any Conversation chat. Add under Chat Settings → Agents → Commands only to let characters initiate it.",
+        "version": "1.1.1",
+        "description": "Play Last Card with Conversation characters: match the color or the number and empty your hand first. Install to use /lastcard manually in any Conversation chat. Add under Chat settings → Agents → Commands only to let characters initiate it.",
         "engine": {
           "min": "2.3.0",
           "maxExclusive": "4.0.0"
@@ -3473,7 +3473,7 @@
         "files": [
           {
             "path": "agents.json",
-            "sha256": "b51541391f555f2b10b77041cc30afa8cff40e8e0ea7fcc1cfb62cff02e6315c",
+            "sha256": "a5a5bf50e13eef56e4891547c8829b8a89bd4dec7ef35b73a42ff6c919c01051",
             "bytes": 627
           },
           {
@@ -3504,8 +3504,8 @@
       "category": "misc",
       "iconUrl": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artwork/agent-covers/uno.png",
       "artifact": {
-        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/uno-1.1.0.zip",
-        "sha256": "b81034e487e1ba53d663732c20700ce9c38393d924e5e6ef44a8f82b53dbb1d9",
+        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/uno-1.1.1.zip",
+        "sha256": "2f35c5dedf01ce0322aff6fb5352c5b467279af035e1a40a9a82b5cab679dd4f",
         "bytes": 543562
       },
       "documentationUrl": "https://github.com/Pasta-Devs/Marinara-Agents#uno"
@@ -3523,8 +3523,8 @@
         },
         "id": "long-term-memory",
         "name": "Long-Term Memory",
-        "version": "1.8.6",
-        "description": "Remembers important things from your chats, characters, and lorebooks, and brings them back when they matter. Enable it per chat from Chat Settings → Agents → Long-Term Memory. In Roleplay and Game, you can also add it from Chat Settings → Agents → Misc Agents.",
+        "version": "1.8.8",
+        "description": "Remembers important things from your chats, characters, and lorebooks, and brings them back when they matter. Enable it per chat from Chat settings → Agents → Long-Term Memory. In Roleplay and Game, you can also add it from Chat settings → Agents → Misc agents.",
         "engine": {
           "min": "2.5.3",
           "maxExclusive": "4.0.0"
@@ -3591,18 +3591,18 @@
           },
           {
             "path": "server.mjs",
-            "sha256": "5a30a4aed160cb5491e8c6d98327be9894bab7e741fad45b78ff1e6e43f85fb6",
-            "bytes": 620161
+            "sha256": "7928d1463688c43aabda019fe6bc89023ec003b79d66321afef56f5663019748",
+            "bytes": 620859
           },
           {
             "path": "phone-server.js",
-            "sha256": "c50aee7249c99e0743ac5287b5aea6d05f60ae09996d32ccf3f531c43c7d2666",
-            "bytes": 1086374
+            "sha256": "16aa14a89d1a67eecd68354c0f89be3e9ebb75d5258dd819cf15616fa49e5616",
+            "bytes": 1087072
           },
           {
             "path": "client.js",
-            "sha256": "c1c46e3a805cc48383c8b408eb564aebf6515c54d81d5e211d9edeca83b0c2af",
-            "bytes": 1232692
+            "sha256": "87cc3046bbb1d3cc895b637799b9f1fdeb6a25d8f2ff67c80f9a34426af0ccc0",
+            "bytes": 1229409
           },
           {
             "path": "assets/onboarding/activity-log-small.webp",
@@ -3761,9 +3761,9 @@
       "category": "misc",
       "iconUrl": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artwork/agent-covers/long-term-memory.png",
       "artifact": {
-        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/long-term-memory-1.8.6.zip",
-        "sha256": "180f6e24993d4a6bfbd05a2c344facc5409fe1d1503d4aaa39dfbaa11bf1f205",
-        "bytes": 4826816
+        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/long-term-memory-1.8.8.zip",
+        "sha256": "97546284ed5afad5737105a6fad85bcf9a91cdc0ceaa69e3b6604199c7a0fe7e",
+        "bytes": 4824929
       },
       "documentationUrl": "https://github.com/Pasta-Devs/Marinara-Agents#long-term-memory"
     },
@@ -3772,8 +3772,8 @@
         "schemaVersion": 1,
         "id": "lorebook-keeper",
         "name": "Lorebook Keeper",
-        "version": "1.0.6",
-        "description": "Saves important story facts, characters, places, and world changes to the chat's lorebook as you play. Add the Agent in Chat Settings → Agents → Misc Agents/Lorebook Keeper for Roleplay and Game modes.",
+        "version": "1.0.7",
+        "description": "Saves important story facts, characters, places, and world changes to the chat's lorebook as you play. Add the agent in Chat settings → Agents → Misc agents/Lorebook Keeper for Roleplay and Game modes.",
         "engine": {
           "min": "2.4.4",
           "maxExclusive": "4.0.0"
@@ -3803,9 +3803,9 @@
       "category": "misc",
       "iconUrl": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artwork/agent-covers/lorebook-keeper.png",
       "artifact": {
-        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/lorebook-keeper-1.0.6.zip",
-        "sha256": "22133154155984d5639014709db53609fe4e0240cfe42e3794fd6e262617fe36",
-        "bytes": 2202
+        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/lorebook-keeper-1.0.7.zip",
+        "sha256": "4377c5616820878c2cbdc8dce4f07dc742efa6fec74cceabfc079ddf971cab05",
+        "bytes": 2203
       },
       "documentationUrl": "https://github.com/Pasta-Devs/Marinara-Engine/blob/staging/docs/agents/built-in-agents.md#lorebook-keeper"
     },
@@ -3822,8 +3822,8 @@
         },
         "id": "memory-nag",
         "name": "Memory Nag",
-        "version": "1.3.1",
-        "description": "Remembers loose ends from your roleplay, like promises and open questions, and reminds the AI when they matter. Add the Agent in Chat Settings → Agents → Tracker Agents for Roleplay mode. Once active, configure it in its standalone Memory Nag section.",
+        "version": "1.3.2",
+        "description": "Remembers loose ends from your roleplay, like promises and open questions, and reminds the AI when they matter. Add the agent in Chat settings → Agents → Tracker agents for Roleplay mode. Once active, configure it in its standalone Memory Nag section.",
         "engine": {
           "min": "2.4.4",
           "maxExclusive": "4.0.0"
@@ -3862,8 +3862,8 @@
           },
           {
             "path": "client.js",
-            "sha256": "52979b82c95428f993bd282b124d9df4a7983c90dea3b1cd4f9c8482879fd1d9",
-            "bytes": 147980
+            "sha256": "a7cb5f11dc05466481cd5e33b3904834ba94026c2137b876cf56a4ce91248e5b",
+            "bytes": 148005
           }
         ],
         "permissions": [
@@ -3879,9 +3879,9 @@
       "category": "tracker",
       "iconUrl": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artwork/agent-covers/memory-nag.png",
       "artifact": {
-        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/memory-nag-1.3.1.zip",
-        "sha256": "9204cbe68cb8c42b929da4a2c41f05f341acb92cd57fc2a2cd21d0f9f7ef2385",
-        "bytes": 205329
+        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/memory-nag-1.3.2.zip",
+        "sha256": "92af2089d5691dfc51b6dbe012228c3e774e85867bf78acf81da0da2bf61d1f5",
+        "bytes": 205354
       },
       "documentationUrl": "https://github.com/Pasta-Devs/Marinara-Agents#memory-nag"
     },
@@ -3890,8 +3890,8 @@
         "schemaVersion": 1,
         "id": "spotify",
         "name": "Music DJ",
-        "version": "1.0.4",
-        "description": "Plays music that fits the mood of the story, from Spotify, YouTube, or your own Game Assets music. Enable the music player in Settings → General. Add both as a Command and an Agent in Chat Settings → Agents → Commands/Misc Agents/Music DJ for Conversation, Roleplay, and Game modes.",
+        "version": "1.0.5",
+        "description": "Plays music that fits the mood of the story, from Spotify, YouTube, or your own game assets music. Enable the music player in Settings → General. Add both as a command and an agent in Chat settings → Agents → Commands/Misc agents/Music DJ for Conversation, Roleplay, and Game modes.",
         "engine": {
           "min": "2.3.0",
           "maxExclusive": "4.0.0"
@@ -3905,7 +3905,7 @@
         "files": [
           {
             "path": "agents.json",
-            "sha256": "017bdb280510c2d64e3bea2b45f185b1e79daaca7daa55c413b7b55ed6c22c19",
+            "sha256": "caaafe21b88855b911b97d9d4729aa06211eaee8c7dea1a9fbbc5e9f1f7ce5c0",
             "bytes": 8294
           }
         ],
@@ -3921,9 +3921,9 @@
       "category": "misc",
       "iconUrl": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artwork/agent-covers/spotify.png",
       "artifact": {
-        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/spotify-1.0.4.zip",
-        "sha256": "1256d971457b1ca9ae8744459ec9a851f68a87ed1241b7cbb63e1f068d1999dd",
-        "bytes": 3000
+        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/spotify-1.0.5.zip",
+        "sha256": "e5c93de2aafb28b61d7a76061433bbe33df02fe07fea82e704c5ebabe0e68d5c",
+        "bytes": 3002
       },
       "documentationUrl": "https://github.com/Pasta-Devs/Marinara-Engine/blob/staging/docs/agents/built-in-agents.md#music-dj"
     },
@@ -3932,8 +3932,8 @@
         "schemaVersion": 1,
         "id": "director",
         "name": "Narrative Director",
-        "version": "1.0.3",
-        "description": "Gives the story a push in a new direction when you ask for it. Add the Agent in Chat Settings → Agents → Writer Agents for Roleplay mode.",
+        "version": "1.0.4",
+        "description": "Gives the story a push in a new direction when you ask for it. Add the agent in Chat settings → Agents → Writer agents for Roleplay mode.",
         "engine": {
           "min": "2.3.0",
           "maxExclusive": "4.0.0"
@@ -3947,7 +3947,7 @@
         "files": [
           {
             "path": "agents.json",
-            "sha256": "2b12d574eb46695f047173340f000f02752c45a3b1f9fe8f1fe20fb4c2fd30d8",
+            "sha256": "db10075bb3ef2a91a10e142b80f067c7a4f367f223146296c285480e8c909ea8",
             "bytes": 1559
           }
         ],
@@ -3963,8 +3963,8 @@
       "category": "writer",
       "iconUrl": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artwork/agent-covers/director.png",
       "artifact": {
-        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/director-1.0.3.zip",
-        "sha256": "3e364ccdad2360f5663bc659c21647372b39463eeae99b81203c82174ccab838",
+        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/director-1.0.4.zip",
+        "sha256": "bc455bff41d1ce0a7b956502acc74e4b8eaf98d55faa736b00ba6048ecccb4b2",
         "bytes": 1415
       },
       "documentationUrl": "https://github.com/Pasta-Devs/Marinara-Engine/blob/staging/docs/agents/built-in-agents.md#narrative-director"
@@ -3982,7 +3982,7 @@
         },
         "id": "noodle",
         "name": "Noodle",
-        "version": "1.8.1",
+        "version": "1.8.3",
         "description": "A pretend social network where your characters post, share photos, and talk about your chats. Install it, restart Marinara Engine when prompted, then open Home → Noodle.",
         "localizations": {
           "de": {
@@ -4037,7 +4037,7 @@
           "homeWidgets": [
             {
               "id": "latest-posts",
-              "label": "Latest Posts",
+              "label": "Latest posts",
               "description": "The newest twenty posts on Noodle",
               "size": "large",
               "icon": "sparkles",
@@ -4047,7 +4047,7 @@
             },
             {
               "id": "latest-posts-compact",
-              "label": "Noodle Snapshot",
+              "label": "Noodle snapshot",
               "description": "A compact view of recent Noodle posts",
               "size": "compact",
               "icon": "message",
@@ -4065,13 +4065,13 @@
           },
           {
             "path": "server.mjs",
-            "sha256": "293c9b8138f7473b004657d730a01e9a7434486ed801ddf175a38613e961aae5",
-            "bytes": 533756
+            "sha256": "88aefbc5ce7d9a79716bcba88638559697940a7ce770cd5e5739ec70da621f61",
+            "bytes": 534302
           },
           {
             "path": "client.js",
-            "sha256": "71874344925c55807086997349ba2cdcad33c6cf55c8162f38ccfc67438cf038",
-            "bytes": 724899
+            "sha256": "40941f74d0a9d7b4b7464d609dde8296cce2b358cd5bc7680858b761fac2af62",
+            "bytes": 725107
           },
           {
             "path": "noodle-klusek.png",
@@ -4092,9 +4092,9 @@
       "category": "misc",
       "iconUrl": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artwork/agent-covers/noodle.png",
       "artifact": {
-        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/noodle-1.8.1.zip",
-        "sha256": "7fa2dbfb5c2a561542be51a1579f0e8b8b848d81dd43165a65273bc11e0e6f9c",
-        "bytes": 1291400
+        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/noodle-1.8.3.zip",
+        "sha256": "316dd784fcf1e07b99eb6143214b68c1a4cbaae7f345515162176aab2d187967",
+        "bytes": 1292154
       },
       "documentationUrl": "https://github.com/Pasta-Devs/Marinara-Agents/blob/main/packages/noodle/README.md"
     },
@@ -4230,7 +4230,7 @@
         },
         "id": "otome-forge",
         "name": "Otome Hearth",
-        "version": "0.92.2",
+        "version": "0.94.0",
         "description": "An otome game in its own Home tab, made from your own characters: love interests who remember what you chose, their messages to you, dates and mini-games, and wishes for outfits and memories paid for only with Starlight you earn. Install it, restart Marinara Engine when prompted, then open Home → Otome Hearth.",
         "engine": {
           "min": "2.5.1",
@@ -4289,18 +4289,18 @@
           },
           {
             "path": "server.mjs",
-            "sha256": "7df830f417e1212d6b9dea3458cfb002a645be9a2cc08cfeb51264056988eadb",
-            "bytes": 1069010
+            "sha256": "0dc23363f1d2c053b683d67cc4d411b3767f3bd21bfb64df6484b068a6d0eccc",
+            "bytes": 1083155
           },
           {
             "path": "phone-server.js",
-            "sha256": "ca934a7a632a31f643287af7516dccc3543a00cf0af6df071891910db6846771",
-            "bytes": 1554000
+            "sha256": "c75499f5f41ffd48a3162ecf4a6bdc9fde69910906ced58d204b5f289d14cf31",
+            "bytes": 1568327
           },
           {
             "path": "client.js",
-            "sha256": "4be73d29ea68bc6ef8bf2e599583e12964a6e7448c250be288320e2898b6894a",
-            "bytes": 1865298
+            "sha256": "69452ecd6807049c2e5480ad1ba0195089c30163b27222f78d340fb502d5efe6",
+            "bytes": 1871167
           },
           {
             "path": "otome-hearth-icon.png",
@@ -4429,9 +4429,9 @@
       "category": "misc",
       "iconUrl": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artwork/agent-covers/otome-forge.png",
       "artifact": {
-        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/otome-forge-0.92.2.zip",
-        "sha256": "5e3de59abd9eab6d191f49cdf37c70d760aadd5048c74f265d025f6b37d116e9",
-        "bytes": 5560854
+        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/otome-forge-0.94.0.zip",
+        "sha256": "840a3651d05d2ab1eb587aeb0351c3714a87cea90b5f68b744729a86bae58049",
+        "bytes": 5595195
       },
       "documentationUrl": "https://github.com/Pasta-Devs/Marinara-Agents/blob/main/packages/otome-forge/README.md"
     },
@@ -4440,8 +4440,8 @@
         "schemaVersion": 2,
         "id": "persona-stats",
         "name": "Persona Stats",
-        "version": "1.2.2",
-        "description": "Tracks your persona's status bars and current condition, and optionally RPG pools, outfit and custom fields, as the story goes on. Add the Agent in Chat Settings → Agents → Tracker Agents for Roleplay mode.",
+        "version": "1.2.3",
+        "description": "Tracks your persona's status bars and current condition, and optionally RPG pools, outfit and custom fields, as the story goes on. Add the agent in Chat settings → Agents → Tracker agents for Roleplay mode.",
         "engine": {
           "min": "2.5.3",
           "maxExclusive": "4.0.0"
@@ -4455,7 +4455,7 @@
         "files": [
           {
             "path": "agents.json",
-            "sha256": "1b409fa5ddf6f6379df5a56fece54acf2ffe3621b14542ca3981a9e068141c10",
+            "sha256": "8a1b260085d3243b971fa49bd2609a0e083432e336f167a8c9a99de2badf0bda",
             "bytes": 3359
           }
         ],
@@ -4479,9 +4479,9 @@
       "category": "tracker",
       "iconUrl": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artwork/agent-covers/persona-stats.png",
       "artifact": {
-        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/persona-stats-1.2.2.zip",
-        "sha256": "3461b5300cd8aebafda856ece35fd7734be85ab239e293ffe7c94afb7f390acf",
-        "bytes": 2295
+        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/persona-stats-1.2.3.zip",
+        "sha256": "5842335a1323437d418f54e99af554b58052a280423107ecae5c29fdbd1c3e94",
+        "bytes": 2299
       },
       "documentationUrl": "https://github.com/Pasta-Devs/Marinara-Engine/blob/staging/docs/agents/built-in-agents.md#persona-stats"
     },
@@ -4498,8 +4498,8 @@
         },
         "id": "poker",
         "name": "Poker",
-        "version": "1.0.10",
-        "description": "Play Texas Hold’em Poker with Conversation characters. Install to use /poker manually in any Conversation chat. Add under Chat Settings → Agents → Commands only to let characters initiate it.",
+        "version": "1.0.11",
+        "description": "Play Texas Hold’em Poker with Conversation characters. Install to use /poker manually in any Conversation chat. Add under Chat settings → Agents → Commands only to let characters initiate it.",
         "engine": {
           "min": "2.3.0",
           "maxExclusive": "4.0.0"
@@ -4531,7 +4531,7 @@
         "files": [
           {
             "path": "agents.json",
-            "sha256": "b747c803dd3bd6dad070ecf6d1245ffc1102b427046c9f6288991508427c6d0e",
+            "sha256": "cf4b37532dbbd6da5bdd517b0d0367fb1245f01818371e4a3f1e4a7be1078453",
             "bytes": 577
           },
           {
@@ -4546,8 +4546,8 @@
           },
           {
             "path": "client.js",
-            "sha256": "2f925168ae7f70c058b9afafc704217304736b1f6189890d5368e268f20677d5",
-            "bytes": 37266
+            "sha256": "b3baeb39d375843ae2c01304b34e40cab0960bf70d889d5135d9b20bf7236b3a",
+            "bytes": 37291
           }
         ],
         "permissions": [
@@ -4562,9 +4562,9 @@
       "category": "misc",
       "iconUrl": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artwork/agent-covers/poker.png",
       "artifact": {
-        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/poker-1.0.10.zip",
-        "sha256": "5490be5957eda45ee3ed37ccf8e8c097eb37fff2c1c79c0364e602c54eae48a6",
-        "bytes": 543737
+        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/poker-1.0.11.zip",
+        "sha256": "7fa8952267decab780f371269f5263faa293ae8fafe505f0dd2e708bfd0b636d",
+        "bytes": 543762
       },
       "documentationUrl": "https://github.com/Pasta-Devs/Marinara-Agents#poker"
     },
@@ -4581,8 +4581,8 @@
         },
         "id": "procedural-music",
         "name": "Procedural Music",
-        "version": "0.1.0",
-        "description": "A music player that composes its own soundtrack instead of playing files. Music DJ picks its mood, energy, tension, tempo, mode and palette, and Game Mode moves it through combat and calm scenes; every chat gets its own seeded melody. Enable the music player in Settings → General and choose Procedural as the music source. Add Music DJ as a Command and an Agent in Chat Settings → Agents → Commands/Misc Agents/Music DJ to let it pick the mood for Conversation, Roleplay, and Game modes.",
+        "version": "0.1.1",
+        "description": "A music player that composes its own soundtrack instead of playing files. Music DJ picks its mood, energy, tension, tempo, mode and palette, and Game mode moves it through combat and calm scenes; every chat gets its own seeded melody. Enable the music player in Settings → General and choose Procedural as the music source. Add Music DJ as a command and an agent in Chat settings → Agents → Commands/Misc agents/Music DJ to let it pick the mood for Conversation, Roleplay, and Game modes.",
         "engine": {
           "min": "2.5.3",
           "maxExclusive": "4.0.0"
@@ -4597,12 +4597,12 @@
         "files": [
           {
             "path": "agents.json",
-            "sha256": "a4735a4a6e9812fab3537f913f635244020ae73b3bbaa32effc4cc07fae53bc7",
+            "sha256": "8a9c794462c596bd727218af841211685293c04cb7678efad356bf83b6a929ec",
             "bytes": 956
           },
           {
             "path": "client.js",
-            "sha256": "7a217e1086b120200b2b29fcde7d30cae71813855ce28911832e040672774c9a",
+            "sha256": "878bb66d4bc707a7654879b0d5473951bc7c7096fd86197b77da2fb21b471862",
             "bytes": 26491
           }
         ],
@@ -4614,8 +4614,8 @@
       "category": "misc",
       "iconUrl": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artwork/agent-covers/procedural-music.png",
       "artifact": {
-        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/procedural-music-0.1.0.zip",
-        "sha256": "6271638900fa4395aef9c320676ac967b443ad3f84f29fefb7c1246cf5bd9103",
+        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/procedural-music-0.1.1.zip",
+        "sha256": "6bc05b2bcbf541eb2945f7d8b1cdbae85c7d315c0f57be8d7c4ade06ef0312e9",
         "bytes": 29103
       },
       "documentationUrl": "https://github.com/Pasta-Devs/Marinara-Agents/blob/main/packages/procedural-music/README.md"
@@ -4625,8 +4625,8 @@
         "schemaVersion": 1,
         "id": "prose-guardian",
         "name": "Prose Guardian",
-        "version": "1.0.3",
-        "description": "Removes banned words, repetition, and unwanted writing habits from AI messages without changing what they say. Add the Agent in Chat Settings → Agents → Writer Agents for Roleplay mode.",
+        "version": "1.0.4",
+        "description": "Removes banned words, repetition, and unwanted writing habits from AI messages without changing what they say. Add the agent in Chat settings → Agents → Writer agents for Roleplay mode.",
         "engine": {
           "min": "2.3.0",
           "maxExclusive": "4.0.0"
@@ -4656,9 +4656,9 @@
       "category": "writer",
       "iconUrl": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artwork/agent-covers/prose-guardian.png",
       "artifact": {
-        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/prose-guardian-1.0.3.zip",
-        "sha256": "3cc07250d28a1d902c1f09a00f7007e987f5e5c2bdcbaad3ead0f6ab55d867d9",
-        "bytes": 1517
+        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/prose-guardian-1.0.4.zip",
+        "sha256": "b30edd9e85cffbdb7d3d7154d315714908044ce13ca564730e950a2fe7e0b5c3",
+        "bytes": 1518
       },
       "documentationUrl": "https://github.com/Pasta-Devs/Marinara-Engine/blob/staging/docs/agents/built-in-agents.md#prose-guardian"
     },
@@ -4675,8 +4675,8 @@
         },
         "id": "quartermaster",
         "name": "Quartermaster",
-        "version": "0.3.9",
-        "description": "An RPG character sheet and inventory for Roleplay: equip gear around your persona's portrait, save outfits, get AI art for items, and let it keep everything in step with the story. Add the Agent in Chat Settings → Agents → Tracker Agents for Roleplay mode.",
+        "version": "0.4.1",
+        "description": "An RPG character sheet and inventory for Roleplay: equip gear around your persona's portrait, save outfits, get AI art for items, and let it keep everything in step with the story. Add the agent in Chat settings → Agents → Tracker agents for Roleplay mode.",
         "engine": {
           "min": "2.5.3",
           "maxExclusive": "4.0.0"
@@ -4704,18 +4704,18 @@
           },
           {
             "path": "client.js",
-            "sha256": "95aabe14b2f7a79a68d1ef64de18225947b2e6392e3032dc5588d5850e1b3b0e",
-            "bytes": 364135
+            "sha256": "22bfc02a8963152cf61dbbfe32609a64eaa2a1bf24e1907d2b88a1a4b46c3ffe",
+            "bytes": 387255
           },
           {
             "path": "server.mjs",
-            "sha256": "b412827cbff67a4f4df9a0da15acbff743c25ffe676b79072590ce05db27a9ef",
-            "bytes": 175606
+            "sha256": "58219ca6106465d72557d1e2e760c97dc50b3e5c0713793899eb24278c644cd2",
+            "bytes": 177116
           },
           {
             "path": "phone-server.js",
-            "sha256": "8b7ab8d5e559bc912d2109bdfae13bd14e120c09d30591853021edc91506899b",
-            "bytes": 61528
+            "sha256": "484b88df7066199f3f09e2575b4312feabf98ba523c84e807d78b9cca1536ceb",
+            "bytes": 61919
           },
           {
             "path": "icons/armor_legs.webp",
@@ -4842,9 +4842,9 @@
       "iconUrl": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artwork/agent-covers/quartermaster.png",
       "documentationUrl": "https://github.com/Pasta-Devs/Marinara-Agents/blob/main/packages/quartermaster/README.md",
       "artifact": {
-        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/quartermaster-0.3.9.zip",
-        "sha256": "271289c0d11d997e938ca087c7b8bfe5d4236598ef747b255371347e7841e6b5",
-        "bytes": 646102
+        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/quartermaster-0.4.1.zip",
+        "sha256": "a104f021c8cc0a7e91ae5834fe313f5d4e9902d2274a9b1e8494a368c7b1a9cf",
+        "bytes": 671123
       }
     },
     {
@@ -4852,8 +4852,8 @@
         "schemaVersion": 1,
         "id": "quest",
         "name": "Quest Tracker",
-        "version": "1.0.5",
-        "description": "Keeps track of your quests, their goals, and their rewards. Add the Agent in Chat Settings → Agents → Tracker Agents for Roleplay mode.",
+        "version": "1.0.6",
+        "description": "Keeps track of your quests, their goals, and their rewards. Add the agent in Chat settings → Agents → Tracker agents for Roleplay mode.",
         "engine": {
           "min": "2.3.0",
           "maxExclusive": "4.0.0"
@@ -4867,7 +4867,7 @@
         "files": [
           {
             "path": "agents.json",
-            "sha256": "650723afef32f6b767be42882deca9b71db7d73b06e46574eeccab34216b57a5",
+            "sha256": "06322016cca0e9593148bf961cf7d2717e5aa8740d0021b6e661df9d0c7e14a5",
             "bytes": 10655
           }
         ],
@@ -4883,9 +4883,9 @@
       "category": "tracker",
       "iconUrl": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artwork/agent-covers/quest.png",
       "artifact": {
-        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/quest-1.0.5.zip",
-        "sha256": "d14d89a105a0f235c7b813366acccbd7049eb3b1ffd5b6815b691ec97225fa8e",
-        "bytes": 3000
+        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/quest-1.0.6.zip",
+        "sha256": "330a69ddce3c6e20a2c5aa4d98886f753459deffaf046e426ebecd4447cef6cd",
+        "bytes": 2996
       },
       "documentationUrl": "https://github.com/Pasta-Devs/Marinara-Engine/blob/staging/docs/agents/built-in-agents.md#quest-tracker"
     },
@@ -4902,8 +4902,8 @@
         },
         "id": "relationship-tracker",
         "name": "Relationship Tracker",
-        "version": "0.9.2",
-        "description": "Tracks how the characters and your persona feel about each other. Add the Agent in Chat Settings → Agents → Tracker Agents for Roleplay mode.",
+        "version": "0.9.3",
+        "description": "Tracks how the characters and your persona feel about each other. Add the agent in Chat settings → Agents → Tracker agents for Roleplay mode.",
         "engine": {
           "min": "2.4.4",
           "maxExclusive": "4.0.0"
@@ -4936,7 +4936,7 @@
           },
           {
             "path": "phone-server.js",
-            "sha256": "6496f2062dbfe4a06fa53e3282ccb901c3f0dd837e3049d47154624d78a83f9b",
+            "sha256": "aaa9c749fe4a455231e4717ac31c46768f32740c251960ea872342ae6798f7ad",
             "bytes": 79077
           },
           {
@@ -4961,7 +4961,7 @@
           },
           {
             "path": "history.mjs",
-            "sha256": "c6e9392359a61e2c253e89b1e37332ffcbf127303cb79ddbd3be89fec9f0d05a",
+            "sha256": "526af2d36c23af728bebd9e55a9499294d47bf27a7d5cdf0059636216f3a9e58",
             "bytes": 37712
           },
           {
@@ -4976,7 +4976,7 @@
           },
           {
             "path": "client.js",
-            "sha256": "2f0a4484185348791df20e3185367479785d3052efdf39b5e3cafe22a8e57632",
+            "sha256": "9fd1fa3ae0c0af7fd4587bce818d647b47262ffb1c2d9f0a6314c4a2841aeaa0",
             "bytes": 108721
           },
           {
@@ -5008,8 +5008,8 @@
       "category": "tracker",
       "iconUrl": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artwork/agent-covers/relationship-tracker.png",
       "artifact": {
-        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/relationship-tracker-0.9.2.zip",
-        "sha256": "5f0ec2b4a83058d5cc21297c2dbe25754cb69db77930396fad0c6de286a9479d",
+        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/relationship-tracker-0.9.3.zip",
+        "sha256": "480cc78a483188ba3667c0678b08597cea839446539dff0323cbf06d583a8362",
         "bytes": 347016
       },
       "documentationUrl": "https://github.com/Pasta-Devs/Marinara-Agents/blob/main/packages/relationship-tracker/README.md"
@@ -5027,8 +5027,8 @@
         },
         "id": "rock-paper-scissors",
         "name": "Rock-Paper-Scissors",
-        "version": "1.0.10",
-        "description": "Play Rock-Paper-Scissors with a Conversation character. Install to use /rps manually in any Conversation chat. Add under Chat Settings → Agents → Commands only to let characters initiate it.",
+        "version": "1.0.11",
+        "description": "Play Rock-Paper-Scissors with a Conversation character. Install to use /rps manually in any Conversation chat. Add under Chat settings → Agents → Commands only to let characters initiate it.",
         "engine": {
           "min": "2.3.0",
           "maxExclusive": "4.0.0"
@@ -5060,7 +5060,7 @@
         "files": [
           {
             "path": "agents.json",
-            "sha256": "4cd31bd6023c1c56b04e1bc1384c79a56725cfcecd22b99161a47c7a366470e3",
+            "sha256": "b195d9bbeced6b11d0a6f8dec508efe4b2b178e125363aab6d29badb96fa96bc",
             "bytes": 602
           },
           {
@@ -5075,8 +5075,8 @@
           },
           {
             "path": "client.js",
-            "sha256": "b37344cf8b536e3b1c822ee855a8991bfe8abe8f1779c5a3acc81cbf9024333e",
-            "bytes": 31208
+            "sha256": "9e4a7fe1eabfefd94d5cf16c281fdf27c7233ce46f63a5176c403208ec70bb52",
+            "bytes": 31233
           }
         ],
         "permissions": [
@@ -5091,9 +5091,9 @@
       "category": "misc",
       "iconUrl": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artwork/agent-covers/rock-paper-scissors.png",
       "artifact": {
-        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/rock-paper-scissors-1.0.10.zip",
-        "sha256": "d690a4319185096fee5366278e3a24db3b9e42b792505b5bef52e83ac3c18195",
-        "bytes": 503975
+        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/rock-paper-scissors-1.0.11.zip",
+        "sha256": "03f556666877f7bd3692882d04449af12f0842d56cae85da86887695f52360ba",
+        "bytes": 504000
       },
       "documentationUrl": "https://github.com/Pasta-Devs/Marinara-Agents#rock-paper-scissors"
     },
@@ -5110,7 +5110,7 @@
         },
         "id": "saucelings",
         "name": "Saucelings",
-        "version": "0.23.4",
+        "version": "0.23.6",
         "description": "A Tamagotchi-style pet in Home: pick a character to look after an egg, let their personality drive their care schedule, cover the gaps they miss, watch its sauce temperament shift, retire elders to a Menagerie, and let the caretaker find eggs of their own invention while you chat. Install it, restart Marinara Engine when prompted, then open Home → Saucelings.",
         "engine": {
           "min": "2.5.0",
@@ -5220,18 +5220,18 @@
           },
           {
             "path": "server.mjs",
-            "sha256": "3c1b6dcdaa256a1fb7e3fdd789956b9932c44a5a656c03488ccf2c4cd1f0bf83",
-            "bytes": 106526
+            "sha256": "9ed847689f9bc3b313641598124a261efb4b56840058d24b1d618c1d5a4b2be3",
+            "bytes": 107209
           },
           {
             "path": "phone-server.js",
-            "sha256": "e2cabbcb6772305645fcc85ffa9387ff645ba2b0aeb3e3388d9136174a673307",
-            "bytes": 109667
+            "sha256": "c9d6c619bb7ed82359a9ce0d1ad52e3fa214977f9be00a4766beff01b38543a4",
+            "bytes": 110350
           },
           {
             "path": "client.js",
-            "sha256": "72459ae6b57901922c49e68c64af6ce92be98927e2560b6e0eb60c70a0b31adb",
-            "bytes": 256459
+            "sha256": "965a700484cdfa7f00a8ad085a47fb5df307dd542a7445d2b56b3a66c47257eb",
+            "bytes": 256484
           },
           {
             "path": "saucelings-icon.png",
@@ -5490,9 +5490,9 @@
       "category": "misc",
       "iconUrl": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artwork/agent-covers/saucelings.png",
       "artifact": {
-        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/saucelings-0.23.4.zip",
-        "sha256": "eab787a2fc0760e341aaba6d8f83f3445723e0a89e4bb7ccb1f1bafaec7f89b0",
-        "bytes": 933971
+        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/saucelings-0.23.6.zip",
+        "sha256": "4f6839ac340e9fe33c775b1e1832e94f7c7b36035bf61b90ea6d6292593223cb",
+        "bytes": 935362
       },
       "documentationUrl": "https://github.com/Pasta-Devs/Marinara-Agents#saucelings"
     },
@@ -5509,8 +5509,8 @@
         },
         "id": "slurp2",
         "name": "Slurp",
-        "version": "0.7.1",
-        "description": "A private social app for your characters. Turn characters and personas into Creators, post public or locked photos, and watch a simulated audience follow, subscribe, unlock, comment, and message them. By default, it is tuned for an adult experience. Install it, restart Marinara Engine when prompted, then open Home → Slurp.",
+        "version": "0.7.4",
+        "description": "A private social app for your characters. Turn characters and personas into creators, post public or locked photos, and watch a simulated audience follow, subscribe, unlock, comment, and message them. By default, it is tuned for an adult experience. Install it, restart Marinara Engine when prompted, then open Home → Slurp.",
         "localizations": {
           "de": {
             "name": "Slurp",
@@ -5573,18 +5573,18 @@
         "files": [
           {
             "path": "agents.json",
-            "sha256": "a08668dbfcf82409d4fe9bae474c9f54b8fd81091bfae337cd994e686a7e631e",
+            "sha256": "b394e19428e41dac11aa99b0e021381196467549db5728bd509c2085cacdcc42",
             "bytes": 689
           },
           {
             "path": "server.mjs",
-            "sha256": "a7bd9db4b63f0c2c2160275bdeac637289a64feda25d5edafa4b45cc60bdbf08",
-            "bytes": 2174299
+            "sha256": "4a25df215a6a3b23ae8bf8e98739e8b4fd635452d37e275c09540b2f6517c23a",
+            "bytes": 2175049
           },
           {
             "path": "client.js",
-            "sha256": "67b6c7cb5228ce81c13d1d0aba8dcf7235f1ab0d2810285e463567384839bb6d",
-            "bytes": 3066836
+            "sha256": "54fbee29d4671fa830bd510905d3ed546216c9ebbe9cc02cc6ca250f993a8e64",
+            "bytes": 3068970
           },
           {
             "path": "slurp2-logo.png",
@@ -5608,18 +5608,18 @@
           },
           {
             "path": "src/engine/packages/client/src/slp/locales/de.json",
-            "sha256": "839740adf6f40da6b3a408f43245a5dbeecc08eb278816e96f651cefbf77018a",
-            "bytes": 248821
+            "sha256": "e8ea8d6953dfe26df94ad047912a18d0e1180fde142ce4ebe32b0999c56ebdf6",
+            "bytes": 249647
           },
           {
             "path": "src/engine/packages/client/src/slp/locales/ko.json",
-            "sha256": "857b8e932b96aaf37246b58e5b29223cf66c760bc11fc1b96958c4f01a80c4a8",
-            "bytes": 346610
+            "sha256": "85ebde163ec5446acc412ea202bd8b3fe0ef60bb2193616effc9617e238677d4",
+            "bytes": 347510
           },
           {
             "path": "src/engine/packages/client/src/slp/locales/pl.json",
-            "sha256": "cabf100b496bd012d8787b9def5db842e8d7ec851d81da476aa0816c3726b3d7",
-            "bytes": 251074
+            "sha256": "10ee75d8f9a6f7becb9de8c6538fe70f62b3d2b2c4dcaec38b6077e94f1720f0",
+            "bytes": 251931
           }
         ],
         "permissions": [
@@ -5642,9 +5642,9 @@
       "category": "misc",
       "iconUrl": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artwork/agent-covers/slurp2.png",
       "artifact": {
-        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/slurp2-0.7.1.zip",
-        "sha256": "3e18301a91f73aee94ddbe5bff9ab134a9b0bd8d996c56f7756364cc00efa172",
-        "bytes": 6319757
+        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/slurp2-0.7.4.zip",
+        "sha256": "826405a4f913b007b0572d72d4b27e946bae5b5e9003c3701edb54dbab4a29d3",
+        "bytes": 6325224
       },
       "documentationUrl": "https://github.com/Pasta-Devs/Marinara-Agents/blob/main/packages/slurp2/README.md"
     },
@@ -5702,7 +5702,7 @@
         },
         "id": "story-writer",
         "name": "Story Writer",
-        "version": "0.10.1",
+        "version": "0.10.3",
         "description": "A co-writing book. Pick a connection, your characters, personas and lorebooks, describe the story, and the model writes it chapter by chapter while you guide it with an author's note and edit anything on the page. Install it, restart Marinara Engine when prompted, then open Home → Story Writer.",
         "engine": {
           "min": "2.5.1",
@@ -5745,18 +5745,18 @@
           },
           {
             "path": "server.mjs",
-            "sha256": "c1c55a0242b90f82568f80d7bacad1689a148f1c80d8c00d1cf22d78d451c9d8",
+            "sha256": "2cd7f6381472458dd2850f622a638e8956f71ffe2e10d94ab2e3f45a9aebd4a5",
             "bytes": 26852
           },
           {
             "path": "phone-server.js",
-            "sha256": "605da9e0f9f7ef91bed3a4ce3dca4c435c58d09f3d5e301f0fc275af40575f08",
+            "sha256": "40d7151b299ad67f50c9c777e76858f695d0e7c2439450dd8ff0a8949d63f645",
             "bytes": 29033
           },
           {
             "path": "client.js",
-            "sha256": "7d325c1d7e2ad2d5bac49fa28e4e9f8187cfd4e4bb88a752ce8e02f408f9b63d",
-            "bytes": 276036
+            "sha256": "8028a765330ea8b2a22758507c82255b8fdb1f76fc8bc922633a0a41c9369fb2",
+            "bytes": 277921
           },
           {
             "path": "story-writer-icon.png",
@@ -5794,9 +5794,9 @@
       "category": "misc",
       "iconUrl": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artwork/agent-covers/story-writer.png",
       "artifact": {
-        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/story-writer-0.10.1.zip",
-        "sha256": "b5266369deb9683db8a55df69ed6d16b0239ef016dc9d6c3a32abfada907c321",
-        "bytes": 722541
+        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/story-writer-0.10.3.zip",
+        "sha256": "5cc72a6f00ff1d1011b6f727179a1da6a77e293c292869f9532be0879dfc4396",
+        "bytes": 724426
       },
       "documentationUrl": "https://github.com/Pasta-Devs/Marinara-Agents/blob/main/packages/story-writer/README.md"
     },
@@ -5805,8 +5805,8 @@
         "schemaVersion": 1,
         "id": "storyboard",
         "name": "Storyboard",
-        "version": "1.1.6",
-        "description": "Turns Game and Roleplay scenes into storyboards of still images or short animations. Add the Agent in Chat Settings → Agents → Misc Agents/Storyboard for Roleplay and Game modes.",
+        "version": "1.1.7",
+        "description": "Turns Game and Roleplay scenes into storyboards of still images or short animations. Add the agent in Chat settings → Agents → Misc agents/Storyboard for Roleplay and Game modes.",
         "engine": {
           "min": "2.4.2",
           "maxExclusive": "4.0.0"
@@ -5820,7 +5820,7 @@
         "files": [
           {
             "path": "agents.json",
-            "sha256": "dfac363f88e2ae0a013a1b50816a5ceb59786a3a8e891ba9393bd60909747566",
+            "sha256": "c91af40d5536823322126f9e0b6f531e253d86023d527023a88c0bc87823f704",
             "bytes": 82956
           }
         ],
@@ -5836,9 +5836,9 @@
       "category": "misc",
       "iconUrl": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artwork/agent-covers/storyboard.png",
       "artifact": {
-        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/storyboard-1.1.6.zip",
-        "sha256": "126c32600cb3d98101f01e2d74a358f47250bb11b1403f5be79cadc07247f6f6",
-        "bytes": 17718
+        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/storyboard-1.1.7.zip",
+        "sha256": "22f4ff02a2f3a4368ebe4e0dac74bf60957c9f60fe3c10df4cf8997264629683",
+        "bytes": 17703
       },
       "documentationUrl": "https://github.com/Pasta-Devs/Marinara-Engine/blob/staging/docs/agents/built-in-agents.md#storyboard"
     },
@@ -5928,8 +5928,8 @@
         },
         "id": "tic-tac-toe",
         "name": "Tic-Tac-Toe",
-        "version": "1.0.10",
-        "description": "Play Tic-Tac-Toe with a Conversation character. Install to use /tictactoe manually in any Conversation chat. Add under Chat Settings → Agents → Commands only to let characters initiate it.",
+        "version": "1.0.11",
+        "description": "Play Tic-Tac-Toe with a Conversation character. Install to use /tictactoe manually in any Conversation chat. Add under Chat settings → Agents → Commands only to let characters initiate it.",
         "engine": {
           "min": "2.3.0",
           "maxExclusive": "4.0.0"
@@ -5962,7 +5962,7 @@
         "files": [
           {
             "path": "agents.json",
-            "sha256": "69c089b936a07fced993a3ab29fb279ba41f439ab8e5c66b85b669e6ecaa7219",
+            "sha256": "1e4c6df7563b6c4569883773e2ecb951b7807100ca87d4b71b75e372dbed77c5",
             "bytes": 584
           },
           {
@@ -5977,8 +5977,8 @@
           },
           {
             "path": "client.js",
-            "sha256": "f6c88031d62e112954d6ba84bd7e3ed24779aa07ef5a304305bf83d3dc06fb3a",
-            "bytes": 27190
+            "sha256": "bff521ef8d1e292d4f17310739356592b6f3036348866c810a8dec984cf3e3d6",
+            "bytes": 27215
           }
         ],
         "permissions": [
@@ -5993,9 +5993,9 @@
       "category": "misc",
       "iconUrl": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artwork/agent-covers/tic-tac-toe.png",
       "artifact": {
-        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/tic-tac-toe-1.0.10.zip",
-        "sha256": "212b607ff19eb5bc746bbb2768457e7b0abc6f73175acbda2476d6538bc4d2b8",
-        "bytes": 499752
+        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/tic-tac-toe-1.0.11.zip",
+        "sha256": "426f16b2e3aa030506af2c18cf73187732d15ac2e290f17d866613bc08f5a518",
+        "bytes": 499777
       },
       "documentationUrl": "https://github.com/Pasta-Devs/Marinara-Agents#tic-tac-toe"
     },
@@ -6012,8 +6012,8 @@
         },
         "id": "hierarchical-maps",
         "name": "World Maps",
-        "version": "1.9.2",
-        "description": "Adds world maps to Roleplay and Game, from whole regions down to single rooms, with art and travel between places. Add the Agent in Chat Settings → Agents → Tracker Agents for Roleplay and Game modes.",
+        "version": "1.9.4",
+        "description": "Adds world maps to Roleplay and Game, from whole regions down to single rooms, with art and travel between places. Add the agent in Chat settings → Agents → Tracker agents for Roleplay and Game modes.",
         "engine": {
           "min": "2.5.1",
           "maxExclusive": "4.0.0"
@@ -6049,18 +6049,18 @@
           },
           {
             "path": "server.mjs",
-            "sha256": "74f7f078c7b4ef2e1c164156928538aaa943a890a8ea7e2733711f9880f8fcff",
-            "bytes": 137687
+            "sha256": "472c3b2b0ee1c8bb1bb418b654d15c3fe0bef8165b19221c7e9b0e1c7942110e",
+            "bytes": 137986
           },
           {
             "path": "phone-server.js",
-            "sha256": "57c24560c51f36848772b263c79776a0558bf04b820a071ab18030b634feb2b3",
-            "bytes": 596275
+            "sha256": "852102d327a1015ac1a925d3bc4230d218b49a29a8d9d4d4e2d0a99e2b1bb2eb",
+            "bytes": 596575
           },
           {
             "path": "client.js",
-            "sha256": "497f88d11c41f8843289b9ba84b840d4b5684ce2a0edc4f3a3db887696d538a8",
-            "bytes": 441689
+            "sha256": "d658a5cc498c90c7b76a2cdc790b3ac259d3fbab47113a17d9e25438f6e20cba",
+            "bytes": 441432
           }
         ],
         "permissions": [
@@ -6078,9 +6078,9 @@
       "category": "tracker",
       "iconUrl": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artwork/agent-covers/hierarchical-maps.png",
       "artifact": {
-        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/hierarchical-maps-1.9.2.zip",
-        "sha256": "ad4bd7bc66b2414cfa24406b2b4c5c80c9aa0bc02d2edee4ce3e36e202274af4",
-        "bytes": 1178463
+        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/hierarchical-maps-1.9.4.zip",
+        "sha256": "b7223af7eb31c5d401f4ea2c73f6a463a3451f56110238aa8de01b785e5b13e6",
+        "bytes": 1178805
       },
       "documentationUrl": "https://github.com/Pasta-Devs/Marinara-Engine/blob/main/docs/agents/hierarchical-maps.md"
     },
@@ -6089,8 +6089,8 @@
         "schemaVersion": 2,
         "id": "world-state",
         "name": "World State",
-        "version": "1.2.1",
-        "description": "Tracks date, time, weather, location, temperature, and custom world details automatically. Add the Agent in Chat Settings → Agents → Tracker Agents for Roleplay mode.",
+        "version": "1.2.2",
+        "description": "Tracks date, time, weather, location, temperature, and custom world details automatically. Add the agent in Chat settings → Agents → Tracker agents for Roleplay mode.",
         "engine": {
           "min": "2.5.3",
           "maxExclusive": "4.0.0"
@@ -6104,7 +6104,7 @@
         "files": [
           {
             "path": "agents.json",
-            "sha256": "447f4c920907e16118f306d01f52a8c469ec77f1c47ab97002ff12910f1a1155",
+            "sha256": "8ef43232e363ee156006acfc8e832b6c3d6c20aa3279ea4c16123cbb6e993c4c",
             "bytes": 3082
           }
         ],
@@ -6128,9 +6128,9 @@
       "category": "tracker",
       "iconUrl": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artwork/agent-covers/world-state.png",
       "artifact": {
-        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/world-state-1.2.1.zip",
-        "sha256": "13e71cf4786aa47c4635c5e7c56f82d74784a997df03b323ddb85c69f35305ac",
-        "bytes": 2090
+        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/world-state-1.2.2.zip",
+        "sha256": "a4ad1ddf470a0e7c33c35251410341c0ea5200db59f3e24dfd10ceb1db23b715",
+        "bytes": 2092
       },
       "documentationUrl": "https://github.com/Pasta-Devs/Marinara-Engine/blob/staging/docs/agents/built-in-agents.md#world-state"
     }
