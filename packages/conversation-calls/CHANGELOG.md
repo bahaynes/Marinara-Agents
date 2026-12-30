@@ -1,5 +1,10 @@
 # Calls release notes
 
+## 1.6.4 — 2026-12-30
+
+- Fixed: the microphone opens on iPhone and iPad. Before, a call there failed with "AudioSession category is not compatible with audio capture". Character voices in a call now also play when the phone is on silent.
+- Fixed: with **Automatic video clips generation** on, a call no longer breaks with "Too many requests" when clips can't be made, for example when no video connection is the default. A failed clip request is now tried once instead of nonstop.
+
 ## 1.6.3 — 2026-12-30
 
 - When you interrupt a reply, the character is told everything they had said, not only the first 1,200 characters. (#3145)
