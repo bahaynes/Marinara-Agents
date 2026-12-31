@@ -925,3 +925,9 @@ Decision: `ruleset-5e-2014` is upstream's package unchanged. Fork work on 5e goe
 Why: Ben's fork changes have all moved to 2024, and a fork 2014 version clashed with upstream's version numbers in the nightly rebase.
 Status: active
 Source: Ben, session marinara-engine (2026-12-30)
+
+## D-148 · 2026-12-30 · git · One commit per fork feature is enforced by the nightly and the pre-push hook
+Decision: The fork was squashed again (137 to 66 commits). The nightly folds `fixup!` commits and its own repairs into the feature they belong to; repairs that touch several features go into one last commit, `fork: rebase glue`. Pre-push refuses `nightly:` and `fix(rebase)` commits and warns when a new commit looks like a follow-up.
+Why: D-080 was only written down, and 35 commits grew back to 137 in five weeks.
+Status: active
+Source: Ben, session marinara-engine (2026-12-30)
