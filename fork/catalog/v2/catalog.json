@@ -3887,6 +3887,90 @@
     },
     {
       "manifest": {
+        "schemaVersion": 2,
+        "capabilityApi": {
+          "major": 1,
+          "minor": 877
+        },
+        "builtAgainst": {
+          "engineVersion": "2.5.4",
+          "engineCommit": "63f7652897f57867a85f2adf73eb2d3f4f7546f0"
+        },
+        "id": "modern-life-sim",
+        "name": "Modern Life Sim",
+        "version": "0.3.5",
+        "description": "Abandonware for now: it won't get updates until its maintainer is back or someone else picks it up. A modern life sim in its own Home tab: a town on a clock, a job, rent and needs, and a cast drawn from your character cards whose relationships grow scene by scene, with a visual-novel narrator for the scenes that matter. Install it, restart Marinara Engine when prompted, then open Home → Life Sim.",
+        "engine": {
+          "min": "2.4.4",
+          "maxExclusive": "4.0.0"
+        },
+        "kind": [
+          "agent"
+        ],
+        "entrypoints": {
+          "agents": "agents.json",
+          "client": "client.js",
+          "server": "server.mjs",
+          "phoneServer": "phone-server.js"
+        },
+        "contributions": {
+          "slots": [
+            "home-browser-tab"
+          ],
+          "homeBrowserTab": {
+            "label": "Life Sim",
+            "ariaLabel": "Open Modern Life Sim",
+            "iconPaths": [
+              "life-sim-icon.png"
+            ]
+          }
+        },
+        "files": [
+          {
+            "path": "agents.json",
+            "sha256": "2dec35b6895e3400da3c312e37052157ee5baf96d09030f7d4d85750f1f0480b",
+            "bytes": 778
+          },
+          {
+            "path": "client.js",
+            "sha256": "2dbc2d50b4628b3b0e472e53fbc11d643f3519570733de6dca80bae85b2382a7",
+            "bytes": 961226
+          },
+          {
+            "path": "server.mjs",
+            "sha256": "5a5a89a2023827fd497794d0698aceb013577b8f6543ccabc9c13cfd0c6afd8a",
+            "bytes": 1288502
+          },
+          {
+            "path": "phone-server.js",
+            "sha256": "455a99332a71bab9cfc4e7638854616a0a08df8d6411b0a0ccb7f1a6abb11915",
+            "bytes": 1296784
+          },
+          {
+            "path": "life-sim-icon.png",
+            "sha256": "6b5aa92f7be297f56ce4690cf4baa752f13681200570252fbf2e7a91e851d2ea",
+            "bytes": 7106
+          }
+        ],
+        "permissions": [
+          "network",
+          "routes",
+          "storage",
+          "ui"
+        ],
+        "restartRequired": true
+      },
+      "category": "misc",
+      "iconUrl": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artwork/agent-covers/modern-life-sim.png",
+      "artifact": {
+        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/modern-life-sim-0.3.5.zip",
+        "sha256": "e6f0fc0bdf63df6de0854a564860a775ad2fb8a0f88f5cccd213bafa064a4067",
+        "bytes": 3557062
+      },
+      "documentationUrl": "https://github.com/Pasta-Devs/Marinara-Agents/blob/staging/packages/modern-life-sim/README.md"
+    },
+    {
+      "manifest": {
         "schemaVersion": 1,
         "id": "spotify",
         "name": "Music DJ",
@@ -4230,7 +4314,7 @@
         },
         "id": "otome-forge",
         "name": "Otome Hearth",
-        "version": "0.94.0",
+        "version": "0.98.0",
         "description": "An otome game in its own Home tab, made from your own characters: love interests who remember what you chose, their messages to you, dates and mini-games, and wishes for outfits and memories paid for only with Starlight you earn. Install it, restart Marinara Engine when prompted, then open Home → Otome Hearth.",
         "engine": {
           "min": "2.5.1",
@@ -4289,18 +4373,18 @@
           },
           {
             "path": "server.mjs",
-            "sha256": "0dc23363f1d2c053b683d67cc4d411b3767f3bd21bfb64df6484b068a6d0eccc",
-            "bytes": 1083155
+            "sha256": "41f84c62ce6dd60fb06d6a2e205c13ec54d709b98ce7b8798a05494ae4e7ca40",
+            "bytes": 1105214
           },
           {
             "path": "phone-server.js",
-            "sha256": "c75499f5f41ffd48a3162ecf4a6bdc9fde69910906ced58d204b5f289d14cf31",
-            "bytes": 1568327
+            "sha256": "05331f3559a1bb0b88f318a43f03fc7943dd5a2fd1e0697971b8496dc1b05197",
+            "bytes": 1591108
           },
           {
             "path": "client.js",
-            "sha256": "69452ecd6807049c2e5480ad1ba0195089c30163b27222f78d340fb502d5efe6",
-            "bytes": 1871167
+            "sha256": "d5845f0cbbc807aace6cd4922de470ca6c733ac8ae4717f4eab9123a4f377875",
+            "bytes": 1895529
           },
           {
             "path": "otome-hearth-icon.png",
@@ -4429,9 +4513,9 @@
       "category": "misc",
       "iconUrl": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artwork/agent-covers/otome-forge.png",
       "artifact": {
-        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/otome-forge-0.94.0.zip",
-        "sha256": "840a3651d05d2ab1eb587aeb0351c3714a87cea90b5f68b744729a86bae58049",
-        "bytes": 5595195
+        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/otome-forge-0.98.0.zip",
+        "sha256": "d0f977c16e6b214146f48f64df4ff3dd615be370c48e7813e0f969e70c52607a",
+        "bytes": 5664397
       },
       "documentationUrl": "https://github.com/Pasta-Devs/Marinara-Agents/blob/main/packages/otome-forge/README.md"
     },
@@ -5509,7 +5593,7 @@
         },
         "id": "slurp2",
         "name": "Slurp",
-        "version": "0.7.4",
+        "version": "0.7.5",
         "description": "A private social app for your characters. Turn characters and personas into creators, post public or locked photos, and watch a simulated audience follow, subscribe, unlock, comment, and message them. By default, it is tuned for an adult experience. Install it, restart Marinara Engine when prompted, then open Home → Slurp.",
         "localizations": {
           "de": {
@@ -5578,13 +5662,13 @@
           },
           {
             "path": "server.mjs",
-            "sha256": "4a25df215a6a3b23ae8bf8e98739e8b4fd635452d37e275c09540b2f6517c23a",
-            "bytes": 2175049
+            "sha256": "00fb13153bf36c79e714fef26e31cb7094d99ca9980b8599deec7619e5f1a7d7",
+            "bytes": 2178922
           },
           {
             "path": "client.js",
-            "sha256": "54fbee29d4671fa830bd510905d3ed546216c9ebbe9cc02cc6ca250f993a8e64",
-            "bytes": 3068970
+            "sha256": "6c2ee1cec8e390639d48d2bf6c637234a07740870fdc28ce386385389ee1782c",
+            "bytes": 3069309
           },
           {
             "path": "slurp2-logo.png",
@@ -5642,9 +5726,9 @@
       "category": "misc",
       "iconUrl": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artwork/agent-covers/slurp2.png",
       "artifact": {
-        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/slurp2-0.7.4.zip",
-        "sha256": "826405a4f913b007b0572d72d4b27e946bae5b5e9003c3701edb54dbab4a29d3",
-        "bytes": 6325224
+        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/slurp2-0.7.5.zip",
+        "sha256": "2c3df45bb2a6aed543095b62af90c3b94cbbc1058a6255703ef729a80150b61d",
+        "bytes": 6329436
       },
       "documentationUrl": "https://github.com/Pasta-Devs/Marinara-Agents/blob/main/packages/slurp2/README.md"
     },
@@ -5702,7 +5786,7 @@
         },
         "id": "story-writer",
         "name": "Story Writer",
-        "version": "0.10.3",
+        "version": "0.10.4",
         "description": "A co-writing book. Pick a connection, your characters, personas and lorebooks, describe the story, and the model writes it chapter by chapter while you guide it with an author's note and edit anything on the page. Install it, restart Marinara Engine when prompted, then open Home → Story Writer.",
         "engine": {
           "min": "2.5.1",
@@ -5755,8 +5839,8 @@
           },
           {
             "path": "client.js",
-            "sha256": "8028a765330ea8b2a22758507c82255b8fdb1f76fc8bc922633a0a41c9369fb2",
-            "bytes": 277921
+            "sha256": "2af60ccfc8961fc3c0abfee830b762afd53f7c3540ddfe3b0928402bc9510df8",
+            "bytes": 277918
           },
           {
             "path": "story-writer-icon.png",
@@ -5794,9 +5878,9 @@
       "category": "misc",
       "iconUrl": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artwork/agent-covers/story-writer.png",
       "artifact": {
-        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/story-writer-0.10.3.zip",
-        "sha256": "5cc72a6f00ff1d1011b6f727179a1da6a77e293c292869f9532be0879dfc4396",
-        "bytes": 724426
+        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/story-writer-0.10.4.zip",
+        "sha256": "040c52a61edcc6fea4978fa90079a7bf050ef7acb1495e3242b73dbf69a782ff",
+        "bytes": 724423
       },
       "documentationUrl": "https://github.com/Pasta-Devs/Marinara-Agents/blob/main/packages/story-writer/README.md"
     },
