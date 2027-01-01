@@ -931,3 +931,9 @@ Decision: The fork was squashed again (137 to 66 commits). The nightly folds `fi
 Why: D-080 was only written down, and 35 commits grew back to 137 in five weeks.
 Status: active
 Source: Ben, session marinara-engine (2026-12-30)
+
+## D-149 · 2027-01-01 · chat-profile · New roleplay chats start from sane defaults in the "Generic RP" profile
+Decision: Recurring per-chat fixes go into the starred roleplay profile ("Generic RP"), not into each chat. It now uses the Bastardized preset, the trackers plus NPC Registry and Illustrator, and narrator-triggered pictures. Story-specific notes stay in the chat.
+Why: The profile was from November and Ben was correcting the same settings in most new chats.
+Status: active on `marinara`. Claude picked the numbers and they can be changed in the profile: replies "under 150 words" (the preset's own Short option), Advanced Memory 64k (Miu's value). The profile's model is unchanged (local).
+Source: Ben, session marinara-engine (2027-01-01)
