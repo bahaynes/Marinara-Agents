@@ -651,7 +651,7 @@ Source: memory/one-card-model-trial.md
 ## D-104 · 2026-11-28 · nanogpt · Never use GLM 5.2
 Decision: Route GLM agents to `z-ai/glm-5.3` or `z-ai/glm-latest`, never 5.2.
 Why: It costs more weekly quota; trust Ben over connection labels.
-Status: active
+Status: superseded by D-150
 Source: memory/nanogpt_glm_quota_cost.md
 
 ## D-105 · 2026-11-28 · cards · Cards and personas use the short name
@@ -936,4 +936,10 @@ Source: Ben, session marinara-engine (2026-12-30)
 Decision: Recurring per-chat fixes go into the starred roleplay profile ("Generic RP"), not into each chat. It now uses the Bastardized preset, the trackers plus NPC Registry and Illustrator, and narrator-triggered pictures. Story-specific notes stay in the chat.
 Why: The profile was from November and Ben was correcting the same settings in most new chats.
 Status: active on `marinara`. Claude picked the numbers and they can be changed in the profile: replies "under 150 words" (the preset's own Short option), Advanced Memory 64k (Miu's value). The profile's model is unchanged (local).
+Source: Ben, session marinara-engine (2027-01-01)
+
+## D-150 · 2027-01-01 · nanogpt · GLM agents use a pinned `z-ai/glm-5.3`, never `glm-latest` or 5.2
+Decision: Route GLM agents and summaries to `z-ai/glm-5.3`. Never `z-ai/glm-latest` or `z-ai/glm-5.2`. Supersedes D-104.
+Why: NanoGPT lists both at 2x weekly input quota, 5.3 at 1x. `glm-latest` now routes to GLM 5.4 Thinking (catalogue date 2026-12-02), so its cost changed without notice.
+Status: active on `marinara`: Lorebook Keeper, Continuity Ledger and Card Evolution Auditor moved. Multipliers are from NanoGPT's model list, not a measured charge.
 Source: Ben, session marinara-engine (2027-01-01)
