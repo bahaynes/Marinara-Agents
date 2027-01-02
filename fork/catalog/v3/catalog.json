@@ -3523,7 +3523,7 @@
         },
         "id": "long-term-memory",
         "name": "Long-Term Memory",
-        "version": "1.8.18",
+        "version": "1.8.19",
         "description": "Remembers important things from your chats, characters, and lorebooks, and brings them back when they matter. Enable it per chat from Chat settings → Agents → Long-Term Memory. In Roleplay and Game, you can also add it from Chat settings → Agents → Misc agents.",
         "engine": {
           "min": "2.5.3",
@@ -3591,18 +3591,18 @@
           },
           {
             "path": "server.mjs",
-            "sha256": "23d51c9bfbf35a22ff73338da99345d2fc2aac23c3ed507ece894db08adbb963",
-            "bytes": 645988
+            "sha256": "d99edb25453dab3f01c7196ecf9ccdad91b07b3b7d217cad2bec3ef4a8b3e368",
+            "bytes": 649034
           },
           {
             "path": "phone-server.js",
-            "sha256": "de10f4d3d2c1b6e06ee98b7386f5edac40cd87bd134b02ce28314ffcb69b100a",
-            "bytes": 1113077
+            "sha256": "d689b2394c4483778d6801b5f8ea78e18ba3e83f31a37e55d0b9c76cd6b176f3",
+            "bytes": 1116123
           },
           {
             "path": "client.js",
-            "sha256": "5f88d31f19479f5edd3efeebc62a2d1f358cc2b1ef92c5c6912d452f43daf9cb",
-            "bytes": 1409644
+            "sha256": "f12efb3da1af1ddc5cca150dfb91da0e30ee83a45f6efa7a3e51eaa98db9dbe3",
+            "bytes": 1410941
           },
           {
             "path": "assets/onboarding/activity-log-small.webp",
@@ -3761,9 +3761,9 @@
       "category": "misc",
       "iconUrl": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artwork/agent-covers/long-term-memory.png",
       "artifact": {
-        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/long-term-memory-1.8.18.zip",
-        "sha256": "f30ec2848a0c33d785cac7984fdb10765ab5e7c3c573657566ad16a96e59c3ed",
-        "bytes": 5056299
+        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/long-term-memory-1.8.19.zip",
+        "sha256": "02807e01ebf0a61d115c58327121b61faaa82f931bec8804b9c00e8447d5106c",
+        "bytes": 5063688
       },
       "documentationUrl": "https://github.com/Pasta-Devs/Marinara-Agents#long-term-memory"
     },
@@ -4314,7 +4314,7 @@
         },
         "id": "otome-forge",
         "name": "Otome Hearth",
-        "version": "0.98.0",
+        "version": "0.99.0",
         "description": "An otome game in its own Home tab, made from your own characters: love interests who remember what you chose, their messages to you, dates and mini-games, and wishes for outfits and memories paid for only with Starlight you earn. Install it, restart Marinara Engine when prompted, then open Home → Otome Hearth.",
         "engine": {
           "min": "2.5.1",
@@ -4373,18 +4373,18 @@
           },
           {
             "path": "server.mjs",
-            "sha256": "41f84c62ce6dd60fb06d6a2e205c13ec54d709b98ce7b8798a05494ae4e7ca40",
-            "bytes": 1105214
+            "sha256": "f63acd78ae1fe753116604dca2c3989a6903b3cb2ed77e3495eb09c12fc9408d",
+            "bytes": 1110242
           },
           {
             "path": "phone-server.js",
-            "sha256": "05331f3559a1bb0b88f318a43f03fc7943dd5a2fd1e0697971b8496dc1b05197",
-            "bytes": 1591108
+            "sha256": "41f60fbd65ebd16efa349cb4a6ec4f8ba2723b1bf38fecb2252ff5b2a0e61a06",
+            "bytes": 1596583
           },
           {
             "path": "client.js",
-            "sha256": "d5845f0cbbc807aace6cd4922de470ca6c733ac8ae4717f4eab9123a4f377875",
-            "bytes": 1895529
+            "sha256": "151d1e8e2796f7a19d279e7ec2c7ddddb4ca47ca4b2322a6161d3177cbc4937e",
+            "bytes": 1899685
           },
           {
             "path": "otome-hearth-icon.png",
@@ -4513,9 +4513,9 @@
       "category": "misc",
       "iconUrl": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artwork/agent-covers/otome-forge.png",
       "artifact": {
-        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/otome-forge-0.98.0.zip",
-        "sha256": "d0f977c16e6b214146f48f64df4ff3dd615be370c48e7813e0f969e70c52607a",
-        "bytes": 5664397
+        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/otome-forge-0.99.0.zip",
+        "sha256": "823db12889e127faaacf6c11762472cd092f49637be93e30e4432e13765a1835",
+        "bytes": 5679056
       },
       "documentationUrl": "https://github.com/Pasta-Devs/Marinara-Agents/blob/main/packages/otome-forge/README.md"
     },
@@ -4759,7 +4759,7 @@
         },
         "id": "quartermaster",
         "name": "Quartermaster",
-        "version": "0.4.1",
+        "version": "0.5.0",
         "description": "An RPG character sheet and inventory for Roleplay: equip gear around your persona's portrait, save outfits, get AI art for items, and let it keep everything in step with the story. Add the agent in Chat settings → Agents → Tracker agents for Roleplay mode.",
         "engine": {
           "min": "2.5.3",
@@ -4788,18 +4788,18 @@
           },
           {
             "path": "client.js",
-            "sha256": "22bfc02a8963152cf61dbbfe32609a64eaa2a1bf24e1907d2b88a1a4b46c3ffe",
-            "bytes": 387255
+            "sha256": "087a8f1ed0db0245866a7366646958bce6b077e3725022cad953f87c161b355c",
+            "bytes": 449609
           },
           {
             "path": "server.mjs",
-            "sha256": "58219ca6106465d72557d1e2e760c97dc50b3e5c0713793899eb24278c644cd2",
-            "bytes": 177116
+            "sha256": "42c34c3ab38ccc88119474698e6ba7d73b0d6b528e7ac58b64535fc6177ab248",
+            "bytes": 226925
           },
           {
             "path": "phone-server.js",
-            "sha256": "484b88df7066199f3f09e2575b4312feabf98ba523c84e807d78b9cca1536ceb",
-            "bytes": 61919
+            "sha256": "e3840a809955f75a86a62aef096ff88e9af4bdae7524594d747ad84a96f5ab1f",
+            "bytes": 84039
           },
           {
             "path": "icons/armor_legs.webp",
@@ -4926,9 +4926,9 @@
       "iconUrl": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artwork/agent-covers/quartermaster.png",
       "documentationUrl": "https://github.com/Pasta-Devs/Marinara-Agents/blob/main/packages/quartermaster/README.md",
       "artifact": {
-        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/quartermaster-0.4.1.zip",
-        "sha256": "a104f021c8cc0a7e91ae5834fe313f5d4e9902d2274a9b1e8494a368c7b1a9cf",
-        "bytes": 671123
+        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/quartermaster-0.5.0.zip",
+        "sha256": "b296cecee7e36994b0ec3e848124fc678a71d714ef1ff1699fc76c00fd602a72",
+        "bytes": 805406
       }
     },
     {
@@ -5593,7 +5593,7 @@
         },
         "id": "slurp2",
         "name": "Slurp",
-        "version": "0.7.9",
+        "version": "0.7.10",
         "description": "A private social app for your characters. Turn characters and personas into creators, post public or locked photos, and watch a simulated audience follow, subscribe, unlock, comment, and message them. By default, it is tuned for an adult experience. Install it, restart Marinara Engine when prompted, then open Home → Slurp.",
         "localizations": {
           "de": {
@@ -5662,13 +5662,13 @@
           },
           {
             "path": "server.mjs",
-            "sha256": "ca69eca186daa7b8d9d3d0df36ffdacad6e7a7fa7503fca97b2c335d49915620",
-            "bytes": 2181257
+            "sha256": "6f866886214f42d881cf76b90d2ff9cce6973b8a84b1c55b98059040fc6dd03b",
+            "bytes": 2181272
           },
           {
             "path": "client.js",
-            "sha256": "6f882434e16ed0c5608b92c2b3d3cc78559d09c77957989d76d1deb7846fa4ba",
-            "bytes": 3069832
+            "sha256": "623cb699466585e2070934c9881c3708f78b7bf9aeabe605f374affc0721a68b",
+            "bytes": 3070062
           },
           {
             "path": "slurp2-logo.png",
@@ -5726,9 +5726,9 @@
       "category": "misc",
       "iconUrl": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artwork/agent-covers/slurp2.png",
       "artifact": {
-        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/slurp2-0.7.9.zip",
-        "sha256": "ef731771e93a00a5720a5446a5409f35ad592ae8bb75f30a6f1a0a7eb7419fa2",
-        "bytes": 6332294
+        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/slurp2-0.7.10.zip",
+        "sha256": "252024ea9c898b7b54a9807ffae74720dec8ae872ddfa9c698958764b05b1150",
+        "bytes": 6332540
       },
       "documentationUrl": "https://github.com/Pasta-Devs/Marinara-Agents/blob/main/packages/slurp2/README.md"
     },
@@ -6096,7 +6096,7 @@
         },
         "id": "hierarchical-maps",
         "name": "World Maps",
-        "version": "1.9.4",
+        "version": "1.10.0",
         "description": "Adds world maps to Roleplay and Game, from whole regions down to single rooms, with art and travel between places. Add the agent in Chat settings → Agents → Tracker agents for Roleplay and Game modes.",
         "engine": {
           "min": "2.5.1",
@@ -6133,18 +6133,18 @@
           },
           {
             "path": "server.mjs",
-            "sha256": "472c3b2b0ee1c8bb1bb418b654d15c3fe0bef8165b19221c7e9b0e1c7942110e",
-            "bytes": 137986
+            "sha256": "ef901017801521ffc1f3465f66f54e41755687da166d34c6129b2df141ee9fba",
+            "bytes": 152415
           },
           {
             "path": "phone-server.js",
-            "sha256": "852102d327a1015ac1a925d3bc4230d218b49a29a8d9d4d4e2d0a99e2b1bb2eb",
-            "bytes": 596575
+            "sha256": "384c0c934e00095726dea5264cb94759d7e2c632a53fabe054d4b8688f7532ef",
+            "bytes": 611161
           },
           {
             "path": "client.js",
-            "sha256": "d658a5cc498c90c7b76a2cdc790b3ac259d3fbab47113a17d9e25438f6e20cba",
-            "bytes": 441432
+            "sha256": "435d8ae3324ddbcfa32e60e250b0a739e8a75c21bbec9bff103d9d94c727b21e",
+            "bytes": 476561
           }
         ],
         "permissions": [
@@ -6162,9 +6162,9 @@
       "category": "tracker",
       "iconUrl": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artwork/agent-covers/hierarchical-maps.png",
       "artifact": {
-        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/hierarchical-maps-1.9.4.zip",
-        "sha256": "b7223af7eb31c5d401f4ea2c73f6a463a3451f56110238aa8de01b785e5b13e6",
-        "bytes": 1178805
+        "url": "https://raw.githubusercontent.com/bahaynes/Marinara-Agents/custom-mods/artifacts/hierarchical-maps-1.10.0.zip",
+        "sha256": "58581a41ef362e005063353ef81b9ed05e9c26ec5451a502c2b21ca231b7185c",
+        "bytes": 1242950
       },
       "documentationUrl": "https://github.com/Pasta-Devs/Marinara-Engine/blob/main/docs/agents/hierarchical-maps.md"
     },
